@@ -708,6 +708,8 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 @media (min-width:960px) and (max-height:720px){.hero-grid>.isles{max-width:280px!important}}
 /* the first screen is exactly one screen on desktop (2026-11-27): the tabs start at the fold, the content is centred in the sky */
 @media (min-width:960px){.hero{min-height:100svh;display:flex;flex-direction:column;box-sizing:border-box}.hero-in{flex:1;display:flex;flex-direction:column;width:100%}.hero-grid{flex:1;align-content:center}}
+/* the two columns share a top and a bottom edge on desktop (2026-11-28): align() below sizes the islands to fit */
+@media (min-width:960px){.hero-grid{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr)!important}.hero-text>.intro{max-width:none!important}}
 </style>
 </head>
 <body>
@@ -1054,6 +1056,9 @@ function count(n){var m=n.textContent.match(/^(\D*)([\d,.]+)(.*)$/);if(!m)return
 /* safety net: shrink any figure that is wider than its box (other fonts, zoom, large text settings) */
 function fit(){[].slice.call(D.querySelectorAll('.num,.proof b')).forEach(function(n){n.style.fontSize='';var z=parseFloat(getComputedStyle(n).fontSize),r=D.createRange();r.selectNodeContents(n);while(r.getBoundingClientRect().width>n.clientWidth&&z>14){z-=1;n.style.fontSize=z+'px'}});var ns=[].slice.call(D.querySelectorAll('#impact .num'));if(ns.length){var m=Math.min.apply(null,ns.map(function(n){return parseFloat(getComputedStyle(n).fontSize)}));ns.forEach(function(n){n.style.fontSize=m+'px'})}}
 fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);if(D.fonts&&D.fonts.ready)D.fonts.ready.then(fit);
+/* the islands shrink or grow so the right column (islands, intro) is exactly as tall as the left (headline to buttons) */
+function align(){var f=D.querySelector('.hero-first'),i=D.querySelector('.hero-grid>.isles'),p=D.querySelector('.hero-text>.intro');if(!f||!i||!p)return;i.style.removeProperty('max-width');if(!window.matchMedia||!matchMedia('(min-width:960px)').matches)return;var gap=parseFloat(getComputedStyle(D.querySelector('.hero-grid')).rowGap)||18;for(var k=0;k<4;k++){var t=f.offsetHeight-p.offsetHeight-gap,h=i.offsetHeight,w=i.offsetWidth;if(t<=0||Math.abs(h-t)<1)break;i.style.setProperty('max-width',Math.max(200,Math.min(460,w*t/h))+'px','important')}}
+align();window.addEventListener('resize',align);window.addEventListener('load',align);if(D.fonts&&D.fonts.ready)D.fonts.ready.then(align);
 /* islands in the life journey */
 var picks=[].slice.call(D.querySelectorAll('.pick')),dets=[].slice.call(D.querySelectorAll('.isle-detail'));
 function isle(k,pop){picks.forEach(function(p){p.setAttribute('aria-pressed',p.getAttribute('data-isle')===k?'true':'false')});dets.forEach(function(d){var on=d.getAttribute('data-isle')===k;d.hidden=!on;if(on&&pop&&!reduce){d.classList.remove('rv','on');void d.offsetWidth;d.classList.add('rv','on')}})}
