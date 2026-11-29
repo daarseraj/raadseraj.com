@@ -759,7 +759,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
   <div class="ac-c-me"><svg class="ac-px" data-g="me" data-s="5"></svg><b>Me</b><span>A decision I keep</span></div>
  </div>
 
- <details class="ac-case" open>
+ <details class="ac-case">
   <summary>
    <h3 class="ac-lg"><img src="img/case-claude-code.png" alt="Claude Code logo" width="32" height="20">Post engine</h3>
    <p class="ac-one">AI drafts did not sound like me. So I built an editor that drafts from what I say and lets me throw out what is not mine.</p>
@@ -905,7 +905,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
   </div>
  </details>
 
- <details class="ac-case" open style="margin-top:14px">
+ <details class="ac-case" style="margin-top:14px">
   <summary>
    <h3>This website</h3>
    <p class="ac-one">My life does not fit one title. So I directed a pixel world that tells it as an adventure and still shows the impact.</p>
@@ -1002,7 +1002,7 @@ function show(id,scroll){
  if(scroll){var L=D.getElementById('layers');window.scrollTo({top:L.getBoundingClientRect().top+window.scrollY-2,behavior:reduce?'auto':'smooth'})}
  watch();
 }
-function go(id){try{history.replaceState(null,'','#'+id)}catch(e){}show(id,true)}
+function go(id){show(id,true)}
 tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();go(t.getAttribute('data-l'))})});
 [].slice.call(D.querySelectorAll('a[href="#'+IDS[0]+'"]')).forEach(function(a){if(!a.classList.contains('tab'))a.addEventListener('click',function(e){e.preventDefault();go(IDS[0])})});
 window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(IDS.indexOf(h)>-1)show(h,true)});
