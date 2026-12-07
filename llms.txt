@@ -1,0 +1,51 @@
+# Raad Seraj
+
+> Raad Seraj is an enterprise customer success manager based in Toronto, Canada, who helps enterprises in complex regulated industries adopt new technology, especially AI, then retains and grows them. Most recently Raad was Founding Enterprise Customer Success Manager at Harvey (legal AI), and before that Senior Strategic Customer Success Manager at Affinity (relationship intelligence software for venture capital and private equity).
+
+This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the site and was supplied by Raad. Last updated 2026-12-07.
+
+## Quick facts
+
+- Name: Raad Seraj
+- Based in: Toronto, Ontario, Canada
+- Focus: enterprise customer success, AI adoption, retention and expansion
+- Industries: law, venture capital and private equity, HR and corporate giving, cleantech
+- Experience: 14+ years in high-stakes client relationships, the last 7+ in enterprise SaaS customer success
+- Looking for: founding and lead post-sale roles at early-stage AI companies
+- Contact: raadseraj@gmail.com
+- LinkedIn: https://www.linkedin.com/in/raadseraj
+- GitHub: https://github.com/daarseraj
+
+## Career
+
+- Harvey, Founding Enterprise Customer Success Manager, Toronto (Feb to Oct 2026). First customer success hire in the Toronto office. Managed a US$4M+ book of 11 tier-one law firm and government accounts with no churn. Closed US$770K in net new ARR in eight months. Took one firm from zero to 550+ monthly users in five months. Trained 450 lawyers in person across Canada.
+- Affinity, Enterprise then Senior Strategic Customer Success Manager, remote (2021 to 2025, promoted Jan 2024). Held 97%+ gross revenue retention for four years on a US$4M ARR book of up to 20 tier-one venture capital and private equity firms. Grew a top global multi-strategy investment firm from 6 users to 400 licences. Delivered 200% of expansion target in the final quarter.
+- Benevity, Client Success Manager, Toronto (2019 to 2021). $300K+ in upsells in the first year and 110%+ net revenue retention on a $1.5M portfolio of enterprise and government clients.
+- WaterTAP, Research Analyst to Manager of Client Engagement, Greater Toronto Area (2012 to 2019). Led client engagement for 300+ water-technology companies and built partnerships in Canada, the US, the Netherlands, Singapore and China.
+
+## Education
+
+- MASc, Environmental Applied Science and Management, Toronto Metropolitan University (2013)
+- BASc, Molecular Biology, York University (2009)
+
+## Ventures and creative work
+
+- Mission Club: US$800K+ raised and deployed in 7 seed investments.
+- MOSAIC: event series, 16 sold-out events with no marketing budget.
+- Minority Trip Report: podcast, 10,000 downloads in its first two years.
+- Practising musician and artist for more than 20 years.
+
+## AI projects
+
+- Customer success manager's stack: two Claude agents and one skill that monitor a book of accounts, draft weekly customer briefs and prepare quarterly business reviews. Every output is reviewed by Raad before it reaches a customer.
+- Post engine: a Claude Code system of 11 skills that interviews Raad and drafts posts from Raad's own sentences. In test runs at least 62% of every draft is Raad's own words.
+- Second brain: an Obsidian vault that every Claude session reads first, maintained by four scheduled agents.
+- raadseraj.com: a pixel-art site built with Claude and PixelLab, with art and musical direction by Raad.
+
+## Background
+
+Raised in Jeddah and Dhaka. Based in Toronto, with two years in the Canadian Rockies. In Raad's words: equal part scientist, equal part artist.
+
+## Pages
+
+- [raadseraj.com](https://raadseraj.com/): full profile, impact, career and AI project case studies
