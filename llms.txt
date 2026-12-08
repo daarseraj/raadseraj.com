@@ -2,7 +2,7 @@
 
 > Raad Seraj is an enterprise customer success manager based in Toronto, Canada, who helps enterprises in complex regulated industries adopt new technology, especially AI, then retains and grows them. Most recently Raad was Founding Enterprise Customer Success Manager at Harvey (legal AI), and before that Senior Strategic Customer Success Manager at Affinity (relationship intelligence software for venture capital and private equity).
 
-This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the site and was supplied by Raad. Last updated 2026-12-07.
+This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the site and was supplied by Raad. Last updated 2026-12-08.
 
 ## Quick facts
 
@@ -49,3 +49,4 @@ Raised in Jeddah and Dhaka. Based in Toronto, with two years in the Canadian Roc
 ## Pages
 
 - [raadseraj.com](https://raadseraj.com/): full profile, impact, career and AI project case studies
+- [Resume](https://raadseraj.com/resume.html): full resume as a web page ([PDF](https://raadseraj.com/Raad-Seraj-Resume.pdf))
