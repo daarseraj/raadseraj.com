@@ -21,7 +21,7 @@ This file is a plain-text summary of raadseraj.com for AI tools and search engin
 
 The landing page has five parts, in this order.
 
-- Opening: the headline "I turn AI deployments into revenue", the line "equal part scientist, equal part artist" and four pixel islands for Dhaka (grew up), Jeddah (grew up), Toronto (home base) and Calgary (lived here). Three figures sit under them. 120% net revenue retention at Harvey and at Affinity. 0 to 550+ monthly users in five months at Harvey. 97%+ gross revenue retention over four years at Affinity.
+- Opening: the headline "I turn AI deployments into revenue", the line "equal part scientist, equal part artist" and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Three figures sit under them. 120% net revenue retention at Harvey and at Affinity. 0 to 550+ monthly users in five months at Harvey. 97%+ gross revenue retention over four years at Affinity.
 - What I've built: four AI project case studies, listed under AI projects below.
 - How I think: one thesis. "AI has made execution cheap, but consensus still moves at human speed."
 - Where I've done it: a timeline of four roles since 2012, listed under Career below.
