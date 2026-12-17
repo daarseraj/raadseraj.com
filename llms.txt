@@ -42,6 +42,7 @@ The resume has the full detail for each role.
 - Post engine: a Claude Code system of 11 skills that interviews Raad and drafts posts from Raad's own sentences. In test runs at least 62% of every draft is Raad's own words.
 - Second brain: an Obsidian vault that every Claude session opens first, with four scheduled agents and a personal dashboard every morning.
 - This website: a pixel world built with Claude and PixelLab, with art and musical direction by Raad.
+- Agent relay: a Grok bot acting as chief of staff and Claude Code in the cloud, working as one team through a shared Obsidian vault, with nothing going live without Raad's yes.
 
 ## From the resume
 
