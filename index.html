@@ -1071,6 +1071,12 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .v44 .cases .ac-case[open]{display:block;grid-column:1/-1}
 .v44 .cases .ac-case{margin-top:0!important}
 
+/* ---- 2026-12-16. Build cases sit one per row at every width. A case opens in place under its own row. ---- */
+.v44 .cases{grid-template-columns:minmax(0,1fr)}
+.v44 .cases .ac-case,.v44 .cases .ac-case[open]{display:block;grid-column:auto}
+.v44 .cases summary{grid-template-rows:none}
+.v44 .cases .ac-one{max-width:46rem}
+
 /* ---- 2026-12-16. Keep a single word from sitting alone at the end of a timeline bullet. ---- */
 .tl-item li{text-wrap:pretty}
 </style>
