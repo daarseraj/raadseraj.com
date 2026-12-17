@@ -1071,7 +1071,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .v44 .cases .ac-case[open]{display:block;grid-column:1/-1}
 .v44 .cases .ac-case{margin-top:0!important}
 
-/* ---- 2026-12-17. Build cases sit one per row at every width. A case opens in place under its own row. ---- */
+/* ---- 2026-12-16. Build cases sit one per row at every width. A case opens in place under its own row. ---- */
 .v44 .cases{grid-template-columns:minmax(0,1fr)}
 .v44 .cases .ac-case,.v44 .cases .ac-case[open]{display:block;grid-column:auto}
 .v44 .cases summary{grid-template-rows:none}
@@ -1083,6 +1083,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .ac-rl-g b{font-family:var(--head);font-size:13px;line-height:1.15;color:var(--ink);margin-bottom:2px}
 .ac-rl-g i{flex:1;min-height:0;border:1px solid var(--line);border-left:3px solid var(--gold)}
 .ac-rl-g i.ac-rl-b{border-left-width:1px;background:linear-gradient(var(--gold),var(--gold)) 12% 80%/20% 55% no-repeat,linear-gradient(var(--gold),var(--gold)) 44% 80%/20% 22% no-repeat}
+@media (max-width:560px){.ac-rl-wf b{flex-basis:100%;margin-right:0}}
 
 /* ---- 2026-12-16. Keep a single word from sitting alone at the end of a timeline bullet. ---- */
 .tl-item li{text-wrap:pretty}
@@ -1394,15 +1395,15 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
    </div>
   </div>
- </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><img src="img/case-claude.png" alt="Claude logo" width="28" height="28">Agent relay</h3><p class="ac-one">Using Claude alone, I kept losing the thread. Threads in progress, complete or revisited pile up across projects and get very hard to track. And different models are good at different things. So I use two for what each does best. Grok Bot orchestrates and Claude executes.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-agent"></i><i class="ac-c-agent"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i></span><span class="ac-chip">Grok Bot · Claude Code · Obsidian · GitHub · nothing goes live without my yes</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
+ </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><img src="img/case-claude.png" alt="Claude logo" width="28" height="28">Agent relay</h3><p class="ac-one">Claude is great at doing the work, but its threads pile up fast and get hard to track. So I pair it with Grok Bot. Grok Bot orchestrates and Claude executes.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-agent"></i><i class="ac-c-agent"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i></span><span class="ac-chip">Grok Bot · Claude Code · Obsidian · GitHub · nothing goes live without my yes</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
   <div class="ac-body">
    <div class="ac-part">
     <h4><small>1</small>The problem</h4>
     <div class="ac-prob">
      <div class="ac-three">
       <div><svg class="ac-px" data-g="loop" data-s="4"></svg><b>Claude alone means thread sprawl</b><p>The thread and project setup makes it very easy to get lost. Threads in progress, complete or revisited pile up and quickly become overwhelming and very difficult to track.</p></div>
-      <div><svg class="ac-px" data-g="grid" data-s="4"></svg><b>Different models have different strengths</b><p>For me Grok Bot has the best harness and a very simple, intuitive UI. Different bots and skills can work together in real time in a group chat.</p></div>
-      <div><svg class="ac-px" data-g="skill" data-s="4"></svg><b>Claude is strongest at the work itself</b><p>I find it has the best reasoning and the best multimodal and tool use. In December 2026 it topped Arena's independent rankings for agent work, coding and work that starts from images and documents.</p></div>
+      <div><svg class="ac-px" data-g="grid" data-s="4"></svg><b>Different models have different strengths</b><p>Grok Bot has the best harness and a simple, intuitive UI. Its bots and skills work together in real time in multi bot group chats.</p></div>
+      <div><svg class="ac-px" data-g="skill" data-s="4"></svg><b>Claude is strongest at the work itself</b><p>Claude is strongest at the work itself. It leads the independent rankings for agent work, coding and image and document tasks.</p></div>
      </div>
      <div class="ac-verdict">
       <span>WHY NOT BOTH</span>
@@ -1434,7 +1435,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
     <div class="ac-cap"><button type="button" class="ac-cb ac-pv" aria-label="Previous step"></button><p aria-live="polite"></p><span class="ac-cnt"></span><button type="button" class="ac-cb ac-nx" aria-label="Next step"></button></div>
     <p class="ac-rule"><span class="ac-c-agent">Grok Bot briefs and checks.</span> <span class="ac-c-skill">Claude builds.</span> <span class="ac-c-me">The decision stays with me.</span></p>
-    <p class="ac-reads"><b>Four workflows, one relay</b><i>ideation</i><i>research</i><i>writing</i><i>building</i></p>
+    <p class="ac-reads ac-rl-wf"><b>Four workflows, one relay</b><i>ideation</i><i>research</i><i>writing</i><i>building</i></p>
     <p class="ac-note">Ideation happens in chat at Ask and Brief. Research, writing and building happen at Build. All four pass through Verify and Decide.</p>
    </div>
 
