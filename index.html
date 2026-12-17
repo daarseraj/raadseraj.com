@@ -1076,13 +1076,13 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .v44 .cases .ac-case,.v44 .cases .ac-case[open]{display:block;grid-column:auto}
 .v44 .cases summary{grid-template-rows:none}
 .v44 .cases .ac-one{max-width:46rem}
-/* fifth case, the folder illustration */
-.ac-rl-f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.ac-rl-f>div{background:var(--navy2);border:2px solid var(--line);padding:10px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0}
-.ac-rl-f b{font-family:var(--px2);font-weight:400;font-size:19px;line-height:1;letter-spacing:.04em;color:var(--ink)}
-.ac-rl-f span{font-size:12.5px;line-height:1.3;color:var(--muted)}
-.ac-rl-f i{font-style:normal;font-family:var(--mono);font-size:11px;line-height:1.35;padding:2px 7px;border:1px solid currentColor;max-width:100%}
-@media (max-width:420px){.ac-rl-f{grid-template-columns:1fr}}
+/* fifth case, the illustration of the three graphics */
+.ac-rl-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ac-rl-g>div{background:var(--navy2);border:2px solid var(--line);aspect-ratio:4/5;padding:9px;display:flex;flex-direction:column;gap:5px;min-width:0}
+.ac-rl-g small{font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ac-rl-g b{font-family:var(--head);font-size:13px;line-height:1.15;color:var(--ink);margin-bottom:2px}
+.ac-rl-g i{flex:1;min-height:0;border:1px solid var(--line);border-left:3px solid var(--gold)}
+.ac-rl-g i.ac-rl-b{border-left-width:1px;background:linear-gradient(var(--gold),var(--gold)) 12% 80%/20% 55% no-repeat,linear-gradient(var(--gold),var(--gold)) 44% 80%/20% 22% no-repeat}
 
 /* ---- 2026-12-16. Keep a single word from sitting alone at the end of a timeline bullet. ---- */
 .tl-item li{text-wrap:pretty}
@@ -1394,74 +1394,76 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
    </div>
   </div>
- </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-relay.png" alt="Pixel icon of two squares passing work to each other" width="36" height="36" style="image-rendering:pixelated">Agent relay</h3><p class="ac-one">Most people run one AI assistant at a time. Here two from different companies work as one team. A Grok bot is my chief of staff and writes the brief. Claude Code does the work in the cloud and reports back. Nothing goes out without my yes.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-agent"></i><i class="ac-c-agent"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-skill"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i></span><span class="ac-chip">Grok · Claude Code · Obsidian · GitHub · nothing goes live without my yes</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
+ </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><img src="img/case-claude.png" alt="Claude logo" width="28" height="28">Agent relay</h3><p class="ac-one">Using Claude alone, I kept losing the thread. Threads in progress, complete or revisited pile up across projects and get very hard to track. And different models are good at different things. So I use two for what each does best. Grok Bot orchestrates and Claude executes.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-agent"></i><i class="ac-c-agent"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i></span><span class="ac-chip">Grok Bot · Claude Code · Obsidian · GitHub · nothing goes live without my yes</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
   <div class="ac-body">
    <div class="ac-part">
     <h4><small>1</small>The problem</h4>
     <div class="ac-prob">
      <div class="ac-three">
-      <div><svg class="ac-px" data-g="stop" data-s="4"></svg><b>Two AI products that never meet</b><p>A Grok bot and Claude come from different companies. They share no chat and no memory.</p></div>
-      <div><svg class="ac-px" data-g="mic" data-s="4"></svg><b>One is close to me, one builds</b><p>The Grok bot is on my calls and in my chat all day. Claude Code does the long builds in the cloud.</p></div>
-      <div><svg class="ac-px" data-g="loop" data-s="4"></svg><b>The human becomes the courier</b><p>With no handoff between them, every brief and every result has to be carried across by hand.</p></div>
+      <div><svg class="ac-px" data-g="loop" data-s="4"></svg><b>Claude alone means thread sprawl</b><p>The thread and project setup makes it very easy to get lost. Threads in progress, complete or revisited pile up and quickly become overwhelming and very difficult to track.</p></div>
+      <div><svg class="ac-px" data-g="grid" data-s="4"></svg><b>Different models have different strengths</b><p>For me Grok Bot has the best harness and a very simple, intuitive UI. Different bots and skills can work together in real time in a group chat.</p></div>
+      <div><svg class="ac-px" data-g="skill" data-s="4"></svg><b>Claude is strongest at the work itself</b><p>I find it has the best reasoning and the best multimodal and tool use. In December 2026 it topped Arena's independent rankings for agent work, coding and work that starts from images and documents.</p></div>
      </div>
      <div class="ac-verdict">
-      <span>WHAT I WANTED</span>
-      <b class="ac-sm">One orchestrator and one executor, working as one team.</b>
-      <p>The decisions stay with me.</p>
+      <span>WHY NOT BOTH</span>
+      <b class="ac-sm">Grok Bot orchestrates. Claude executes.</b>
+      <p>Each tool does what it does best, joined up for ideation, research, writing and building workflows. That is why I built this.</p>
      </div>
     </div>
    </div>
 
    <div class="ac-part">
     <h4><small>2</small>The system</h4>
-    <div class="ac-split"><img src="img/case-relay.png" alt="" width="30" height="30" style="image-rendering:pixelated"><p>Both agents work from one Obsidian vault, synced through GitHub. A brief goes in, a result comes out and each keeps a log the other reads.</p></div>
+    <div class="ac-split"><img src="img/case-grok.svg" alt="" width="32" height="30"><em></em><img src="img/case-claude.png" alt="" width="30" height="30"><p>Both work from one Obsidian vault, synced through GitHub. A brief goes in, a result comes out and each keeps a log the other reads.</p></div>
     <p class="ac-hint"><svg class="ac-px" data-g="tap" data-s="2"></svg>Every box is a button. Tap one, or step through with the arrows below.</p>
     <div class="ac-flow" style="--n:9">
      <div class="ac-ll ac-l1 ac-c-me">ME<small>what I decide</small></div>
-     <div class="ac-ll ac-l2 ac-c-skill">BUILD AGENT<small>Claude Code, working from the brief</small></div>
-     <div class="ac-ll ac-l3 ac-c-agent">CHIEF OF STAFF<small>a Grok bot that briefs and checks</small></div>
+     <div class="ac-ll ac-l2 ac-c-skill">EXECUTOR<small>Claude Code, working from the brief</small></div>
+     <div class="ac-ll ac-l3 ac-c-agent">ORCHESTRATOR<small>Grok Bot, briefs and checks</small></div>
      <div class="ac-band2" aria-hidden="true"></div>
      <div class="ac-band" aria-hidden="true"></div>
-     <button class="ac-nd ac-up ac-c-me" style="--i:1;--l:1" data-g="mic" data-t="I say what I want on a call or in chat. A line or two is enough."><b>Ask</b></button>
-     <button class="ac-nd ac-dn ac-c-agent" style="--i:2;--l:3" data-n="2" data-g="pencil" data-t="The Grok bot turns the ask into a written brief with the sources to read, the rules and the checks. It saves the brief to an inbox folder in the vault."><b>Brief</b></button>
-     <button class="ac-nd ac-dn ac-c-agent" style="--i:3;--l:3" data-n="3" data-g="send" data-t="It syncs the vault and starts Claude Code in the cloud through its API. Nobody copies and pastes between the two."><b>Start</b></button>
-     <button class="ac-nd ac-c-skill" style="--i:4;--l:2" data-k="rule" data-g="book" data-t="Claude opens the vault first. It reads the rules file, the chief of staff's log and then the brief."><b>Read</b></button>
-     <button class="ac-nd ac-c-skill" style="--i:5;--l:2" data-k="tool" data-g="grid" data-t="Does the work. So far that has been research, page mockups, graphics and pull requests on this site."><b>Build</b></button>
-     <button class="ac-nd ac-c-code" style="--i:6;--l:2" data-g="check" data-t="A script tests every link and every quote in the vault before the run is saved."><b>Check</b></button>
-     <button class="ac-nd ac-c-skill" style="--i:7;--l:2" data-k="rule" data-g="advise" data-t="Writes a result with the source for every fact, files the finished brief and logs its decisions and open questions."><b>Report</b></button>
-     <button class="ac-nd ac-dn ac-c-agent" style="--i:8;--l:3" data-n="8" data-g="eye" data-t="The Grok bot reads the result back, checks it against the brief and the facts and brings it to me."><b>Verify</b></button>
+     <button class="ac-nd ac-up ac-c-me" style="--i:1;--l:1" data-g="mic" data-t="I say what I want on a call or in chat with Grok Bot. Ideation starts here, sometimes in a group chat where other bots weigh in."><b>Ask</b></button>
+     <button class="ac-nd ac-dn ac-c-agent" style="--i:2;--l:3" data-n="2" data-g="pencil" data-t="Grok Bot turns the ask into a written brief with the sources to read, the rules and the checks. It saves the brief to an inbox folder in the vault."><b>Brief</b></button>
+     <button class="ac-nd ac-dn ac-c-agent" style="--i:3;--l:3" data-n="3" data-g="send" data-t="Grok Bot syncs the vault and starts Claude Code in the cloud. Nobody copies and pastes between the two."><b>Start</b></button>
+     <button class="ac-nd ac-c-skill" style="--i:4;--l:2" data-k="rule" data-g="book" data-t="Claude opens the vault first. It reads the rules file, Grok Bot's log and then the brief."><b>Read</b></button>
+     <button class="ac-nd ac-c-skill" style="--i:5;--l:2" data-k="tool" data-g="grid" data-t="Claude does the work the brief asks for. Research, writing and building all run here."><b>Build</b></button>
+     <button class="ac-nd ac-c-skill" style="--i:6;--l:2" data-k="rule" data-g="check" data-t="Before it reports, Claude checks its own result against the brief and the sources it was given."><b>Check</b></button>
+     <button class="ac-nd ac-c-skill" style="--i:7;--l:2" data-k="rule" data-g="advise" data-t="Claude writes a result with the source for every fact, files the finished brief and logs its decisions and open questions."><b>Report</b></button>
+     <button class="ac-nd ac-dn ac-c-agent" style="--i:8;--l:3" data-n="8" data-g="eye" data-t="Grok Bot reads the result back, checks it against the brief and the facts and brings it to me."><b>Verify</b></button>
      <button class="ac-nd ac-up ac-c-me" style="--i:9;--l:1" data-g="flag" data-t="I approve it, change it or drop it. Nothing is sent, posted, merged or deployed without my yes."><b>Decide</b></button>
     </div>
     <div class="ac-cap"><button type="button" class="ac-cb ac-pv" aria-label="Previous step"></button><p aria-live="polite"></p><span class="ac-cnt"></span><button type="button" class="ac-cb ac-nx" aria-label="Next step"></button></div>
-    <p class="ac-rule"><span class="ac-c-agent">One agent to brief and to check.</span> <span class="ac-c-skill">Another to build.</span> <span class="ac-c-me">The decision stays with me.</span></p>
+    <p class="ac-rule"><span class="ac-c-agent">Grok Bot briefs and checks.</span> <span class="ac-c-skill">Claude builds.</span> <span class="ac-c-me">The decision stays with me.</span></p>
+    <p class="ac-reads"><b>Four workflows, one relay</b><i>ideation</i><i>research</i><i>writing</i><i>building</i></p>
+    <p class="ac-note">Ideation happens in chat at Ask and Brief. Research, writing and building happen at Build. All four pass through Verify and Decide.</p>
    </div>
 
    <div class="ac-part">
     <h4><small>3</small>The proof</h4>
     <div class="ac-trail">
-     <h5>A redesign of this site's landing page went from first mockup to live in one evening.</h5>
+     <h5>A weekly market scan went in. Three graphics in my brand system came back, with every figure checked against the scan.</h5>
      <div class="ac-pp">
-      <figure class="ac-cs-m" aria-label="Illustration of the shared folder with invented file names">
-       <div class="ac-rl-f">
-        <div><b>Inbox</b><span>Briefs waiting for the build agent</span><i class="ac-c-agent">brief · new landing page</i></div>
-        <div><b>Outbox</b><span>Results waiting to be checked</span><i class="ac-c-skill">result · weekly graphics</i></div>
-        <div><b>Done</b><span>Finished briefs</span><i class="ac-c-agent">brief · research note</i><i class="ac-c-agent">brief · page mockups</i></div>
-        <div><b>Two logs</b><span>Each agent reads the other's first</span><i class="ac-c-agent">chief of staff log</i><i class="ac-c-skill">build agent log</i></div>
+      <figure class="ac-cs-m" aria-label="Illustration of the three graphics made from the weekly scan">
+       <div class="ac-rl-g">
+        <div><small>Weekly scan</small><b>Top themes this week</b><i></i><i></i><i></i></div>
+        <div><small>Weekly scan</small><b>The week in figures</b><i class="ac-rl-b"></i><i class="ac-rl-b"></i></div>
+        <div><small>Weekly scan</small><b>Voices to watch</b><i></i><i></i><i></i><i></i><i></i></div>
        </div>
-       <figcaption>Illustration · invented file names</figcaption>
+       <figcaption>Illustration · the three graphics in the set</figcaption>
       </figure>
       <div>
        <p class="ac-reads"><b>How it got there</b></p>
        <div class="ac-tr ac-t4">
-        <div><i>1</i><span>brief</span></div><div><i>2</i><span>mockups</span></div>
-        <div class="ac-mine"><i>3</i><span>my notes</span></div><div><i>4</i><span>new rounds</span></div>
-        <div><i>5</i><span>pull request</span></div><div><i>6</i><span>checks</span></div>
-        <div class="ac-mine"><i>7</i><span>my yes</span></div><div class="ac-out"><i>&#10003;</i><span>live</span></div>
+        <div><i>1</i><span>scan filed</span></div><div><i>2</i><span>brief</span></div>
+        <div><i>3</i><span>three graphics</span></div><div><i>4</i><span>checked against the scan</span></div>
+        <div class="ac-mine"><i>5</i><span>my note</span></div><div><i>6</i><span>redone in my brand</span></div>
+        <div><i>7</i><span>checked again</span></div><div class="ac-mine"><i>8</i><span>my review</span></div>
        </div>
-       <p class="ac-note">This case reached the page the same way. The Grok bot wrote the brief, Claude drafted the case and it waited for my yes.</p>
+       <p class="ac-note">A research bot ran the scan. My one note on the first set was to use my own design system. Grok Bot matched every figure and quote in the second set to the scan. Nothing is posted without my yes.</p>
       </div>
      </div>
     </div>
+    <p class="ac-note">This case was drafted the same way. Grok Bot wrote the brief, Claude drafted the page and it goes live only with my yes.</p>
    </div>
   </div>
  </details></div>
