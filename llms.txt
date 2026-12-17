@@ -22,7 +22,7 @@ This file is a plain-text summary of raadseraj.com for AI tools and search engin
 The landing page has five parts, in this order.
 
 - Opening: the headline "I turn AI deployments into revenue", the line "equal part scientist, equal part artist" and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Three figures sit under them. 120% net revenue retention at Harvey and at Affinity. 0 to 550+ monthly users in five months at Harvey. 97%+ gross revenue retention over four years at Affinity.
-- What I've built: four AI project case studies, listed under AI projects below.
+- What I've built: five AI project case studies, listed under AI projects below.
 - How I think: one thesis. "AI has made execution cheap, but consensus still moves at human speed."
 - Where I've done it: a timeline of four roles since 2012, listed under Career below.
 - Get in touch: "Building the customer success function at an AI company? Let's talk." Email raadseraj@gmail.com.
@@ -42,6 +42,7 @@ The resume has the full detail for each role.
 - Post engine: a Claude Code system of 11 skills that interviews Raad and drafts posts from Raad's own sentences. In test runs at least 62% of every draft is Raad's own words.
 - Second brain: an Obsidian vault that every Claude session opens first, with four scheduled agents and a personal dashboard every morning.
 - This website: a pixel world built with Claude and PixelLab, with art and musical direction by Raad.
+- Agent relay: Grok Bot orchestrates and Claude Code executes, so each tool does what it does best across ideation, research, writing and building workflows. Both work from a shared Obsidian vault and nothing goes live without Raad's yes.
 
 ## From the resume
 
