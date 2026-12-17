@@ -889,60 +889,217 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
  .iam~.hero-grid .tagline,.iam~.hero-grid .proof,.iam~.hero-grid .ctas{margin-top:0!important}
  .iam~.hero-grid>.isles{order:3!important}.iam~.hero-grid .proof{order:4}.iam~.hero-grid .ctas{order:5}
 }
+
+
+/* ---- landing v2, 2026-12-16. Everything above is the live stylesheet, unchanged. ---- */
+.v2 .hg{display:grid;gap:22px;margin-top:10px}
+.v2 .hero h1{font-size:clamp(2.1rem,9.6vw,3.3rem)}
+.v2 .p3{grid-template-columns:minmax(0,1fr);gap:14px;max-width:none;margin:0}
+.v2 .p3 li{container-type:normal}
+.v2 .p3 li a{display:grid;grid-template-columns:8.4rem minmax(0,1fr);column-gap:14px;align-items:center}
+.v2 .p3 b{font-size:40px;line-height:.9}
+.v2 .p3 .tx{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.v2 .p3 .tx span{font-size:14px;line-height:1.3;font-weight:500}
+.v2 .p3 li .chip{margin:0;font-size:11px}
+.v2 .hg .ctas{margin-top:0}
+.v2 .hg .tagline{margin-top:0}
+.v2 .iam{margin-bottom:6px}
+@media (max-width:959px){.v2 .hg{row-gap:22px}.v2 .hg-l{display:contents}.v2 .hg h1{order:1}.v2 .hg .tagline{order:2}.v2 .hg .isles{order:3}.v2 .hg .p3{order:4}.v2 .hg .ctas{order:5}}
+@media (min-width:960px){
+ .v2 .hg{flex:1;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:56px;row-gap:0;align-content:center;margin-top:clamp(18px,4vh,36px)}
+ .v2 .hero h1{grid-column:1/3;font-size:min(5.5vw,60px)!important;line-height:1.04!important;white-space:nowrap;margin-bottom:clamp(20px,4vh,38px)!important}
+ .v2 .hg-l{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(20px,3.4vh,34px)}
+ .v2 .hg .tagline{font-size:min(25px,2.3vw)!important;white-space:nowrap}
+ .v2 .hero .p3{gap:clamp(16px,3vh,26px)!important;margin:0!important;align-self:stretch!important}
+ .v2 .hero .p3 li a{display:grid!important;grid-template-columns:13.5rem minmax(0,1fr)!important;column-gap:18px!important;align-items:center}
+ .v2 .hero .p3 .tx{grid-column:auto;grid-row:auto}
+ .v2 .hero .p3 .tx span{grid-column:auto;grid-row:auto}
+ .v2 .hero .p3 li .chip{grid-column:auto;grid-row:auto}
+ .v2 .hero .ctas{align-self:flex-start!important;justify-content:flex-start!important}
+ .v2 .hero .p3 b{font-size:clamp(44px,6.4vh,58px)!important;line-height:.9}
+ .v2 .hero .p3 .tx span{font-size:15.5px!important}
+ .v2 .hg>.isles{align-self:center;justify-self:center;max-width:400px;gap:26px 44px}
+ .v2 .mark{align-items:center!important}
+}
+@media (max-width:959px){.v2 .iam{flex-wrap:nowrap;font-size:10.5px;letter-spacing:.05em;gap:9px;white-space:nowrap}}
+@media (max-width:479px){.v2 .ask .ctas .btn-dark{flex-basis:100%}.v2 .ask .ctas .btn-line{flex:1}}
+.v2 .tab .sm{display:none}
+@media (max-width:639px){.v2 .tab .lg{display:none}.v2 .tab .sm{display:inline}.v2 .tab{align-items:center;min-height:44px}}
+.v2 main{padding-bottom:8px}
+.v2 .cases{display:grid;gap:12px}
+.v2 .cases .ac-case{display:flex}
+.v2 .cases summary{flex:1;grid-template-rows:auto 1fr auto;pointer-events:none}
+.v2 .cases .ac-one{font-size:16px;max-width:none}
+@media (min-width:900px){.v2 .cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.v2 .slot{margin-top:12px;border:3px dashed var(--gold);padding:20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;min-height:96px;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(255,210,63,.045) 14px 28px)}
+.v2 .slot h3{font-family:var(--head);font-size:24px;line-height:1.2;color:var(--muted)}
+.v2 .slot .coming{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:2px dashed var(--gold);padding:2px 9px}
+.v2 .slot .sq{width:36px;height:36px;border:3px dashed var(--line);flex:none}
+.v2 .hub{margin-top:12px}
+.v2 .thesis{margin:16px 0 0;background:var(--night);border:3px solid var(--line);border-left:10px solid var(--gold);padding:26px 22px 28px;display:grid;gap:20px;justify-items:start}
+.v2 .thesis svg{fill:var(--gold);shape-rendering:crispEdges;display:block}
+.v2 .thesis blockquote{margin:0;font-family:var(--head);font-weight:700;letter-spacing:-.02em;font-size:clamp(1.55rem,3.7vw,2.7rem);line-height:1.14;text-wrap:balance;max-width:52rem}
+@media (min-width:900px){.v2 .thesis{padding:38px 44px 40px}}
+.v2 .btn-dk{border-color:var(--night);box-shadow:4px 4px 0 var(--night)}
+.v2 .tl-line{margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.4;max-width:44rem}
+.v2 .tl-item ul{margin-top:8px}
+.v2 .tl::before{height:100%}
+.v2 .out{display:grid;gap:12px;margin-top:16px}
+@media (min-width:640px){.v2 .out{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.v2 .out .card{flex-direction:row;align-items:center;gap:16px;padding:18px 20px}
+.v2 .out svg{fill:var(--gold);shape-rendering:crispEdges;flex:none}
+.v2 .out h3{margin:0;font-family:var(--head);font-size:21px;line-height:1.2}
+.v2 .out p{margin:4px 0 0;color:var(--muted);font-size:15.5px;line-height:1.45}
+.v2 .ask-body{font-size:21px;font-weight:500}
+
+/* ---- landing v3, 2026-12-16. Hero rebuilt on Raad's markup of v2. Everything above is v2, unchanged. ---- */
+.v3 .btn-lt{color:var(--gold);border-color:var(--gold);box-shadow:4px 4px 0 var(--night)}
+.v3 .after-tl{margin-top:28px}
+.v3 .hero h1 .nb{white-space:nowrap}
+.v3 .hx{display:grid;gap:22px;margin-top:10px}
+.v3 .hx .tagline,.v3 .hx .ctas{margin-top:0!important}
+.v3 .st{list-style:none;margin:0;padding:0;display:grid;gap:14px 20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.v3 .st li{border-left:4px solid var(--navy);padding-left:12px}
+.v3 .st a{display:flex;flex-direction:column;align-items:flex-start;gap:5px;color:inherit;text-decoration:none}
+.v3 .st b{font-family:var(--px);font-weight:400;font-size:38px;line-height:.86;white-space:nowrap}
+.v3 .st span{font-size:14px;line-height:1.3;font-weight:500}
+.v3 .st .chip{font-size:11px;font-style:normal;padding:2px 6px;margin-top:2px}
+.v3 .st .chip::before{content:"";display:inline-block;border-left:5px solid currentColor;border-top:4px solid transparent;border-bottom:4px solid transparent;margin-right:6px}
+.v3 .st a:hover .chip{background:var(--gold);color:var(--navy)}
+/* the lead number: a navy plate with a gold figure, the same pairing as the scientist chip */
+.v3 .st .s1{grid-column:1/-1;background:var(--night);color:var(--ink);border:3px solid var(--navy);box-shadow:5px 5px 0 rgba(16,34,63,.35);padding:14px 16px 14px}
+.v3 .st .s1 a{flex-direction:row;align-items:center;gap:16px}
+.v3 .st .s1 b{color:var(--gold);font-size:64px}
+.v3 .st .s1 span{font-size:16px;font-weight:600}
+.v3 .st .s1 .chip{background:var(--gold);color:var(--navy);border-color:var(--gold);margin:0 0 0 auto}
+@media (max-width:959px){
+ .v3 .hx{row-gap:22px}.v3 .hx-l{display:contents}
+ .v3 .hx h1{order:1}.v3 .hx .tagline{order:2}.v3 .hx .isles{order:3}.v3 .hx .st{order:4}.v3 .hx .ctas{order:5}
+ .v3 .st .s1 a{flex-wrap:wrap;gap:6px 14px}
+}
+@media (max-width:479px){.v3 .st .s1 b{font-size:56px}.v3 .st b{font-size:34px}.v3 .st span{font-size:13.5px}
+ .v3 .after-tl .btn{flex:1}}
+@media (min-width:960px){
+ .v3 .hx{flex:1;column-gap:56px;row-gap:0;align-content:center;margin-top:clamp(18px,4vh,36px)}
+ .v3 .hx .tagline{font-size:min(25px,2.3vw)!important;white-space:nowrap}
+ .v3 .hero .hx .ctas{grid-column:auto!important;grid-row:auto!important;align-self:flex-start!important;justify-content:flex-start!important}
+ .v3 .hx>.isles{grid-column:auto!important;grid-row:auto!important;align-self:center!important;justify-self:center!important}
+ /* A: one headline line, then a mosaic of one tall plate and two tiles against the 2 by 2 of islands */
+ .v3 .hxA{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);grid-template-rows:auto auto}
+ .v3 .hxA h1{grid-column:1/3;font-size:min(5.5vw,60px)!important;line-height:1.04!important;white-space:nowrap;margin-bottom:clamp(18px,3.6vh,34px)!important}
+ .v3 .hxA .hx-l{display:flex;flex-direction:column;align-self:center;gap:clamp(18px,3.2vh,30px)}
+ .v3 .hxA .stA{min-height:clamp(220px,29vh,262px)}
+ .v3 .hxA>.isles{max-width:400px;gap:clamp(14px,2.6vh,26px) 44px!important}
+ .v3 .stA{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:clamp(14px,2.6vh,22px) 22px}
+ .v3 .stA .s1{grid-column:1;grid-row:1/3;padding:20px 20px 20px;display:flex}
+ .v3 .stA .s1 a{flex:1;flex-direction:column;align-items:flex-start;justify-content:center;gap:14px}
+ .v3 .stA .s1 b{font-size:clamp(84px,13vh,112px);line-height:.8}
+ .v3 .stA .s1 span{font-size:19px;line-height:1.25;margin-top:6px}
+ .v3 .stA .s1 .chip{margin:0;font-size:12px}
+ .v3 .stA .s2,.v3 .stA .s3{grid-column:2;padding:4px 0 4px 14px;display:flex}
+ .v3 .stA .s2 a,.v3 .stA .s3 a{justify-content:center;gap:7px}
+ .v3 .stA b{font-size:clamp(40px,5.8vh,50px)}
+ .v3 .stA span{font-size:15px}
+ /* B: headline on two lines beside the islands, then the three numbers as one board across the page */
+ .v3 .hxB{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);grid-template-rows:auto auto}
+ .v3 .hxB .hx-l{display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3.4vh,30px)}
+ .v3 .hxB h1{font-size:min(6.2vw,74px)!important;line-height:1!important;margin:0!important;white-space:normal!important}
+ .v3 .hxB h1 .nb{display:block}
+ .v3 .hxB>.isles{max-width:380px;gap:clamp(8px,1.6vh,16px) 40px!important}
+ .v3 .stB{grid-column:1/3;grid-template-columns:1fr 1.15fr 1.15fr;gap:0;margin-top:clamp(22px,4.4vh,44px);background:var(--night);color:var(--ink);border:3px solid var(--navy);box-shadow:5px 5px 0 rgba(16,34,63,.35)}
+ .v3 .stB li,.v3 .stB .s1{grid-column:auto;background:none;border:0;box-shadow:none;border-left:3px solid var(--line);padding:16px 20px 16px;display:flex;align-items:center}
+ .v3 .stB .s1{border-left:0}
+ .v3 .stB a,.v3 .stB .s1 a{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;row-gap:6px;align-items:center}
+ .v3 .stB b,.v3 .stB .s1 b{color:var(--gold);font-size:clamp(44px,6.4vh,56px);line-height:.86;grid-row:1/3}
+ .v3 .stB span,.v3 .stB .s1 span{font-size:15px;font-weight:500;align-self:end}
+ .v3 .stB .chip,.v3 .stB .s1 .chip{margin:0;justify-self:start;align-self:start;background:var(--navy2);color:var(--ink);border-color:var(--line)}
+}
+
+/* ---- landing v4, 2026-12-16. From v3 B on Raad's two notes. The role line under the name is gone and the hero buttons sit below the stat board. Everything above is v3, unchanged. ---- */
+@media (max-width:959px){.v4 .hx{margin-top:24px}}
+@media (min-width:960px){
+ .v4 .hxB{grid-template-rows:auto auto auto;margin-top:clamp(10px,2.4vh,24px)}
+ .v4 .hxB h1{font-size:min(6.2vw,86px)!important}
+ .v4 .hxB .hx-l{gap:clamp(20px,3.6vh,34px)}
+ .v4 .hxB .tagline{font-size:min(28px,2.4vw)!important}
+ .v4 .hxB>.isles{max-width:400px}
+ .v4 .stB{margin-top:clamp(20px,4vh,40px)}
+ .v4 .hero .hxB .ctas{grid-column:1/3!important;margin-top:clamp(16px,2.8vh,26px)!important}
+}
+@media (min-width:960px){
+ /* the button row runs the width of the board in four equal cells so nothing is left empty beside it */
+ .v4 .hero .hxB .ctas{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px!important}
+ .v4 .hero .hxB .ctas .btn{justify-content:center;text-align:center}
+}
+@media (min-width:960px) and (max-height:800px){.v4 .hxB>.isles{max-width:330px}.v4 .hxB h1{font-size:min(6.2vw,74px)!important}}
+
+/* ---- landing v4.1, 2026-12-16. v4 plus three layout fixes from the v3 design critique (points 1, 6 and 7). No copy changed. Everything above is v4, unchanged. ---- */
+/* 1: phone lead number. The label and the company chip sit in one column to the right of the figure, centred on it, and the plate is only as tall as its content */
+@media (max-width:959px){
+ .v41 .st .s1{padding:12px 16px}
+ .v41 .st .s1 a{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;row-gap:7px;align-items:center}
+ .v41 .st .s1 b{grid-row:1/3}
+ .v41 .st .s1 span{align-self:end}
+ .v41 .st .s1 .chip{margin:0;justify-self:start;align-self:start}
+}
+/* 6: legend intro. A tighter measure and balanced lines so the last word never sits alone */
+.v41 .ac-lede{max-width:34rem;text-wrap:balance}
+/* 7: case card meta lines. A touch larger and in a lighter tone than the muted blue */
+.v41 .ac-chip{font-size:13.5px;line-height:1.45;color:#DDE6F3}
+
+/* ---- landing v4.2, 2026-12-16. v4.1 plus two changes. The hero buttons go back to their natural width, grouped on the left under the stat board as in v3 B. One small mono line under the button row ties the islands to Raad's story and says what he is looking for. Everything above is v4.1, unchanged. ---- */
+@media (min-width:960px){
+ .v42 .hero .hxB .ctas{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;align-items:center;gap:12px!important}
+ .v42 .hero .hxB .ctas .btn{flex:0 0 auto;width:auto}
+}
+@media (max-width:959px){
+}
+
+/* ---- landing v4.3, 2026-12-16. Option C. The v4.2 mono line under the buttons is removed. Everything above is v4.2, unchanged. ---- */
+.v43 .hxB>.seek43{margin:14px 0 0;font-family:var(--mono);font-weight:500;font-size:14px;line-height:1.6;letter-spacing:.01em;color:var(--navy);text-align:left}
+.v43 .hxB>.seek43 span{white-space:nowrap}
+@media (min-width:960px){.v43 .hxB>.seek43{grid-column:1/3}}
+@media (max-width:959px){.v43 .hxB>.seek43{order:6;margin-top:14px;font-size:12px;line-height:1.7}.v43 .hxB>.seek43 span{white-space:normal}}
+.v43 .drop>.isl-w{display:block;width:max-content;max-width:100%;margin:5px auto 0;font-family:var(--mono);font-weight:500;font-size:12.5px;line-height:1.3;letter-spacing:.02em;color:rgba(16,34,63,.72);text-align:center}
+@media (max-width:959px){.v43 .drop>.isl-w{margin-top:4px;font-size:10px;letter-spacing:0}}
+
+/* ---- landing v4.4, 2026-12-16. v4.3 C plus: the 120% stat carries two separate chips, Harvey and Affinity; the small island words are slightly darker; the dead v4.2 mono-line CSS is removed. ---- */
+.v44 .st .s1 .chips44{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;justify-self:start;align-self:start}
+.v44 .isl-w{color:rgba(16,34,63,.9)}
+
+/* ---- landing v4.4 build. Case cards open in place. An open card takes the full row so its diagram has room. ---- */
+.v44 .cases summary{pointer-events:auto}
+.v44 .cases .ac-case[open]{display:block;grid-column:1/-1}
+.v44 .cases .ac-case{margin-top:0!important}
 </style>
 </head>
 <body>
-<div class="site t-plain">
+<div class="site t-plain v2 v3 v4 v41 v42 v43 v44">
 <header class="hero" id="top">
  <div class="cloud c1" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></div><div class="cloud c2" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></div><div class="cloud c3" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></div>
  <div class="wrap hero-in">
-  <div class="topbar"><a class="mark" href="#top"><img class="avatar" src="img/2026-11-29-raad-headshot.jpg" alt=""><span class="mk"><span class="mk-n">RAAD SERAJ</span><span class="mk-r">Orchestrating customers, product, engineering and agents</span></span></a><div class="top-r"><button class="btn btn-line snd" id="snd" type="button" aria-pressed="false" aria-label="Sound"><svg class="ico snd-i" viewBox="0 0 8 6" width="24" height="18" aria-hidden="true" shape-rendering="crispEdges"><rect x="3" y="0" width="1" height="1" class="p1"/><rect x="2" y="1" width="1" height="1" class="p1"/><rect x="3" y="1" width="1" height="1" class="p1"/><rect x="6" y="1" width="1" height="1" class="p2"/><rect x="0" y="2" width="1" height="1" class="p1"/><rect x="1" y="2" width="1" height="1" class="p1"/><rect x="2" y="2" width="1" height="1" class="p1"/><rect x="3" y="2" width="1" height="1" class="p1"/><rect x="5" y="2" width="1" height="1" class="p2"/><rect x="7" y="2" width="1" height="1" class="p2"/><rect x="0" y="3" width="1" height="1" class="p1"/><rect x="1" y="3" width="1" height="1" class="p1"/><rect x="2" y="3" width="1" height="1" class="p1"/><rect x="3" y="3" width="1" height="1" class="p1"/><rect x="5" y="3" width="1" height="1" class="p2"/><rect x="7" y="3" width="1" height="1" class="p2"/><rect x="2" y="4" width="1" height="1" class="p1"/><rect x="3" y="4" width="1" height="1" class="p1"/><rect x="6" y="4" width="1" height="1" class="p2"/><rect x="3" y="5" width="1" height="1" class="p1"/></svg><span class="snd-t">Sound is off</span></button><a class="btn btn-dark" href="#contact">Contact</a></div></div>
-  <p class="iam"><i aria-hidden="true"></i><span>Enterprise Customer Success Manager</span><span class="iam-2">Most recently founding CSM at Harvey</span></p>
-  <p class="eyebrow"><span>Orchestrating customers, product, engineering and agents</span></p>
-  <div class="hero-grid">
-   <div class="hero-text">
-    <div class="hero-first">
-    <h1>I help enterprises adopt new technology,<br class="hb"> then retain and grow them.</h1>
+  <div class="topbar"><a class="mark" href="#top"><img class="avatar" src="img/2026-11-29-raad-headshot.jpg" alt=""><span class="mk"><span class="mk-n">RAAD SERAJ</span></span></a><div class="top-r"><button class="btn btn-line snd" id="snd" type="button" aria-pressed="false" aria-label="Sound"><svg class="ico snd-i" viewBox="0 0 8 6" width="24" height="18" aria-hidden="true" shape-rendering="crispEdges"><rect x="3" y="0" width="1" height="1" class="p1"/><rect x="2" y="1" width="2" height="1" class="p1"/><rect x="6" y="1" width="1" height="1" class="p2"/><rect x="0" y="2" width="4" height="2" class="p1"/><rect x="5" y="2" width="1" height="2" class="p2"/><rect x="7" y="2" width="1" height="2" class="p2"/><rect x="2" y="4" width="2" height="1" class="p1"/><rect x="6" y="4" width="1" height="1" class="p2"/><rect x="3" y="5" width="1" height="1" class="p1"/></svg><span class="snd-t">Sound is off</span></button><a class="btn btn-dark" href="#contact">Contact</a></div></div>
+  <div class="hx hxB">
+   <div class="hx-l">
+    <h1>I turn AI <span class="nb">deployments</span> <span class="nb">into revenue.</span></h1>
     <p class="tagline">equal part <span class="sci">scientist</span>, equal part <span class="art">artist</span></p>
-    <ul class="proof"><li><a href="#at-harvey"><b>550+</b><span>monthly users in five months, one firm</span><em class="chip">Harvey</em></a></li><li><a href="#at-affinity"><b>97%+</b><span>gross revenue retention on my book, four years</span><em class="chip">Affinity</em></a></li><li><a href="#at-harvey"><b>US$770K</b><span>net new ARR in eight months</span><em class="chip">Harvey</em></a></li><li><a href="#at-harvey"><b>US$4M</b><span>book of enterprise accounts, at Harvey and again at Affinity</span><em class="chip">Harvey · Affinity</em></a></li></ul>
-    <div class="ctas"><a class="btn btn-gold" href="#career">See the impact</a><a class="btn btn-line" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a><a class="btn btn-line" href="https://www.linkedin.com/in/raadseraj" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-line" href="https://github.com/daarseraj" target="_blank" rel="noopener">GitHub</a></div>
-    </div>
    </div>
-   <div class="isles"><span class="drop d0"><span class="isl b0"><img class="isle" src="img/island-dhaka.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-dhaka-mask.png" data-s="img/island-dhaka-act.png" data-a="[[103,150,20,11,0,[0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,4,4,4,4,4,4,3,3,2,2,1,1],0]]"></canvas><i class="ic ic0" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i><i class="ic icb ic2" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Dhaka</b></span><span class="drop d1"><span class="isl b1"><img class="isle" src="img/island-jeddah.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-jeddah-mask.png" data-s="img/island-jeddah-act.png" data-a="[[36,22,31,72,0,[0,1,2,3,4,5,6,7],1]]"></canvas><i class="ic ic1" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i><i class="ic icb ic3" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Jeddah</b></span><span class="drop d2"><span class="isl b2"><img class="isle" src="img/island-toronto.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-toronto-mask.png" data-s="img/island-toronto-act.png" data-a="[[115,145,22,19,0,[0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,3,3,3,3,3,3,7,7,7,7,7,6,6,5,5,4,4,4,4,4,4],0]]"></canvas><i class="ic ic2" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i><i class="ic icb ic0" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Toronto</b></span><span class="drop d3"><span class="isl b3"><img class="isle" src="img/island-calgary.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-calgary-mask.png" data-s="img/island-calgary-act.png" data-a="[[116,153,27,14,0,[0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,5,5,5,5,5,5,5,5,11,11,11,11,11,10,10,9,9,8,8,7,7,6,6,6,6,6,6],0],[197,92,31,31,14,[0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7],0]]"></canvas><i class="ic ic3" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i><i class="ic icb ic1" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Calgary</b></span></div>
+   <div class="isles"><span class="drop d0"><span class="isl b0"><img class="isle" src="img/island-dhaka.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-dhaka-mask.png" data-s="img/island-dhaka-act.png" data-a="[[103,150,20,11,0,[0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,4,4,4,4,4,4,3,3,2,2,1,1],0]]"></canvas><i class="ic ic0" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Dhaka</b><small class="isl-w">grew up</small></span><span class="drop d1"><span class="isl b1"><img class="isle" src="img/island-jeddah.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-jeddah-mask.png" data-s="img/island-jeddah-act.png" data-a="[[36,22,31,72,0,[0,1,2,3,4,5,6,7],1]]"></canvas><i class="ic ic1" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Jeddah</b><small class="isl-w">grew up</small></span><span class="drop d2"><span class="isl b2"><img class="isle" src="img/island-toronto.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-toronto-mask.png" data-s="img/island-toronto-act.png" data-a="[[115,145,22,19,0,[0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,3,3,3,3,3,3,7,7,7,7,7,6,6,5,5,4,4,4,4,4,4],0]]"></canvas><i class="ic ic2" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Toronto</b><small class="isl-w">home base</small></span><span class="drop d3"><span class="isl b3"><img class="isle" src="img/island-calgary.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-calgary-mask.png" data-s="img/island-calgary-act.png" data-a="[[116,153,27,14,0,[0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,5,5,5,5,5,5,5,5,11,11,11,11,11,10,10,9,9,8,8,7,7,6,6,6,6,6,6],0],[197,92,31,31,14,[0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7],0]]"></canvas><i class="ic ic3" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Calgary</b><small class="isl-w">lived here</small></span></div>
+   <ul class="st stB"><li class="s1"><a href="#at-harvey"><b>120%</b><span>net revenue retention</span><span class="chips44"><em class="chip">Harvey</em><em class="chip">Affinity</em></span></a></li><li class="s2"><a href="#at-harvey"><b>0 to 550+</b><span>monthly users in five months</span><em class="chip">Harvey</em></a></li><li class="s3"><a href="#at-affinity"><b>97%+</b><span>gross revenue retention over four years</span><em class="chip">Affinity</em></a></li></ul>
+   <div class="ctas"><a class="btn btn-gold" href="mailto:raadseraj@gmail.com">Email me</a><a class="btn btn-line" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a><a class="btn btn-line" href="https://www.linkedin.com/in/raadseraj" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-line" href="https://x.com/raad_seraj" target="_blank" rel="noopener">X</a></div>
+   <p class="seek43"><span>Open to AI deployment and enterprise customer success roles.</span> <span>Remote, hybrid or relocating.</span></p>
   </div>
  </div>
-</header><nav class="layers" id="layers" aria-label="Ways to read this site"><div class="wrap tabrow"><a class="tab" href="#career" data-l="career"><b>Career and Skills</b><small>What I can do for your team</small></a><a class="tab" href="#ai" data-l="ai"><b>AI Projects</b><small>Tools I&#x27;ve built with AI</small></a></div></nav><main>
-<section class="panel" id="career" data-panel aria-label="Career and Skills">
- <div class="wrap">
-  <p class="lede about-l">7+ years in enterprise SaaS and AI and 14+ in high-stakes client relationships, in complex regulated industries spanning cleantech, HR, venture capital and private equity, and law. Most recently Founding Enterprise Customer Success Manager at Harvey, owning retention and growth on a US$4M+ book of top-tier Canadian law firms. At Affinity I carried an individual quota and negotiated renewal pricing with buyers and procurement. Raised in Jeddah and Dhaka. Based in Toronto, with two years in the Canadian Rockies.</p>
-  <div class="block" id="impact"><h2>Impact</h2><div class="stats"><div class="stat rv"><span class="num">6 to 400</span><span class="lbl">licences at a top 10 global multi-strategy investment firm</span><a class="chip at" href="#at-affinity">Affinity</a></div><div class="stat rv"><span class="num">450</span><span class="lbl">lawyers trained in-person across Canada</span><a class="chip at" href="#at-harvey">Harvey</a></div><div class="stat rv"><span class="num">70 to 85%</span><span class="lbl">of monthly users active weekly on my largest accounts</span><a class="chip at" href="#at-harvey">Harvey</a></div><div class="stat rv"><span class="num">120%</span><span class="lbl">net revenue retention at Harvey</span><a class="chip at" href="#at-harvey">Harvey</a></div><div class="stat rv"><span class="num">200%</span><span class="lbl">of my expansion quota in my final quarter</span><a class="chip at" href="#at-affinity">Affinity</a></div><div class="stat rv"><span class="num">US$800K+</span><span class="lbl">raised and deployed in 7 seed investments</span><span class="chip at">Mission Club</span></div><div class="stat rv"><span class="num">16</span><span class="lbl">sold out events with no marketing budget</span><span class="chip at">MOSAIC</span></div><div class="stat rv"><span class="num">10,000</span><span class="lbl">podcast downloads in its first 2 years</span><span class="chip at">Minority Trip Report</span></div></div></div>
-  <div class="block" id="path"><h2>Where I&#x27;ve done it</h2><ol class="tl"><li class="tl-item rv " id="at-harvey"><span class="node" aria-hidden="true"></span><div class="when">Feb to Oct 2026</div><h3>Harvey</h3><div class="role">Founding Enterprise Customer Success Manager · Toronto</div><div class="co">Legal AI platform for elite law firms</div><ul><li>Inherited a global top-tier firm as a serious renewal risk after it lost its champions. Rebuilt the relationships, renewed it and lifted weekly use from 40% to 85% of monthly active users.</li><li>First customer success hire in the Toronto office, with no legal background. Closed US$770K in net new ARR in eight months on a US$4M+ book of 11 tier-one law firm and government accounts, with no churn.</li><li>Took a firm buying its first AI tool from zero to 550+ monthly users in five months.</li><li>Persuaded a national practice head at a global firm to lead an AI agent pilot on high-volume, low-margin drafting, where AI threatened the firm&#x27;s margins, then brought in legal engineers to build the agents.</li><li>Advised CIOs and firm leaders on usage-based AI pricing, allocating tokens across practice groups and measuring ROI.</li><li>Spearheaded a monthly lunch and learn that put engineers in a room with sales, customer success and legal engineers, and grew it to 30 people. The sessions built the case for two Canadian requests and gave each an owner. Both shipped, a French interface for Quebec firms and a token cost view for firm admins.</li><li>Interviewed 25+ customer success candidates, including final-stage executive presentation panels, and coached three new Toronto colleagues through their ramp.</li></ul></li><li class="tl-item rv " id="at-affinity"><span class="node" aria-hidden="true"></span><div class="when">2021 to 2025</div><h3>Affinity</h3><div class="role">Enterprise, then Senior Strategic Customer Success Manager (promoted Jan 2024) · Remote</div><div class="co">Relationship intelligence CRM for venture capital and private equity</div><ul><li>Held 97%+ gross revenue retention for four years, through the venture downturn, on a US$4M ARR book of up to 20 tier-one venture capital and private equity firms.</li><li>Grew one of Affinity&#x27;s top accounts, a top 10 global multi-strategy investment firm, from 6 users to 400 licences, with quarterly reviews attended by Affinity&#x27;s CEO.</li><li>Carried an individual quota. In my final quarter I delivered 200% of my expansion target, shared with the account executive, and 300% of my pipeline target.</li><li>Owned every renewal end to end, negotiating pricing directly with buyers and procurement up to two quarters ahead.</li></ul></li><li class="tl-item rv " id="at-benevity"><span class="node" aria-hidden="true"></span><div class="when">2019 to 2021</div><h3>Benevity</h3><div class="role">Client Success Manager · Toronto</div><div class="co">Corporate giving and employee engagement platform</div><ul><li>Generated $300K+ in upsells in my first year and kept 110%+ net revenue retention on a $1.5M portfolio of enterprise and government clients.</li></ul></li><li class="tl-item rv " id="at-watertap"><span class="node" aria-hidden="true"></span><div class="when">2012 to 2019</div><h3>WaterTAP</h3><div class="role">Research Analyst, then Senior Analyst, then Manager of Client Engagement · Greater Toronto Area</div><div class="co">Non-profit accelerator for water-technology companies</div><ul><li>Led client engagement for 300+ water-technology companies, helping them find customers, fix their go-to-market and get funded.</li><li>Built partnerships with governments, corporations and innovation hubs in Canada, the US, the Netherlands, Singapore and China.</li></ul></li></ol>
-   <h3 class="sub-h">Education and early years</h3><div class="edu"><div class="edu-row"><span class="when">2013</span><span>MASc, Environmental Applied Science and Management · Toronto Metropolitan University</span></div><div class="edu-row"><span class="when">2009</span><span>BASc, Molecular Biology · York University, with cancer research in undergrad</span></div><div class="edu-row"><span class="when">2007</span><span>One of the hosts of a MuchMusic web show on a 14-city national tour</span></div></div></div>
-  <div class="block" id="bring"><h2>What I bring</h2><p class="lede">Four things I&#x27;ve done again and again, in very different rooms.</p><div class="cards"><article class="card pcard rv" style="--n:3"><svg class="ico" viewBox="0 0 7 6" width="42" height="36" aria-hidden="true" shape-rendering="crispEdges"><rect x="1" y="0" width="1" height="1" class="p1"/><rect x="2" y="0" width="1" height="1" class="p1"/><rect x="4" y="0" width="1" height="1" class="p1"/><rect x="5" y="0" width="1" height="1" class="p1"/><rect x="0" y="1" width="1" height="1" class="p1"/><rect x="1" y="1" width="1" height="1" class="p2"/><rect x="2" y="1" width="1" height="1" class="p1"/><rect x="3" y="1" width="1" height="1" class="p1"/><rect x="4" y="1" width="1" height="1" class="p1"/><rect x="5" y="1" width="1" height="1" class="p1"/><rect x="6" y="1" width="1" height="1" class="p1"/><rect x="0" y="2" width="1" height="1" class="p1"/><rect x="1" y="2" width="1" height="1" class="p1"/><rect x="2" y="2" width="1" height="1" class="p1"/><rect x="3" y="2" width="1" height="1" class="p1"/><rect x="4" y="2" width="1" height="1" class="p1"/><rect x="5" y="2" width="1" height="1" class="p1"/><rect x="6" y="2" width="1" height="1" class="p1"/><rect x="1" y="3" width="1" height="1" class="p1"/><rect x="2" y="3" width="1" height="1" class="p1"/><rect x="3" y="3" width="1" height="1" class="p1"/><rect x="4" y="3" width="1" height="1" class="p1"/><rect x="5" y="3" width="1" height="1" class="p1"/><rect x="2" y="4" width="1" height="1" class="p1"/><rect x="3" y="4" width="1" height="1" class="p1"/><rect x="4" y="4" width="1" height="1" class="p1"/><rect x="3" y="5" width="1" height="1" class="p1"/></svg><h3>Retain and grow</h3><div class="story"><p>Renewals are won two quarters early. I spot risk in adoption and relationships before it reaches the forecast, and I run the pricing conversation myself.</p></div><p class="pf"><span class="chip">Affinity</span><span><b>97%+</b> gross revenue retention over <b>4</b> years, through the venture downturn</span></p><p class="pf"><span class="chip">Affinity</span><span><b>200%</b> of my expansion quota in my final quarter</span></p></article><article class="card pcard rv" style="--n:3"><svg class="ico" viewBox="0 0 8 11" width="48" height="66" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1" class="p1"/><rect x="0" y="1" width="1" height="1" class="p1"/><rect x="1" y="1" width="1" height="1" class="p1"/><rect x="0" y="2" width="1" height="1" class="p1"/><rect x="1" y="2" width="1" height="1" class="p2"/><rect x="2" y="2" width="1" height="1" class="p1"/><rect x="0" y="3" width="1" height="1" class="p1"/><rect x="1" y="3" width="1" height="1" class="p2"/><rect x="2" y="3" width="1" height="1" class="p2"/><rect x="3" y="3" width="1" height="1" class="p1"/><rect x="0" y="4" width="1" height="1" class="p1"/><rect x="1" y="4" width="1" height="1" class="p2"/><rect x="2" y="4" width="1" height="1" class="p2"/><rect x="3" y="4" width="1" height="1" class="p2"/><rect x="4" y="4" width="1" height="1" class="p1"/><rect x="0" y="5" width="1" height="1" class="p1"/><rect x="1" y="5" width="1" height="1" class="p2"/><rect x="2" y="5" width="1" height="1" class="p2"/><rect x="3" y="5" width="1" height="1" class="p2"/><rect x="4" y="5" width="1" height="1" class="p2"/><rect x="5" y="5" width="1" height="1" class="p1"/><rect x="0" y="6" width="1" height="1" class="p1"/><rect x="1" y="6" width="1" height="1" class="p2"/><rect x="2" y="6" width="1" height="1" class="p2"/><rect x="3" y="6" width="1" height="1" class="p2"/><rect x="4" y="6" width="1" height="1" class="p2"/><rect x="5" y="6" width="1" height="1" class="p2"/><rect x="6" y="6" width="1" height="1" class="p1"/><rect x="0" y="7" width="1" height="1" class="p1"/><rect x="1" y="7" width="1" height="1" class="p2"/><rect x="2" y="7" width="1" height="1" class="p2"/><rect x="3" y="7" width="1" height="1" class="p1"/><rect x="4" y="7" width="1" height="1" class="p1"/><rect x="5" y="7" width="1" height="1" class="p1"/><rect x="6" y="7" width="1" height="1" class="p1"/><rect x="7" y="7" width="1" height="1" class="p1"/><rect x="0" y="8" width="1" height="1" class="p1"/><rect x="1" y="8" width="1" height="1" class="p2"/><rect x="2" y="8" width="1" height="1" class="p1"/><rect x="0" y="9" width="1" height="1" class="p1"/><rect x="1" y="9" width="1" height="1" class="p1"/><rect x="0" y="10" width="1" height="1" class="p1"/></svg><h3>Drive adoption</h3><div class="story"><p>People adopt new technology when someone they trust shows them it&#x27;s safe and worth their time. I find the champions, train everyone from first-year associates to senior partners and build the habit.</p></div><p class="pf"><span class="chip">Harvey</span><span>Weekly use at a global firm rose from <b>40%</b> to <b>85%</b> of monthly users</span></p><p class="pf"><span class="chip">Affinity</span><span>One investment firm grew from <b>6</b> users to <b>400</b> licences</span></p></article><article class="card pcard rv" style="--n:3"><svg class="ico" viewBox="0 0 12 7" width="72" height="42" aria-hidden="true" shape-rendering="crispEdges"><rect x="1" y="0" width="1" height="1" class="p1"/><rect x="2" y="0" width="1" height="1" class="p1"/><rect x="9" y="0" width="1" height="1" class="p1"/><rect x="10" y="0" width="1" height="1" class="p1"/><rect x="1" y="1" width="1" height="1" class="p1"/><rect x="2" y="1" width="1" height="1" class="p1"/><rect x="9" y="1" width="1" height="1" class="p1"/><rect x="10" y="1" width="1" height="1" class="p1"/><rect x="0" y="2" width="1" height="1" class="p1"/><rect x="1" y="2" width="1" height="1" class="p1"/><rect x="2" y="2" width="1" height="1" class="p1"/><rect x="3" y="2" width="1" height="1" class="p1"/><rect x="8" y="2" width="1" height="1" class="p1"/><rect x="9" y="2" width="1" height="1" class="p1"/><rect x="10" y="2" width="1" height="1" class="p1"/><rect x="11" y="2" width="1" height="1" class="p1"/><rect x="0" y="3" width="1" height="1" class="p1"/><rect x="1" y="3" width="1" height="1" class="p1"/><rect x="2" y="3" width="1" height="1" class="p1"/><rect x="3" y="3" width="1" height="1" class="p1"/><rect x="4" y="3" width="1" height="1" class="p1"/><rect x="5" y="3" width="1" height="1" class="p1"/><rect x="6" y="3" width="1" height="1" class="p1"/><rect x="7" y="3" width="1" height="1" class="p1"/><rect x="8" y="3" width="1" height="1" class="p1"/><rect x="9" y="3" width="1" height="1" class="p1"/><rect x="10" y="3" width="1" height="1" class="p1"/><rect x="11" y="3" width="1" height="1" class="p1"/><rect x="0" y="4" width="1" height="1" class="p1"/><rect x="1" y="4" width="1" height="1" class="p1"/><rect x="2" y="4" width="1" height="1" class="p1"/><rect x="3" y="4" width="1" height="1" class="p1"/><rect x="8" y="4" width="1" height="1" class="p1"/><rect x="9" y="4" width="1" height="1" class="p1"/><rect x="10" y="4" width="1" height="1" class="p1"/><rect x="11" y="4" width="1" height="1" class="p1"/><rect x="1" y="5" width="1" height="1" class="p1"/><rect x="3" y="5" width="1" height="1" class="p1"/><rect x="8" y="5" width="1" height="1" class="p1"/><rect x="10" y="5" width="1" height="1" class="p1"/><rect x="1" y="6" width="1" height="1" class="p1"/><rect x="3" y="6" width="1" height="1" class="p1"/><rect x="8" y="6" width="1" height="1" class="p1"/><rect x="10" y="6" width="1" height="1" class="p1"/></svg><h3>Orchestrate</h3><div class="story"><p>Value shows up when product, engineering and the customer&#x27;s own people work on the same problem. I bring those teams together and turn what customers ask for into work engineering owns.</p></div><p class="pf"><span class="chip">Harvey</span><span><b>2</b> customer requests shipped after I brought engineering and go-to-market teams together every month</span></p><p class="pf"><span class="chip">Harvey</span><span><b>11</b> accounts briefed every Monday by an agent I built, each brief reviewed by me before it went out</span></p></article><article class="card pcard rv" style="--n:3"><svg class="ico" viewBox="0 0 7 8" width="42" height="48" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1" class="p1"/><rect x="1" y="0" width="1" height="1" class="p1"/><rect x="2" y="0" width="1" height="1" class="p1"/><rect x="3" y="0" width="1" height="1" class="p1"/><rect x="4" y="0" width="1" height="1" class="p1"/><rect x="5" y="0" width="1" height="1" class="p1"/><rect x="6" y="0" width="1" height="1" class="p1"/><rect x="0" y="1" width="1" height="1" class="p1"/><rect x="1" y="1" width="1" height="1" class="p2"/><rect x="2" y="1" width="1" height="1" class="p2"/><rect x="3" y="1" width="1" height="1" class="p2"/><rect x="4" y="1" width="1" height="1" class="p2"/><rect x="5" y="1" width="1" height="1" class="p2"/><rect x="6" y="1" width="1" height="1" class="p1"/><rect x="0" y="2" width="1" height="1" class="p1"/><rect x="1" y="2" width="1" height="1" class="p2"/><rect x="2" y="2" width="1" height="1" class="p2"/><rect x="3" y="2" width="1" height="1" class="p2"/><rect x="4" y="2" width="1" height="1" class="p2"/><rect x="5" y="2" width="1" height="1" class="p2"/><rect x="6" y="2" width="1" height="1" class="p1"/><rect x="0" y="3" width="1" height="1" class="p1"/><rect x="1" y="3" width="1" height="1" class="p2"/><rect x="2" y="3" width="1" height="1" class="p2"/><rect x="3" y="3" width="1" height="1" class="p2"/><rect x="4" y="3" width="1" height="1" class="p2"/><rect x="5" y="3" width="1" height="1" class="p2"/><rect x="6" y="3" width="1" height="1" class="p1"/><rect x="1" y="4" width="1" height="1" class="p1"/><rect x="2" y="4" width="1" height="1" class="p2"/><rect x="3" y="4" width="1" height="1" class="p2"/><rect x="4" y="4" width="1" height="1" class="p2"/><rect x="5" y="4" width="1" height="1" class="p1"/><rect x="1" y="5" width="1" height="1" class="p1"/><rect x="2" y="5" width="1" height="1" class="p2"/><rect x="3" y="5" width="1" height="1" class="p2"/><rect x="4" y="5" width="1" height="1" class="p2"/><rect x="5" y="5" width="1" height="1" class="p1"/><rect x="2" y="6" width="1" height="1" class="p1"/><rect x="3" y="6" width="1" height="1" class="p2"/><rect x="4" y="6" width="1" height="1" class="p1"/><rect x="3" y="7" width="1" height="1" class="p1"/></svg><h3>Turn risk around</h3><div class="story"><p>When a customer escalates, I become the one person they deal with. I rebuild the relationship from the users up to the buyer and bring in the people who can fix the problem.</p></div><p class="pf"><span class="chip">Harvey</span><span>A firm that escalated to our executives brought issues to me within <b>3</b> months, then referred <b>2</b> Quebec firms</span></p><p class="pf"><span class="chip">Affinity</span><span><b>100%</b> of revenue kept on an at-risk account I flagged <b>2</b> quarters out</span></p></article></div></div>
-  <div class="block duo rv"><h2>I use the science to find out what&#x27;s true, and the art to bring people together.</h2>
-   <div class="halves"><div class="half sci-half"><h3>Scientist</h3><p class="say">As products get more technical, simplicity is going to be paramount.</p><p class="say">I have two science degrees, in molecular biology and in environmental science. Both are training in complexity, taking a hard system apart until it makes sense. I learn unfamiliar fields quickly and explain them plainly to the people who have to act on them. I bring that to every product and every customer I take on.</p></div><div class="half art-half"><h3>Artist</h3><p class="say">As AI takes on more of the task work, orchestration is going to be critical.</p><p class="say">I&#x27;ve been a practising artist for more than 20 years, as a musician and as the producer of MOSAIC. Both are orchestration, getting many parts and people to work as one. I build trust with skeptics, cynics and strangers and get them moving together. I bring that to every customer and every team I work with.</p></div></div></div>
- </div>
-</section>
-<section class="panel" id="ai" data-panel aria-label="AI Projects"><div class="wrap">
- <div class="block"><h2>AI Projects</h2><div class="ac"><p class="ac-lede">Every system here is drawn in the same four colours, so you can see who does what.</p>
-
- <div class="ac-legend">
-  <div class="ac-c-skill"><svg class="ac-px" data-g="skill" data-s="5"></svg><b>Skill</b><span>A written method, rule or tool the worker loads</span></div>
-  <div class="ac-c-agent"><svg class="ac-px" data-g="agent" data-s="5"></svg><b>Agent</b><span>A worker with its own context</span></div>
-  <div class="ac-c-code"><svg class="ac-px" data-g="code" data-s="5"></svg><b>Code</b><span>A script, same answer every time</span></div>
-  <div class="ac-c-me"><svg class="ac-px" data-g="me" data-s="5"></svg><b>Me</b><span>What I decide</span></div>
- </div>
-
- <details class="ac-case">
-  <summary>
-   <h3 class="ac-lg"><img src="img/case-raad.png" alt="Pixel portrait of Raad" width="32" height="32" style="image-rendering:pixelated">Customer success manager's stack</h3>
-   <p class="ac-one">A strategic customer success manager is like an air traffic controller. Priorities shift with risk, product and relationship, and yesterday's priority may completely change today. My agents keep the whole book in view and take the first pass, so my time goes to judgment.</p>
-   <div class="ac-meta">
-    <span class="ac-mini" aria-hidden="true"><i class="ac-c-agent"></i><i class="ac-c-me"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i></span>
-    <span class="ac-chip">Claude Cowork · 2 agents and 1 skill · about 2 to 3 hours back on every QBR</span>
-    <span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span>
-   </div>
-  </summary>
+</header><nav class="layers" id="layers" aria-label="Sections"><div class="wrap tabrow"><a class="tab" href="#built" aria-current="page"><b><span class="lg">What I've built</span><span class="sm">Built</span></b><small>AI projects</small></a><a class="tab" href="#think"><b><span class="lg">How I think</span><span class="sm">Think</span></b><small>One thesis</small></a><a class="tab" href="#path"><b><span class="lg">Where I've done it</span><span class="sm">Career</span></b><small>Four roles since 2012</small></a></div></nav><main>
+<section class="panel"><div class="wrap">
+ <div class="block" id="built"><h2>What I've built</h2><div class="ac"><p class="ac-lede">Every system here is drawn in the same four colours, so you can see who does what.</p>
+  <div class="ac-legend">
+   <div class="ac-c-skill"><svg class="ac-px" viewBox="0 0 8 8" width="40" height="40" aria-hidden="true"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="0" y="7" width="1" height="1"/><rect x="1" y="7" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="3" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="5" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/></svg><b>Skill</b><span>A written method, rule or tool the worker loads</span></div>
+   <div class="ac-c-agent"><svg class="ac-px" viewBox="0 0 8 8" width="40" height="40" aria-hidden="true"><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="1" y="1" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="5" y="7" width="1" height="1"/></svg><b>Agent</b><span>A worker with its own context</span></div>
+   <div class="ac-c-code"><svg class="ac-px" viewBox="0 0 8 8" width="40" height="40" aria-hidden="true"><rect x="2" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="7" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/></svg><b>Code</b><span>A script, same answer every time</span></div>
+   <div class="ac-c-me"><svg class="ac-px" viewBox="0 0 8 8" width="40" height="40" aria-hidden="true"><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="3" y="1" width="1" height="1"/><rect x="4" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="1" y="5" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="3" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="7" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="0" y="7" width="1" height="1"/><rect x="1" y="7" width="1" height="1"/><rect x="3" y="7" width="1" height="1"/><rect x="4" y="7" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/><rect x="7" y="7" width="1" height="1"/></svg><b>Me</b><span>What I decide</span></div>
+  </div>
+  <div class="cases"><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-raad.png" alt="Pixel portrait of Raad" width="32" height="32" style="image-rendering:pixelated">Customer success manager's stack</h3><p class="ac-one">A strategic customer success manager is like an air traffic controller. Priorities shift with risk, product and relationship, and yesterday's priority may completely change today. My agents keep the whole book in view and take the first pass, so my time goes to judgment.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-agent"></i><i class="ac-c-me"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i></span><span class="ac-chip">Claude Cowork · 2 agents and 1 skill · about 2 to 3 hours back on every QBR</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
   <div class="ac-body">
    <div class="ac-part">
     <div class="ac-cs-rows">
@@ -1039,18 +1196,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
    </div>
   </div>
- </details>
-
- <details class="ac-case" style="margin-top:14px">
-  <summary>
-   <h3 class="ac-lg"><img src="img/case-claude-code.png" alt="Claude Code logo" width="32" height="20">Post engine</h3>
-   <p class="ac-one">AI is a wonderful tool if you train it for your own purposes. The default AI post is majority machine and absolute AI slop. Mine works like a good editor. It interviews me, builds the draft from my own sentences and measures how much is still my words.</p>
-   <div class="ac-meta">
-    <span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-skill"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i></span>
-    <span class="ac-chip">Claude Code · 11 skills · in test runs, at least 62% of every draft is my own words</span>
-    <span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span>
-   </div>
-  </summary>
+ </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-claude-code.png" alt="Claude Code logo" width="32" height="20">Post engine</h3><p class="ac-one">AI is a wonderful tool if you train it for your own purposes. The default AI post is majority machine and absolute AI slop. Mine works like a good editor. It interviews me, builds the draft from my own sentences and measures how much is still my words.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-skill"></i><i class="ac-c-agent"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i></span><span class="ac-chip">Claude Code · 11 skills · in test runs, at least 62% of every draft is my own words</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
 
   <div class="ac-body">
    <div class="ac-part">
@@ -1116,18 +1262,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
    </div>
   </div>
- </details>
-
- <details class="ac-case" style="margin-top:14px">
-  <summary>
-   <h3 class="ac-lg"><img src="img/case-obsidian.png" alt="Obsidian logo" width="22" height="28">Second brain</h3>
-   <p class="ac-one">Claude sessions don't talk to each other, and neither do Claude Code and Claude chat. I wanted my context to live outside the execution layer. So it lives in one notebook that every session opens first. I picked Obsidian because it is markdown files natively.</p>
-   <div class="ac-meta">
-    <span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-me"></i></span>
-    <span class="ac-chip">Obsidian · Claude · 4 scheduled agents · a personal dashboard every morning</span>
-    <span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span>
-   </div>
-  </summary>
+ </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-obsidian.png" alt="Obsidian logo" width="22" height="28">Second brain</h3><p class="ac-one">Claude sessions don't talk to each other, and neither do Claude Code and Claude chat. I wanted my context to live outside the execution layer. So it lives in one notebook that every session opens first. I picked Obsidian because it is markdown files natively.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-code"></i><i class="ac-c-me"></i></span><span class="ac-chip">Obsidian · Claude · 4 scheduled agents · a personal dashboard every morning</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
   <div class="ac-body">
    <div class="ac-part">
     <h4><small>1</small>The problem</h4>
@@ -1185,18 +1320,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
    </div>
   </div>
- </details>
-
- <details class="ac-case" style="margin-top:14px">
-  <summary>
-   <h3 class="ac-lg"><img src="img/case-island.png" alt="Pixel icon of a floating island" width="36" height="36" style="image-rendering:pixelated">This website</h3>
-   <p class="ac-one">A pixel world inspired by the games of my youth, built to tell a non-linear career across four cities, music, science and SaaS. Claude wrote the code and PixelLab drew the islands. The art direction, the musical direction and every call on what stays were mine.</p>
-   <div class="ac-meta">
-    <span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i><i class="ac-c-code"></i><i class="ac-c-code"></i><i class="ac-c-me"></i><i class="ac-c-code"></i><i class="ac-c-me"></i></span>
-    <span class="ac-chip">Claude · PixelLab · 2 build scripts · 2 review agents</span>
-    <span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span>
-   </div>
-  </summary>
+ </details><details class="ac-case"><summary><h3 class="ac-lg"><img src="img/case-island.png" alt="Pixel icon of a floating island" width="36" height="36" style="image-rendering:pixelated">This website</h3><p class="ac-one">A pixel world inspired by the games of my youth, built to tell a non-linear career across four cities, music, science and SaaS. Claude wrote the code and PixelLab drew the islands. The art direction, the musical direction and every call on what stays were mine.</p><div class="ac-meta"><span class="ac-mini" aria-hidden="true"><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i><i class="ac-c-skill"></i><i class="ac-c-me"></i><i class="ac-c-code"></i><i class="ac-c-code"></i><i class="ac-c-me"></i><i class="ac-c-code"></i><i class="ac-c-me"></i></span><span class="ac-chip">Claude · PixelLab · 2 build scripts · 2 review agents</span><span class="ac-open" aria-hidden="true"><span class="ac-a">Open the case</span><span class="ac-b">Close</span></span></div></summary>
   <div class="ac-body">
    <div class="ac-part">
     <h4><small>1</small>The problem</h4>
@@ -1255,35 +1379,28 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
     </div>
    </div>
   </div>
- </details>
-</div><div class="hub rv"><a class="btn btn-gold" href="https://github.com/daarseraj" target="_blank" rel="noopener">GitHub &rarr;</a><p>I&#x27;m packaging some of these as skills other people can download.</p></div></div>
+ </details></div>
+ </div><div class="hub"><a class="btn btn-gold btn-dk" href="https://github.com/daarseraj" target="_blank" rel="noopener">GitHub &rarr;</a><p>I'm packaging some of these as skills other people can download.</p></div></div>
+ <div class="block" id="think"><h2>How I think</h2>
+  <figure class="thesis"><svg class="q" viewBox="0 0 8 8" width="48" height="48" aria-hidden="true"><rect x="1" y="1" width="1" height="1"/><rect x="2" y="1" width="1" height="1"/><rect x="5" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="1" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="5" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="1" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/></svg><blockquote>AI has made execution cheap, but consensus still moves at human speed.</blockquote><a class="btn btn-gold btn-dk" href="https://www.linkedin.com/in/raadseraj" target="_blank" rel="noopener">Read the post on LinkedIn &rarr;</a></figure></div>
+ <div class="block" id="path"><h2>Where I've done it</h2><ol class="tl"><li class="tl-item" id="at-harvey"><span class="node" aria-hidden="true"></span><div class="when">2026</div><h3>Harvey</h3><div class="role">Founding Enterprise CSM · Toronto</div><p class="tl-line">Brought Harvey into Canada's top law firms and government.</p><ul><li>120% NRR on a $4M+ book, with $770K in expansion and two national firms grown past $1M ARR.</li><li>Zero to 550+ monthly users at one firm in five months, and a renewal risk turned around from 40% to 85% weekly active.</li></ul></li><li class="tl-item" id="at-affinity"><span class="node" aria-hidden="true"></span><div class="when">2021 to 2025</div><h3>Affinity</h3><div class="role">Enterprise, then Senior Strategic CSM · Remote</div><p class="tl-line">Kept tier-one venture capital and private equity firms growing through the downturn.</p><ul><li>97%+ GRR over four years and 120% NRR in my first two, on a $4M+ book.</li><li>Grew a top global investment firm from 6 users to 400 licences.</li></ul></li><li class="tl-item" id="at-benevity"><span class="node" aria-hidden="true"></span><div class="when">2019 to 2021</div><h3>Benevity</h3><div class="role">Client Success Manager · Toronto</div><ul><li>110%+ NRR on a $1.5M enterprise and government portfolio, and cut time-to-value from six weeks to two.</li></ul></li><li class="tl-item" id="at-watertap"><span class="node" aria-hidden="true"></span><div class="when">2012 to 2019</div><h3>WaterTAP</h3><div class="role">Research Analyst to Manager of Client Engagement · Toronto</div><ul><li>Helped 300+ water-tech companies find customers and get funded across five countries.</li></ul></li></ol><div class="ctas after-tl"><a class="btn btn-gold btn-dk" href="mailto:raadseraj@gmail.com">Email me</a><a class="btn btn-line btn-lt" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
 </div></section></main>
 <section class="ask" id="contact"><div class="wrap ask-in ask-solo">
- <div class="ask-text"><h2>Get in touch</h2><p class="ask-body">I do my best work in founding and lead post-sale roles at early-stage AI companies. If that&#x27;s you, I&#x27;d like to hear from you.</p>
+ <div class="ask-text"><h2>Get in touch</h2><p class="ask-body">Building the customer success function at an AI company? Let's talk.</p>
  <p class="ask-mail"><a href="mailto:raadseraj@gmail.com" id="em">raadseraj@gmail.com</a><button class="copy" type="button" data-copy="em">Copy</button></p>
- <div class="ctas"><a class="btn btn-dark" href="mailto:raadseraj@gmail.com">Email me</a><a class="btn btn-line" href="https://www.linkedin.com/in/raadseraj" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-line" href="https://github.com/daarseraj" target="_blank" rel="noopener">GitHub</a><a class="btn btn-line" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
- 
+ <div class="ctas"><a class="btn btn-dark" href="mailto:raadseraj@gmail.com">Email me</a><a class="btn btn-line" href="https://www.linkedin.com/in/raadseraj" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-line" href="https://x.com/raad_seraj" target="_blank" rel="noopener">X</a><a class="btn btn-line" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
 </div></section>
 <audio id="bgm" loop preload="none" src="music.mp3" data-loop="47.9703" data-loop-start="0.5"></audio></div>
 <script>
 (function(){
 var D=document;D.documentElement.classList.add('js');
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-var panels=[].slice.call(D.querySelectorAll('[data-panel]')),tabs=[].slice.call(D.querySelectorAll('.tab'));
-var IDS=panels.map(function(p){return p.id});
-function show(id,scroll){
- if(IDS.indexOf(id)<0)id=IDS[0];
- panels.forEach(function(p){var on=p.id===id;p.hidden=!on;if(on&&scroll&&!reduce){p.classList.remove('wipe');void p.offsetWidth;p.classList.add('wipe')}});
- tabs.forEach(function(t){t.setAttribute('aria-current',t.getAttribute('data-l')===id?'page':'false')});
- if(scroll){var L=D.getElementById('layers');window.scrollTo({top:L.getBoundingClientRect().top+window.scrollY-2,behavior:reduce?'auto':'smooth'})}
- watch();
-}
-function go(id){show(id,true)}
-tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();go(t.getAttribute('data-l'))})});
-[].slice.call(D.querySelectorAll('a[href="#'+IDS[0]+'"]')).forEach(function(a){if(!a.classList.contains('tab'))a.addEventListener('click',function(e){e.preventDefault();go(IDS[0])})});
-window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(IDS.indexOf(h)>-1)show(h,true)});
+var tabs=[].slice.call(D.querySelectorAll('.tab')),secs=tabs.map(function(a){return D.querySelector(a.getAttribute('href'))});
+/* the tab for the section on screen is marked as you scroll */
+function spy(){var k=0;secs.forEach(function(e,i){if(e&&e.getBoundingClientRect().top<innerHeight*.4)k=i});tabs.forEach(function(a,i){a.setAttribute('aria-current',i===k?'page':'false')})}
+window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);
 /* a figure or a tag jumps to the entry it comes from, opening that entry's tab first when it sits in another one */
-[].slice.call(D.querySelectorAll('a[href^="#at-"]')).forEach(function(a){a.addEventListener('click',function(e){var t=D.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();var p=t.closest('[data-panel]');if(p&&p.hidden)show(p.id,false);setTimeout(function(){t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})},40)})});
+[].slice.call(D.querySelectorAll('a[href^="#at-"]')).forEach(function(a){a.addEventListener('click',function(e){var t=D.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();setTimeout(function(){t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})},40)})});
 /* count up and pop when things scroll into view */
 var seen=new WeakSet(),io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){var k=0;es.forEach(function(e){if(!e.isIntersecting||seen.has(e.target))return;seen.add(e.target);io.unobserve(e.target);var el=e.target,d=Math.min(k++,7)*70;el.style.setProperty('--dl',d+'ms');el.classList.add('on');if(reduce)return;var n=el.querySelector('.num');if(n)setTimeout(function(){count(n)},d)})},{threshold:.08}):null;
 function watch(){[].slice.call(D.querySelectorAll('.rv')).forEach(function(el){if(seen.has(el))return;if(!io||reduce){seen.add(el);el.classList.add('on')}else if(el.offsetParent!==null)io.observe(el)})}
@@ -1355,7 +1472,7 @@ var start=picks.filter(function(p){return p.getAttribute('aria-pressed')==='true
 /* copy email */
 [].slice.call(D.querySelectorAll('[data-copy]')).forEach(function(b){b.addEventListener('click',function(){var s=D.getElementById(b.getAttribute('data-copy'));function sel(){var r=D.createRange();r.selectNodeContents(s);var w=getSelection();w.removeAllRanges();w.addRange(r)}
  try{navigator.clipboard.writeText(s.textContent).then(function(){b.textContent='Copied'},function(){sel();b.textContent='Selected'})}catch(e){sel();b.textContent='Selected'}})});
-show(location.hash.slice(1)||IDS[0],false);line();
+watch();spy();line();
 })();
 
 (function(){
@@ -1386,7 +1503,7 @@ quote:['........','.XX..XX.','XXX.XXX.','XXX.XXX.','.XX..XX.','..X...X.','.X...X
 stop:['..XXXX..','.X...XX.','X...X..X','X..X...X','X.X....X','.XX...X.','..XXXX..','........']};
 function draw(svg,name,s){var g=G[name],r='';for(var y=0;y<g.length;y++)for(var x=0;x<8;x++)if(g[y][x]==='X')r+='<rect x="'+x+'" y="'+y+'" width="1" height="1"/>';
  svg.setAttribute('viewBox','0 0 8 8');svg.setAttribute('width',8*s);svg.setAttribute('height',8*s);svg.setAttribute('aria-hidden','true');svg.innerHTML=r;}
-document.querySelectorAll('svg.ac-px').forEach(function(s){draw(s,s.dataset.g,+s.dataset.s||4)});
+document.querySelectorAll('svg.ac-px[data-g]').forEach(function(s){draw(s,s.dataset.g,+s.dataset.s||4)});
 document.querySelectorAll('.ac-flow').forEach(function(fl){
  var cap=fl.parentNode.querySelector('.ac-cap'),txt=cap.querySelector('p'),cnt=cap.querySelector('.ac-cnt'),nds=[].slice.call(fl.querySelectorAll('.ac-nd'));
  function L(n){return n.style.getPropertyValue('--l').trim()} function I(n){return +n.style.getPropertyValue('--i')}
