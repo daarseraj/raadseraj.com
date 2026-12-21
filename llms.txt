@@ -2,7 +2,7 @@
 
 > Raad Seraj turns AI deployments into revenue. Raad works in AI deployment and enterprise customer success, is based in Toronto, Canada, and is open to roles that are remote, hybrid or relocating. Most recently Raad was Founding Enterprise Customer Success Manager at Harvey (legal AI), and before that Senior Strategic Customer Success Manager at Affinity (relationship intelligence software for venture capital and private equity). In Raad's words: equal part scientist, equal part artist.
 
-This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the landing page or the resume and was supplied by Raad. Last updated 2026-12-16.
+This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the landing page or the resume and was supplied by Raad. Last updated 2026-12-21.
 
 ## Quick facts
 
@@ -22,7 +22,7 @@ This file is a plain-text summary of raadseraj.com for AI tools and search engin
 The landing page has five parts, in this order.
 
 - Opening: the headline "I turn AI deployments into revenue", the line "equal part scientist, equal part artist" and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Three figures sit under them. 120% net revenue retention at Harvey and at Affinity. 0 to 550+ monthly users in five months at Harvey. 97%+ gross revenue retention over four years at Affinity.
-- What I've built: four AI project case studies, listed under AI projects below.
+- What I've built: five AI project case studies, listed under AI projects below.
 - How I think: one thesis. "AI has made execution cheap, but consensus still moves at human speed."
 - Where I've done it: a timeline of four roles since 2012, listed under Career below.
 - Get in touch: "Building the customer success function at an AI company? Let's talk." Email raadseraj@gmail.com.
@@ -39,8 +39,9 @@ The resume has the full detail for each role.
 ## AI projects
 
 - Customer success manager's stack: two Claude agents and one skill that keep a whole book of accounts in view and take the first pass, with about 2 to 3 hours back on every quarterly business review.
-- Post engine: a Claude Code system of 11 skills that interviews Raad and drafts posts from Raad's own sentences. At least 74% of each draft is Raad's own words.
 - Second brain: an Obsidian vault that every Claude session opens first, with four scheduled agents and a personal dashboard every morning.
+- Agent relay: Grok Bot orchestrates and Claude executes. Grok Bot takes Raad's asks by voice and group chat, runs live research and writes the brief, Claude reasons over Raad's own records and builds the work, and nothing goes out without Raad's yes.
+- Post engine: a Claude Code system of 11 skills that interviews Raad and drafts posts from Raad's own sentences. At least 74% of each draft is Raad's own words.
 - This website: a pixel world built with Claude and PixelLab, with art and musical direction by Raad.
 
 ## From the resume
