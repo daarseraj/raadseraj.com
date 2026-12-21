@@ -1255,6 +1255,40 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 @media (max-width:640px){.vx-top{display:contents}.vx-case summary{gap:10px}.vx-case .ac-chip{margin-top:-6px}.vx-case .ac-open{order:9;margin-left:0;justify-self:start;margin-top:4px}
  .vx-lanes{--u:min(var(--t,26px),calc((100vw - 116px) / var(--c) - 4px))}.vx-lanes svg{width:calc(var(--u) - 8px);height:calc(var(--u) - 8px)}}
 @media (prefers-reduced-motion:reduce){.vx-lanes i,.vx-radar i.hot,.vx-pin b{animation:none!important}}
+/* Agent relay case (Grok Bot and Claude), added 2026-12-21 */
+.vr-two{display:inline-flex;align-items:center;gap:8px;margin-right:2px}
+.vr-lg{display:block;height:26px;width:auto}
+.vr-pile{max-width:270px;gap:7px 6px}
+.vr-pile i{color:var(--muted)}
+.vr-pile i.hot{color:var(--me);border-color:var(--me)}
+.vr-dots{display:grid;grid-template-columns:repeat(15,10px);gap:3px}
+.vr-dots i{width:10px;height:10px;background:var(--gold)}
+.vr-case .vx-num strong{font-size:clamp(36px,3.6vw,42px)}
+.vr-lanes{grid-template-columns:30px repeat(9,var(--u))}
+.vr-lanes .vr-who{grid-column:1;display:flex;align-items:center;justify-content:flex-start}
+.vr-lanes .vr-who img{height:18px}
+.vr-lanes .vr-who svg{width:16px;height:16px;fill:var(--me)}
+@keyframes vrhop{0%{transform:translateY(-5px)}11.11%,100%{transform:none}}
+.vr-lanes>i{animation:vrhop 3.78s steps(1) infinite;animation-delay:calc(var(--i) * .42s)}
+.vr-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.vr-card{background:var(--night);border:1px solid var(--line);border-top:4px solid currentColor;padding:14px 16px 16px}
+.vr-hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.vr-hd b{font-family:var(--px);font-weight:400;font-size:30px;line-height:1;color:var(--ink)}
+.vr-hd em{font-style:normal;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+.vr-best{font-family:var(--head);font-size:17px;color:var(--ink);margin:10px 0 8px}
+.vr-card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.vr-card li{position:relative;padding-left:16px;font-size:14.5px;line-height:1.4;color:var(--ink)}
+.vr-card li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;background:currentColor}
+.vr-card.ac-c-agent li::before{background:var(--agent,currentColor)}
+.vr-why{margin-top:12px;padding:12px 16px;border-left:4px solid var(--gold);background:var(--night);font-family:var(--head);font-size:16px;line-height:1.4;color:var(--ink);max-width:none}
+.vr-line{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.vr-line li{display:grid;grid-template-columns:62px 78px minmax(0,1fr);gap:10px;align-items:baseline;border-left:4px solid currentColor;padding:4px 0 4px 10px}
+.vr-line s{text-decoration:none;font-family:var(--mono);font-size:11.5px;color:var(--muted);white-space:nowrap}
+.vr-line b{font-family:var(--px);font-weight:400;font-size:20px;line-height:1}
+.vr-line span{font-size:14.5px;line-height:1.4;color:var(--ink)}
+@media (max-width:820px){.vr-duo{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.vr-lanes{grid-template-columns:24px repeat(9,var(--u));--u:min(24px,calc((100vw - 146px) / 9 - 4px))}.vr-line li{grid-template-columns:58px minmax(0,1fr)}.vr-line span{grid-column:1/-1}.vr-dots{grid-template-columns:repeat(15,8px)}.vr-dots i{width:8px;height:8px}}
+@media (prefers-reduced-motion:reduce){.vr-lanes>i{animation:none!important}}
 </style>
 </head>
 <body>
@@ -1276,7 +1310,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
  </div>
 </header><nav class="layers" id="layers" aria-label="Sections"><div class="wrap tabrow"><a class="tab" href="#built" aria-current="page"><b><span class="lg">What I've built</span><span class="sm">Built</span></b><small>AI projects</small></a><a class="tab" href="#think"><b><span class="lg">How I think</span><span class="sm">Think</span></b><small>One thesis</small></a><a class="tab" href="#path"><b><span class="lg">Where I've done it</span><span class="sm">Career</span></b><small>Four roles since 2012</small></a></div></nav><main>
 <section class="panel"><div class="wrap">
- <div class="block" id="built"><h2 id="ai">What I've built</h2><div class="ac vx"><p class="vx-lede">Four problems from my own work and the systems I built to fix them.</p>
+ <div class="block" id="built"><h2 id="ai">What I've built</h2><div class="ac vx"><p class="vx-lede">Five problems from my own work and the systems I built to fix them.</p>
  <div class="vx-key"><span class="vx-keyl">Who does what</span><span class="ac-c-me"><svg class="ac-px" data-g="me" data-s="2"></svg><b>Me</b><i>what I decide</i></span><span class="ac-c-skill"><svg class="ac-px" data-g="skill" data-s="2"></svg><b>Skill</b><i>my written method</i></span><span class="ac-c-skill"><svg class="ac-px" data-g="shield" data-s="2"></svg><b>Rule</b><i>holds in every session</i></span><span class="ac-c-skill"><svg class="ac-px" data-g="grid" data-s="2"></svg><b>Tool</b><i>outside software I direct</i></span><span class="ac-c-agent"><svg class="ac-px" data-g="agent" data-s="2"></svg><b>Agent</b><i>works on its own</i></span><span class="ac-c-code"><svg class="ac-px" data-g="code" data-s="2"></svg><b>Code</b><i>same answer every time</i></span></div>
  <div class="vx-head" aria-hidden="true"><span>Problem<i>what was going wrong</i></span><span class="vx-ho">Outcome<i>what changed</i></span><span>Solution<i>what I built and who does what</i></span></div>
  <div class="cases vx-cases">
@@ -1346,6 +1380,93 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 </div>
 </details>
 <details class="ac-case vx-case"><summary>
+ <div class="vx-top"><h3 class="ac-lg"><img src="img/case-obsidian.png" alt="Obsidian logo" width="22" height="28">Second brain</h3><span class="ac-chip">Obsidian · Claude</span><span class="ac-open" aria-hidden="true"><span class="ac-a">See the proof</span><span class="ac-b">Close</span></span></div>
+ <div class="vx-row">
+  <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-log" aria-hidden="true"><span><i>Mon</i><svg class="ac-px" data-g="advise" data-s="2"></svg><b>Chat</b><s>who are you?</s></span><span><i>Tue</i><svg class="ac-px" data-g="code" data-s="2"></svg><b>Code</b><s>who are you?</s></span><span><i>Wed</i><svg class="ac-px" data-g="advise" data-s="2"></svg><b>Chat</b><s>who are you?</s></span></div></div><p class="vx-cap">Claude threads don't talk to each other, neither do Claude Code and Claude chat, and what the AI knows about me stays locked inside one tool.</p></div>
+  <div class="vx-pan vx-o"><span class="vx-lab">Outcome<i> · what changed</i></span><div class="vx-stage"><div class="vx-split"><span><img src="img/case-claude.png" alt="Claude logo" width="40" height="40"><b>Compute</b></span><em aria-hidden="true"><i>reads first</i></em><span><img src="img/case-obsidian.png" alt="Obsidian logo" width="31" height="40"><b>Context</b></span></div></div><p class="vx-cap">Every Claude session now starts with the same knowledge of my work, and that knowledge sits in my own files instead of inside Claude.</p></div>
+  <div class="vx-pan vx-s"><span class="vx-lab">Solution<i> · what I built and who does what</i></span><div class="vx-stage"><div class="vx-lanes vx-n13" style="--t:26px;--c:9" aria-hidden="true"><i class="ac-c-me" style="--i:0;grid-column:1;grid-row:1"><svg class="ac-px" data-g="mic" data-s="2"></svg></i><i class="ac-c-skill" style="--i:1;grid-column:2;grid-row:2"><svg class="ac-px" data-g="book" data-s="2"></svg></i><i class="ac-c-skill" style="--i:2;grid-column:3;grid-row:2"><svg class="ac-px" data-g="skill" data-s="2"></svg></i><i class="ac-c-skill" style="--i:3;grid-column:4;grid-row:2"><svg class="ac-px" data-g="link" data-s="2"></svg></i><i class="ac-c-code" style="--i:4;grid-column:5;grid-row:2"><svg class="ac-px" data-g="check" data-s="2"></svg></i><i class="ac-c-me" style="--i:5;grid-column:6;grid-row:1"><svg class="ac-px" data-g="flag" data-s="2"></svg></i><i class="ac-c-skill" style="--i:6;grid-column:7;grid-row:2"><svg class="ac-px" data-g="advise" data-s="2"></svg></i><i class="ac-c-code" style="--i:7;grid-column:8;grid-row:2"><svg class="ac-px" data-g="grid" data-s="2"></svg></i><i class="ac-c-me" style="--i:8;grid-column:9;grid-row:1"><svg class="ac-px" data-g="ask" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:9;grid-column:3;grid-row:3"><svg class="ac-px" data-g="clock" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:10;grid-column:5;grid-row:3"><svg class="ac-px" data-g="eye" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:11;grid-column:7;grid-row:3"><svg class="ac-px" data-g="loop" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:12;grid-column:8;grid-row:3"><svg class="ac-px" data-g="send" data-s="2"></svg></i></div><span class="vx-tally">13 steps · 3 mine</span></div><p class="vx-cap">One Obsidian notebook holds all my AI work and saved articles, Claude reads it before every session, 4 scheduled agents maintain it and I decide what goes public.</p></div>
+ </div>
+</summary>
+<div class="ac-body vx-body">
+<h4 class="vx-h">The proof</h4>
+<div class="vx-two">
+ <img class="ac-shot" src="img/case-dashboard.jpg" alt="My daily project dashboard open as an app. Private lines are pixelated." width="1400" height="801" loading="lazy">
+ <div class="vx-stats vx-col">
+  <div><strong>Every morning</strong><p>a personal dashboard, saved as an app on my MacBook</p></div>
+  <div class="vx-reads"><p class="ac-reads"><b>Reads from</b><i>Chat threads</i><i>Claude Code</i><i>Claude memory</i><i>What I save online</i><i>Calendar</i><i>Gmail</i><i>Apple Notes</i></p></div>
+  <div class="vx-keep"><strong><svg class="ac-px" data-g="me" data-s="3"></svg>I keep</strong><p>What goes in, what goes public and the day's priorities.</p></div>
+ </div>
+</div>
+<h4 class="vx-h">How it runs</h4>
+<div class="vx-steps">
+<div class="vx-st ac-c-me" title="Five doors. I tell Claude, type a line, clip a page, drop a file or get interviewed."><s>01</s><svg class="ac-px" data-g="mic" data-s="3"></svg><b>Capture</b><em>me</em></div>
+<div class="vx-st ac-c-skill" title="My words and outside sources are read-only. Claude can never edit them."><s>02</s><svg class="ac-px" data-g="book" data-s="3"></svg><b>Sources</b><em>rule</em></div>
+<div class="vx-st ac-c-skill" title="Each source becomes linked wiki pages. Every claim links back to where it came from."><s>03</s><svg class="ac-px" data-g="skill" data-s="3"></svg><b>Ingest</b><em>rule</em></div>
+<div class="vx-st ac-c-skill" title="Looks for a link between two distant parts of my life. Two at most per run, each with the case against it."><s>04</s><svg class="ac-px" data-g="link" data-s="3"></svg><b>Connect</b><em>rule</em></div>
+<div class="vx-st ac-c-code" title="A script tests every link and every quote against its source. A hook runs it at the end of every turn."><s>05</s><svg class="ac-px" data-g="check" data-s="3"></svg><b>Check</b><em>code</em></div>
+<div class="vx-st ac-c-me" title="Every note is private. Only I can mark one public, and only public notes reach this site."><s>06</s><svg class="ac-px" data-g="flag" data-s="3"></svg><b>Go public</b><em>me</em></div>
+<div class="vx-st ac-c-skill" title="A daily brief of what changed, what was flagged and one question for me."><s>07</s><svg class="ac-px" data-g="advise" data-s="3"></svg><b>Brief</b><em>rule</em></div>
+<div class="vx-st ac-c-code" title="A script builds my one page dashboard. My first version measured Claude's activity instead of mine, so I replaced it with what I shipped."><s>08</s><svg class="ac-px" data-g="grid" data-s="3"></svg><b>Today</b><em>code</em></div>
+<div class="vx-st ac-c-me" title="Each Sunday I answer three questions on the week ahead. Monday's plan follows my answers."><s>09</s><svg class="ac-px" data-g="ask" data-s="3"></svg><b>Priorities</b><em>me</em></div>
+<div class="vx-st ac-c-agent vx-sup" title="Runs every morning without me and files whatever is new."><s>+</s><svg class="ac-px" data-g="clock" data-s="3"></svg><b>Daily filing</b><em>agent</em></div>
+<div class="vx-st ac-c-agent vx-sup" title="Each month a separate agent picks 20 facts Claude wrote in my notes and checks each one against its source."><s>+</s><svg class="ac-px" data-g="eye" data-s="3"></svg><b>Monthly audit</b><em>agent</em></div>
+<div class="vx-st ac-c-agent vx-sup" title="Each Sunday it repairs broken links and writes me a reflection on what I said against what I did."><s>+</s><svg class="ac-px" data-g="loop" data-s="3"></svg><b>Weekly repair</b><em>agent</em></div>
+<div class="vx-st ac-c-agent vx-sup" title="Prepares my dashboard every morning and sends the one thing to start with to my phone."><s>+</s><svg class="ac-px" data-g="send" data-s="3"></svg><b>Dashboard prep</b><em>agent</em></div>
+</div>
+<p class="vx-rule">A rule for what must hold in every session. A support agent for what runs while I am away. Code for what must never vary.</p>
+</div>
+</details>
+<details class="ac-case vx-case vr-case"><summary>
+ <div class="vx-top"><h3 class="ac-lg"><span class="vr-two"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"></span>Agent relay</h3><span class="ac-chip">Grok Bot · Claude Code</span><span class="ac-open" aria-hidden="true"><span class="ac-a">See the proof</span><span class="ac-b">Close</span></span></div>
+ <div class="vx-row">
+  <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-jumble vr-pile" aria-hidden="true"><i>thread</i><i class=hot>in progress?</i><i>thread</i><i class=hot>done?</i><i>thread</i><i>thread</i><i class=hot>which one?</i><i>thread</i><i class=hot>revisit</i></div></div><p class="vx-cap">Working in Claude alone, my threads piled up across projects until I could not track what was in progress, finished or due another look.</p></div>
+  <div class="vx-pan vx-o"><span class="vx-lab">Outcome<i> · what changed</i></span><div class="vx-stage"><div class="vx-num"><strong>15 in 1 day</strong><span class="vr-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div><p class="vx-cap">In one day, 15 of my asks each came back as a finished result I could review, and a redesign of this site's landing page went live the same evening.</p></div>
+  <div class="vx-pan vx-s"><span class="vx-lab">Solution<i> · what I built and who does what</i></span><div class="vx-stage"><div class="vx-lanes vr-lanes" style="--t:24px;--c:9" aria-hidden="true"><b class="vr-who" style="grid-row:1"><svg class="ac-px" data-g="me" data-s="2"></svg></b><b class="vr-who" style="grid-row:2"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"></b><b class="vr-who" style="grid-row:3"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"></b><i class="ac-c-me" style="--i:0;grid-column:2;grid-row:1"><svg class="ac-px" data-g="mic" data-s="2"></svg></i><i class="ac-c-agent" style="--i:1;grid-column:3;grid-row:2"><svg class="ac-px" data-g="pencil" data-s="2"></svg></i><i class="ac-c-agent" style="--i:2;grid-column:4;grid-row:2"><svg class="ac-px" data-g="send" data-s="2"></svg></i><i class="ac-c-skill" style="--i:3;grid-column:5;grid-row:3"><svg class="ac-px" data-g="book" data-s="2"></svg></i><i class="ac-c-skill" style="--i:4;grid-column:6;grid-row:3"><svg class="ac-px" data-g="code" data-s="2"></svg></i><i class="ac-c-skill" style="--i:5;grid-column:7;grid-row:3"><svg class="ac-px" data-g="shield" data-s="2"></svg></i><i class="ac-c-skill" style="--i:6;grid-column:8;grid-row:3"><svg class="ac-px" data-g="flag" data-s="2"></svg></i><i class="ac-c-agent" style="--i:7;grid-column:9;grid-row:2"><svg class="ac-px" data-g="eye" data-s="2"></svg></i><i class="ac-c-me" style="--i:8;grid-column:10;grid-row:1"><svg class="ac-px" data-g="check" data-s="2"></svg></i></div><span class="vx-tally">9 steps · 2 mine · 3 Grok Bot · 4 Claude</span></div><p class="vx-cap">Grok Bot takes my asks by voice and group chat, runs live research and writes the brief. Claude reasons over my own records and builds the work. I approve every result.</p></div>
+ </div>
+</summary>
+<div class="ac-body vx-body">
+<h4 class="vx-h">Why two models</h4>
+<div class="vr-duo">
+ <div class="vr-card ac-c-agent"><p class="vr-hd"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><b>Grok Bot</b><em>orchestrates</em></p>
+  <p class="vr-best">Best at the conversation.</p>
+  <ul><li>Voice calls and group chats where several bots work on one question at the same time</li><li>Live research on the public web and X</li><li>Keeps the list of what I asked for and checks every result against the brief</li></ul></div>
+ <div class="vr-card ac-c-skill"><p class="vr-hd"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"><b>Claude</b><em>executes</em></p>
+  <p class="vr-best">Best at the work itself.</p>
+  <ul><li>Long reasoning over my own records, meaning my email, calendar, files and notes</li><li>Writing in my voice, with every fact checked to a source</li><li>Builds, such as this site, graphics and prep documents</li></ul></div>
+</div>
+<p class="vr-why">Each job has one owner, so nothing is done twice and each model works where it is strongest. I speak an ask once and get back a result I can review, without carrying context from one tool to the next.</p>
+<h4 class="vx-h">The proof</h4>
+<div class="vx-two">
+ <div class="vx-card"><p class="vx-mini">One ask from start to finish, on the evening of Dec 16</p>
+  <ol class="vr-line">
+   <li class="ac-c-me"><s>9:03 PM</s><b>Me</b><span>I ask for a set of market research graphics to be redone in my own design system.</span></li>
+   <li class="ac-c-agent"><s>9:07 PM</s><b>Grok Bot</b><span>Finds my brand files, writes the brief and starts Claude.</span></li>
+   <li class="ac-c-skill"><s>9:15 PM</s><b>Claude</b><span>Returns three graphics in my brand system.</span></li>
+   <li class="ac-c-agent"><s>9:20 PM</s><b>Grok Bot</b><span>Checks every figure and all six quotes against the source research.</span></li>
+   <li class="ac-c-me"><s>After</s><b>Me</b><span>I review the set. Nothing is posted without my yes.</span></li>
+  </ol></div>
+ <div class="vx-stats vx-col">
+  <div><strong>17 min</strong><p>from my ask to a checked result, in this one example</p></div>
+  <div><strong>15</strong><p>results delivered on Dec 16, including a redesign of this site's landing page that went live that evening</p></div>
+  <div class="vx-keep"><strong><svg class="ac-px" data-g="me" data-s="3"></svg>I keep</strong><p>The ask and every decision. Nothing is sent, posted or merged without my yes.</p></div>
+ </div>
+</div>
+<h4 class="vx-h">How it runs</h4>
+<div class="vx-steps">
+<div class="vx-st ac-c-me" title="I say what I want on a call or in a group chat."><s>01</s><svg class="ac-px" data-g="mic" data-s="3"></svg><b>Ask</b><em>me</em></div>
+<div class="vx-st ac-c-agent" title="Grok Bot turns the ask into a written brief with the sources, the rules and the checks."><s>02</s><svg class="ac-px" data-g="pencil" data-s="3"></svg><b>Brief</b><em>grok bot</em></div>
+<div class="vx-st ac-c-agent" title="Grok Bot saves the brief to a shared folder and starts Claude. Nobody copies and pastes between the two."><s>03</s><svg class="ac-px" data-g="send" data-s="3"></svg><b>Start</b><em>grok bot</em></div>
+<div class="vx-st ac-c-skill" title="Claude reads my rules, Grok Bot's log and the brief before it does anything."><s>04</s><svg class="ac-px" data-g="book" data-s="3"></svg><b>Read</b><em>claude</em></div>
+<div class="vx-st ac-c-skill" title="Claude does the research, the writing or the build the brief asks for."><s>05</s><svg class="ac-px" data-g="code" data-s="3"></svg><b>Build</b><em>claude</em></div>
+<div class="vx-st ac-c-skill" title="Claude checks its own result against the brief and the sources."><s>06</s><svg class="ac-px" data-g="shield" data-s="3"></svg><b>Check</b><em>claude</em></div>
+<div class="vx-st ac-c-skill" title="Claude writes the result with a source for every fact and logs its open questions."><s>07</s><svg class="ac-px" data-g="flag" data-s="3"></svg><b>Report</b><em>claude</em></div>
+<div class="vx-st ac-c-agent" title="Grok Bot checks the result against the brief and the facts and brings it to me."><s>08</s><svg class="ac-px" data-g="eye" data-s="3"></svg><b>Verify</b><em>grok bot</em></div>
+<div class="vx-st ac-c-me" title="I approve it, change it or drop it."><s>09</s><svg class="ac-px" data-g="check" data-s="3"></svg><b>Decide</b><em>me</em></div>
+</div>
+<p class="vx-rule">Grok Bot briefs and checks. Claude builds. The decision stays with me.</p>
+</div>
+</details>
+<details class="ac-case vx-case"><summary>
  <div class="vx-top"><h3 class="ac-lg"><img src="img/case-claude-code.png" alt="Claude Code logo" width="32" height="20">Post engine</h3><span class="ac-chip">Claude Code</span><span class="ac-open" aria-hidden="true"><span class="ac-a">See the proof</span><span class="ac-b">Close</span></span></div>
  <div class="vx-row">
   <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-page" aria-hidden="true"><u></u><u class="bad"></u><u></u><u></u><u class="bad"></u><u class="short"></u><b>AI SLOP</b></div></div><p class="vx-cap">AI drafts of my LinkedIn posts were generic, lazy and not in my voice.</p></div>
@@ -1387,43 +1508,6 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 <div class="vx-st ac-c-agent vx-sup" title="Every Thursday a scheduled agent scans my niche and pencils ideas into my calendar. Nobody is watching, so it carries the job alone."><s>+</s><svg class="ac-px" data-g="clock" data-s="3"></svg><b>Planner</b><em>agent</em></div>
 </div>
 <p class="vx-rule">A skill when the job needs my method. A support agent when it needs independence or has to run without me.</p>
-</div>
-</details>
-<details class="ac-case vx-case"><summary>
- <div class="vx-top"><h3 class="ac-lg"><img src="img/case-obsidian.png" alt="Obsidian logo" width="22" height="28">Second brain</h3><span class="ac-chip">Obsidian · Claude</span><span class="ac-open" aria-hidden="true"><span class="ac-a">See the proof</span><span class="ac-b">Close</span></span></div>
- <div class="vx-row">
-  <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-log" aria-hidden="true"><span><i>Mon</i><svg class="ac-px" data-g="advise" data-s="2"></svg><b>Chat</b><s>who are you?</s></span><span><i>Tue</i><svg class="ac-px" data-g="code" data-s="2"></svg><b>Code</b><s>who are you?</s></span><span><i>Wed</i><svg class="ac-px" data-g="advise" data-s="2"></svg><b>Chat</b><s>who are you?</s></span></div></div><p class="vx-cap">Claude threads don't talk to each other, neither do Claude Code and Claude chat, and what the AI knows about me stays locked inside one tool.</p></div>
-  <div class="vx-pan vx-o"><span class="vx-lab">Outcome<i> · what changed</i></span><div class="vx-stage"><div class="vx-split"><span><img src="img/case-claude.png" alt="Claude logo" width="40" height="40"><b>Compute</b></span><em aria-hidden="true"><i>reads first</i></em><span><img src="img/case-obsidian.png" alt="Obsidian logo" width="31" height="40"><b>Context</b></span></div></div><p class="vx-cap">Every Claude session now starts with the same knowledge of my work, and that knowledge sits in my own files instead of inside Claude.</p></div>
-  <div class="vx-pan vx-s"><span class="vx-lab">Solution<i> · what I built and who does what</i></span><div class="vx-stage"><div class="vx-lanes vx-n13" style="--t:26px;--c:9" aria-hidden="true"><i class="ac-c-me" style="--i:0;grid-column:1;grid-row:1"><svg class="ac-px" data-g="mic" data-s="2"></svg></i><i class="ac-c-skill" style="--i:1;grid-column:2;grid-row:2"><svg class="ac-px" data-g="book" data-s="2"></svg></i><i class="ac-c-skill" style="--i:2;grid-column:3;grid-row:2"><svg class="ac-px" data-g="skill" data-s="2"></svg></i><i class="ac-c-skill" style="--i:3;grid-column:4;grid-row:2"><svg class="ac-px" data-g="link" data-s="2"></svg></i><i class="ac-c-code" style="--i:4;grid-column:5;grid-row:2"><svg class="ac-px" data-g="check" data-s="2"></svg></i><i class="ac-c-me" style="--i:5;grid-column:6;grid-row:1"><svg class="ac-px" data-g="flag" data-s="2"></svg></i><i class="ac-c-skill" style="--i:6;grid-column:7;grid-row:2"><svg class="ac-px" data-g="advise" data-s="2"></svg></i><i class="ac-c-code" style="--i:7;grid-column:8;grid-row:2"><svg class="ac-px" data-g="grid" data-s="2"></svg></i><i class="ac-c-me" style="--i:8;grid-column:9;grid-row:1"><svg class="ac-px" data-g="ask" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:9;grid-column:3;grid-row:3"><svg class="ac-px" data-g="clock" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:10;grid-column:5;grid-row:3"><svg class="ac-px" data-g="eye" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:11;grid-column:7;grid-row:3"><svg class="ac-px" data-g="loop" data-s="2"></svg></i><i class="ac-c-agent vx-sup" style="--i:12;grid-column:8;grid-row:3"><svg class="ac-px" data-g="send" data-s="2"></svg></i></div><span class="vx-tally">13 steps · 3 mine</span></div><p class="vx-cap">One Obsidian notebook holds all my AI work and saved articles, Claude reads it before every session, 4 scheduled agents maintain it and I decide what goes public.</p></div>
- </div>
-</summary>
-<div class="ac-body vx-body">
-<h4 class="vx-h">The proof</h4>
-<div class="vx-two">
- <img class="ac-shot" src="img/case-dashboard.jpg" alt="My daily project dashboard open as an app. Private lines are pixelated." width="1400" height="801" loading="lazy">
- <div class="vx-stats vx-col">
-  <div><strong>Every morning</strong><p>a personal dashboard, saved as an app on my MacBook</p></div>
-  <div class="vx-reads"><p class="ac-reads"><b>Reads from</b><i>Chat threads</i><i>Claude Code</i><i>Claude memory</i><i>What I save online</i><i>Calendar</i><i>Gmail</i><i>Apple Notes</i></p></div>
-  <div class="vx-keep"><strong><svg class="ac-px" data-g="me" data-s="3"></svg>I keep</strong><p>What goes in, what goes public and the day's priorities.</p></div>
- </div>
-</div>
-<h4 class="vx-h">How it runs</h4>
-<div class="vx-steps">
-<div class="vx-st ac-c-me" title="Five doors. I tell Claude, type a line, clip a page, drop a file or get interviewed."><s>01</s><svg class="ac-px" data-g="mic" data-s="3"></svg><b>Capture</b><em>me</em></div>
-<div class="vx-st ac-c-skill" title="My words and outside sources are read-only. Claude can never edit them."><s>02</s><svg class="ac-px" data-g="book" data-s="3"></svg><b>Sources</b><em>rule</em></div>
-<div class="vx-st ac-c-skill" title="Each source becomes linked wiki pages. Every claim links back to where it came from."><s>03</s><svg class="ac-px" data-g="skill" data-s="3"></svg><b>Ingest</b><em>rule</em></div>
-<div class="vx-st ac-c-skill" title="Looks for a link between two distant parts of my life. Two at most per run, each with the case against it."><s>04</s><svg class="ac-px" data-g="link" data-s="3"></svg><b>Connect</b><em>rule</em></div>
-<div class="vx-st ac-c-code" title="A script tests every link and every quote against its source. A hook runs it at the end of every turn."><s>05</s><svg class="ac-px" data-g="check" data-s="3"></svg><b>Check</b><em>code</em></div>
-<div class="vx-st ac-c-me" title="Every note is private. Only I can mark one public, and only public notes reach this site."><s>06</s><svg class="ac-px" data-g="flag" data-s="3"></svg><b>Go public</b><em>me</em></div>
-<div class="vx-st ac-c-skill" title="A daily brief of what changed, what was flagged and one question for me."><s>07</s><svg class="ac-px" data-g="advise" data-s="3"></svg><b>Brief</b><em>rule</em></div>
-<div class="vx-st ac-c-code" title="A script builds my one page dashboard. My first version measured Claude's activity instead of mine, so I replaced it with what I shipped."><s>08</s><svg class="ac-px" data-g="grid" data-s="3"></svg><b>Today</b><em>code</em></div>
-<div class="vx-st ac-c-me" title="Each Sunday I answer three questions on the week ahead. Monday's plan follows my answers."><s>09</s><svg class="ac-px" data-g="ask" data-s="3"></svg><b>Priorities</b><em>me</em></div>
-<div class="vx-st ac-c-agent vx-sup" title="Runs every morning without me and files whatever is new."><s>+</s><svg class="ac-px" data-g="clock" data-s="3"></svg><b>Daily filing</b><em>agent</em></div>
-<div class="vx-st ac-c-agent vx-sup" title="Each month a separate agent picks 20 facts Claude wrote in my notes and checks each one against its source."><s>+</s><svg class="ac-px" data-g="eye" data-s="3"></svg><b>Monthly audit</b><em>agent</em></div>
-<div class="vx-st ac-c-agent vx-sup" title="Each Sunday it repairs broken links and writes me a reflection on what I said against what I did."><s>+</s><svg class="ac-px" data-g="loop" data-s="3"></svg><b>Weekly repair</b><em>agent</em></div>
-<div class="vx-st ac-c-agent vx-sup" title="Prepares my dashboard every morning and sends the one thing to start with to my phone."><s>+</s><svg class="ac-px" data-g="send" data-s="3"></svg><b>Dashboard prep</b><em>agent</em></div>
-</div>
-<p class="vx-rule">A rule for what must hold in every session. A support agent for what runs while I am away. Code for what must never vary.</p>
 </div>
 </details>
 <details class="ac-case vx-case"><summary>
