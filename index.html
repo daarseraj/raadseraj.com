@@ -490,6 +490,8 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .vr-card li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;background:var(--skill)}
 .vr-card .vr-room li{display:flex;align-items:center;gap:12px;border:1px solid var(--agent);background:var(--navy);padding:8px 12px}
 .vr-card .vr-room li::before{display:none}
+.vr-card .vr-also{margin-top:12px}
+.vr-card .vr-also li::before{background:var(--agent)}
 .vr-room svg{flex:none;fill:var(--agent)}
 .vr-room b{display:block;font-family:var(--head);font-size:15px}
 .vr-meet{margin-top:7px;padding:9px 12px;background:var(--agent);color:var(--night);font-size:14.5px;line-height:1.4;font-weight:600}
@@ -743,11 +745,11 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
   <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-jumble vr-pile" aria-hidden="true"><i>thread</i><i class=hot>in progress?</i><i>thread</i><i class=hot>done?</i><i>thread</i><i>thread</i><i class=hot>who checked?</i><i>thread</i><i class=hot>revisit</i></div></div><p class="vx-cap">With one AI platform, my threads piled up and context got lost between tabs. The model that wrote a draft was also the one checking it.</p></div>
   <div class="vx-pan vx-o"><span class="vx-lab">Outcome<i> · what changed</i></span><div class="vx-stage"><div class="vx-num"><strong>2 vendors, 1 gate</strong><span class="vr-both" aria-hidden="true"><img class="vr-lg" src="img/case-grok.svg" alt="" width="30" height="28"><u></u><svg class="vr-git" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><u></u><img class="vr-lg" src="img/case-claude.png" alt="" width="28" height="28"></span></div></div><p class="vx-cap">Agents on one platform review what the other one builds. GitHub keeps the record, and nothing goes out without my yes.</p></div>
   <div class="vx-pan vx-s"><span class="vx-lab">Solution<i> · what I built and who does what</i></span><div class="vx-stage"><ol class="vr-flow">
-   <li class="ac-c-agent" title="Grok Bot takes my ask and writes a brief with the sources and the rules."><svg class="ac-px" data-g="send" data-s="3"></svg><b>Route</b><em>Grok Bot</em></li>
+   <li class="ac-c-me" title="Some jobs start with Grok Bot and some with Claude."><svg class="ac-px" data-g="send" data-s="3"></svg><b>Route</b><em>me</em></li>
    <li class="ac-c-skill" title="Claude builds the draft and checks each claim against its primary source."><svg class="ac-px" data-g="code" data-s="3"></svg><b>Build with source checks</b><em>Claude</em></li>
    <li class="ac-c-agent" title="Specialist agents read the draft in one room and agree on the fixes."><svg class="ac-px" data-g="eye" data-s="3"></svg><b>Multi-POV review</b><em>Grok Bot</em></li>
    <li class="ac-c-me" title="I approve it, change it or drop it."><svg class="ac-px" data-g="check" data-s="3"></svg><b>Human approval</b><em>me</em></li>
-  </ol></div><p class="vx-cap">Claude checks its sources, then a room of specialist agents tries to break the draft. I see what they found before I decide.</p></div>
+  </ol></div><p class="vx-cap">Some jobs start with Grok Bot and some with Claude. Claude checks its sources, then a room of specialist agents tries to break the draft. I see what they found before I decide.</p></div>
  </div>
 </summary>
 <div class="ac-body vx-body">
@@ -761,7 +763,8 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
    <li><svg class="ac-px" data-g="grid" data-s="2"></svg><span><b>Visual design critic</b>Marks where the layout loses the reader</span></li>
    <li><svg class="ac-px" data-g="flag" data-s="2"></svg><span><b>Positioning reviewer</b>Tests whether the story fits the audience</span></li>
   </ul>
-  <p class="vr-meet">I pull in whichever specialists the deliverable needs. They tear into it together and settle on one list of fixes before I sign off.</p></div>
+  <p class="vr-meet">I pull in whichever specialists the deliverable needs. They tear into it together and settle on one list of fixes before I sign off.</p>
+  <ul class="vr-also"><li>Takes on a character and gives feedback that is radically different</li><li>Researches live, with direct access to&nbsp;X</li><li>Hands work from one bot to the next</li></ul></div>
  <div class="vr-card ac-c-skill"><p class="vr-hd"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"><b>Claude</b><em>deep build</em></p>
   <p class="vr-best">Works through a build from start to finish.</p>
   <ul><li>Writes and changes code in the cloud with my laptop closed</li><li>Researches across my own files and traces each fact to its source</li><li>Builds pages and graphics in my brand</li><li>Runs the same quality checks every time and reports what failed</li><li>Lists what it could not verify at the end of every job</li></ul></div>
