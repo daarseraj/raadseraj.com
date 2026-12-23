@@ -465,14 +465,20 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .vr-pile{max-width:270px;gap:7px 6px}
 .vr-pile i{color:var(--muted)}
 .vr-pile i.hot{color:var(--me);border-color:var(--me)}
-.vr-dots{display:grid;grid-template-columns:repeat(15,10px);gap:3px}
-.vr-dots i{width:10px;height:10px;background:var(--gold)}
-.vr-case .vx-num strong{font-size:clamp(36px,3.6vw,42px)}
-.vr-lanes{grid-template-columns:30px repeat(9,var(--u))}
-.vr-lanes .vr-who{grid-column:1;display:flex;align-items:center;justify-content:flex-start}
-.vr-lanes .vr-who img{height:18px}
-.vr-lanes .vr-who svg{width:16px;height:16px;fill:var(--me)}
-.vr-lanes>i{animation:vrhop 3.78s steps(1) infinite;animation-delay:calc(var(--i) * .42s)}
+.vr-lead{margin:0 0 12px}
+.vr-both{display:flex;align-items:center;gap:10px}
+.vr-both u{width:18px;height:2px;background:var(--gold)}
+.vr-both img{height:28px;width:auto}
+.vr-git{display:block;width:34px;height:34px;fill:var(--ink)}
+.vr-case .vx-num{gap:16px}
+.vr-case .vx-num strong{font-size:clamp(30px,2.5vw,34px)}
+.vr-flow{list-style:none;margin:0;padding:0;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.vr-flow li{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-height:104px;border:2px solid currentColor;background:var(--navy);padding:8px}
+.vr-flow b{font-family:var(--head);font-size:13px;line-height:1.15;color:var(--ink)}
+.vr-flow em{margin-top:auto;font-style:normal;font-family:var(--mono);font-size:11px;line-height:1}
+.vr-flow li.ac-c-me{background:var(--me)}
+.vr-flow li.ac-c-me svg{fill:var(--night)}
+.vr-flow li.ac-c-me b,.vr-flow li.ac-c-me em{color:var(--night)}
 .vr-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .vr-card{background:var(--night);border:1px solid var(--line);border-top:4px solid currentColor;padding:14px 16px 16px}
 .vr-hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -481,14 +487,20 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .vr-best{font-family:var(--head);font-size:17px;color:var(--ink);margin:10px 0 8px}
 .vr-card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
 .vr-card li{position:relative;padding-left:16px;font-size:14.5px;line-height:1.4;color:var(--ink)}
-.vr-card li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;background:currentColor}
-.vr-card.ac-c-agent li::before{background:var(--agent,currentColor)}
-.vr-why{margin-top:12px;padding:12px 16px;border-left:4px solid var(--gold);background:var(--night);font-family:var(--head);font-size:16px;line-height:1.4;color:var(--ink);max-width:none}
-.vr-line{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.vr-line li{display:grid;grid-template-columns:62px 78px minmax(0,1fr);gap:10px;align-items:baseline;border-left:4px solid currentColor;padding:4px 0 4px 10px}
-.vr-line s{text-decoration:none;font-family:var(--mono);font-size:11.5px;color:var(--muted);white-space:nowrap}
-.vr-line b{font-family:var(--px);font-weight:400;font-size:20px;line-height:1}
-.vr-line span{font-size:14.5px;line-height:1.4;color:var(--ink)}
+.vr-card li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;background:var(--skill)}
+.vr-card .vr-room li{display:flex;align-items:center;gap:12px;border:1px solid var(--agent);background:var(--navy);padding:8px 12px}
+.vr-card .vr-room li::before{display:none}
+.vr-room svg{flex:none;fill:var(--agent)}
+.vr-room b{display:block;font-family:var(--head);font-size:15px}
+.vr-meet{margin-top:7px;padding:9px 12px;background:var(--agent);color:var(--night);font-size:14.5px;line-height:1.4;font-weight:600}
+.vr-why{padding:12px 16px;border-left:4px solid var(--gold);background:var(--night);font-family:var(--head);font-size:16px;line-height:1.4;color:var(--ink);max-width:none}
+.vr-log{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.vr-log li{display:grid;grid-template-columns:104px minmax(0,1fr) 122px;gap:12px;align-items:baseline;border-left:4px solid currentColor;padding:4px 0 4px 10px}
+.vr-log b{font-family:var(--px);font-weight:400;font-size:19px;line-height:1}
+.vr-log span{font-size:14.5px;line-height:1.4;color:var(--ink)}
+.vr-log em{justify-self:end;font-style:normal;font-family:var(--mono);font-size:11.5px;line-height:1.3;text-align:right}
+.vr-log .ac-c-both{color:var(--ink);background:var(--navy);padding-top:8px;padding-bottom:8px;padding-right:8px;margin-right:-8px}
+.vr-close{display:none}
 @media (min-width:1060px){
  .vx-head,.vx-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr);column-gap:30px}
  .vx-head{display:grid;padding:0 23px;margin-bottom:8px;font-family:var(--px);font-size:24px;line-height:1;letter-spacing:.04em;color:var(--muted)}
@@ -519,11 +531,15 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
  .vx-case .ac-open{order:9;margin-left:0;justify-self:start;margin-top:4px}
  .vx-lanes{--u:min(var(--t,26px),calc((100vw - 116px) / var(--c) - 4px))}
  .vx-lanes svg{width:calc(var(--u) - 8px);height:calc(var(--u) - 8px)}
- .vr-lanes{grid-template-columns:24px repeat(9,var(--u));--u:min(24px,calc((100vw - 146px) / 9 - 4px))}
- .vr-line li{grid-template-columns:58px minmax(0,1fr)}
- .vr-line span{grid-column:1/-1}
- .vr-dots{grid-template-columns:repeat(15,8px)}
- .vr-dots i{width:8px;height:8px}}
+ .vr-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vr-flow li{min-height:92px}
+ .vr-log li{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}
+ .vr-log em{grid-column:2;grid-row:1}
+ .vr-log span{grid-column:1/-1}
+ .vr-case[open] .vx-top{display:flex}
+ .vr-case[open] .vx-top .ac-chip{order:10;width:100%;margin:0}
+ .vr-case[open] .vx-top .ac-open{order:2;margin:0 0 0 auto}
+ .vr-close{display:block;margin:18px 0 4px;cursor:pointer}}
 @media (max-width:639px){
  .ac-cs-qbr{max-width:none}}
 @media (max-width:400px){
@@ -586,7 +602,6 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 @keyframes vxhop6{0%{transform:translateY(-5px)}16.67%,100%{transform:none}}
 @keyframes vxhop12{0%{transform:translateY(-5px)}8.33%,100%{transform:none}}
 @keyframes vxhop13{0%{transform:translateY(-5px)}7.69%,100%{transform:none}}
-@keyframes vrhop{0%{transform:translateY(-5px)}11.11%,100%{transform:none}}
 @media (min-width:960px){
  @keyframes bob{from{transform:translateY(-7px)}to{transform:translateY(7px)}}}
 @media (prefers-reduced-motion:reduce){
@@ -724,51 +739,53 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 <details class="ac-case vx-case vr-case"><summary>
  <div class="vx-top"><h3 class="ac-lg"><span class="vr-two"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"></span>Agent relay</h3><span class="ac-chip">Grok Bot · Claude Code</span><span class="ac-open" aria-hidden="true"><span class="ac-a">See the proof</span><span class="ac-b">Close</span></span></div>
  <div class="vx-row">
-  <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-jumble vr-pile" aria-hidden="true"><i>thread</i><i class=hot>in progress?</i><i>thread</i><i class=hot>done?</i><i>thread</i><i>thread</i><i class=hot>which one?</i><i>thread</i><i class=hot>revisit</i></div></div><p class="vx-cap">Working in Claude alone, my threads piled up across projects until I could not track what was in progress, finished or due another look.</p></div>
-  <div class="vx-pan vx-o"><span class="vx-lab">Outcome<i> · what changed</i></span><div class="vx-stage"><div class="vx-num"><strong>15 in 1 day</strong><span class="vr-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div><p class="vx-cap">In one day, 15 of my asks each came back as a finished result I could review, and a redesign of this site's landing page went live the same evening.</p></div>
-  <div class="vx-pan vx-s"><span class="vx-lab">Solution<i> · what I built and who does what</i></span><div class="vx-stage"><div class="vx-lanes vr-lanes" style="--t:24px;--c:9" aria-hidden="true"><b class="vr-who" style="grid-row:1"><svg class="ac-px" data-g="me" data-s="2"></svg></b><b class="vr-who" style="grid-row:2"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"></b><b class="vr-who" style="grid-row:3"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"></b><i class="ac-c-me" style="--i:0;grid-column:2;grid-row:1"><svg class="ac-px" data-g="mic" data-s="2"></svg></i><i class="ac-c-agent" style="--i:1;grid-column:3;grid-row:2"><svg class="ac-px" data-g="pencil" data-s="2"></svg></i><i class="ac-c-agent" style="--i:2;grid-column:4;grid-row:2"><svg class="ac-px" data-g="send" data-s="2"></svg></i><i class="ac-c-skill" style="--i:3;grid-column:5;grid-row:3"><svg class="ac-px" data-g="book" data-s="2"></svg></i><i class="ac-c-skill" style="--i:4;grid-column:6;grid-row:3"><svg class="ac-px" data-g="code" data-s="2"></svg></i><i class="ac-c-skill" style="--i:5;grid-column:7;grid-row:3"><svg class="ac-px" data-g="shield" data-s="2"></svg></i><i class="ac-c-skill" style="--i:6;grid-column:8;grid-row:3"><svg class="ac-px" data-g="flag" data-s="2"></svg></i><i class="ac-c-agent" style="--i:7;grid-column:9;grid-row:2"><svg class="ac-px" data-g="eye" data-s="2"></svg></i><i class="ac-c-me" style="--i:8;grid-column:10;grid-row:1"><svg class="ac-px" data-g="check" data-s="2"></svg></i></div><span class="vx-tally">9 steps · 2 mine · 3 Grok Bot · 4 Claude</span></div><p class="vx-cap">Grok Bot takes my asks by voice and group chat, runs live research and writes the brief. Claude reasons over my own records and builds the work. I approve every result.</p></div>
+  <div class="vx-pan vx-p"><span class="vx-lab">Problem<i> · what was going wrong</i></span><div class="vx-stage"><div class="vx-jumble vr-pile" aria-hidden="true"><i>thread</i><i class=hot>in progress?</i><i>thread</i><i class=hot>done?</i><i>thread</i><i>thread</i><i class=hot>who checked?</i><i>thread</i><i class=hot>revisit</i></div></div><p class="vx-cap">With one AI platform, my threads piled up and context got lost between tabs. The model that wrote a draft was also the one checking it.</p></div>
+  <div class="vx-pan vx-o"><span class="vx-lab">Outcome<i> · what changed</i></span><div class="vx-stage"><div class="vx-num"><strong>2 vendors, 1 gate</strong><span class="vr-both" aria-hidden="true"><img class="vr-lg" src="img/case-grok.svg" alt="" width="30" height="28"><u></u><svg class="vr-git" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><u></u><img class="vr-lg" src="img/case-claude.png" alt="" width="28" height="28"></span></div></div><p class="vx-cap">Agents on one platform review what the other one builds. GitHub keeps the record, and nothing goes out without my yes.</p></div>
+  <div class="vx-pan vx-s"><span class="vx-lab">Solution<i> · what I built and who does what</i></span><div class="vx-stage"><ol class="vr-flow">
+   <li class="ac-c-agent" title="Grok Bot takes my ask and writes a brief with the sources and the rules."><svg class="ac-px" data-g="send" data-s="3"></svg><b>Route</b><em>Grok Bot</em></li>
+   <li class="ac-c-skill" title="Claude builds the draft and checks each claim against its primary source."><svg class="ac-px" data-g="code" data-s="3"></svg><b>Build with source checks</b><em>Claude</em></li>
+   <li class="ac-c-agent" title="Specialist agents read the draft in one room and agree on the fixes."><svg class="ac-px" data-g="eye" data-s="3"></svg><b>Multi-POV review</b><em>Grok Bot</em></li>
+   <li class="ac-c-me" title="I approve it, change it or drop it."><svg class="ac-px" data-g="check" data-s="3"></svg><b>Human approval</b><em>me</em></li>
+  </ol></div><p class="vx-cap">Claude checks its sources, then a room of specialist agents tries to break the draft. I see what they found before I decide.</p></div>
  </div>
 </summary>
 <div class="ac-body vx-body">
-<h4 class="vx-h">Why two models</h4>
+<h4 class="vx-h">Why two platforms</h4>
+<p class="vr-why vr-lead">Large companies already run several AI models, and someone has to answer for what each one produces. I run my own work under the same rules. Claude is the deep build agent. Grok Bot is the independent review, on a different vendor's model. Both write to one Git audit log, and I hold the only approval.</p>
 <div class="vr-duo">
- <div class="vr-card ac-c-agent"><p class="vr-hd"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><b>Grok Bot</b><em>orchestrates</em></p>
-  <p class="vr-best">Best at the conversation.</p>
-  <ul><li>Voice calls and group chats where several bots work on one question at the same time</li><li>Live research on the public web and X</li><li>Keeps the list of what I asked for and checks every result against the brief</li></ul></div>
- <div class="vr-card ac-c-skill"><p class="vr-hd"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"><b>Claude</b><em>executes</em></p>
-  <p class="vr-best">Best at the work itself.</p>
-  <ul><li>Long reasoning over my own records, meaning my email, calendar, files and notes</li><li>Writing in my voice, with every fact checked to a source</li><li>Builds, such as this site, graphics and prep documents</li></ul></div>
+ <div class="vr-card ac-c-agent"><p class="vr-hd"><img class="vr-lg" src="img/case-grok.svg" alt="Grok logo" width="30" height="28"><b>Grok Bot</b><em>multi-POV review</em></p>
+  <p class="vr-best">Puts a room of specialists on Claude's draft.</p>
+  <ul class="vr-room">
+   <li><svg class="ac-px" data-g="ask" data-s="2"></svg><span><b>Executive buyer</b>Red teams the claims as the person who would sign</span></li>
+   <li><svg class="ac-px" data-g="grid" data-s="2"></svg><span><b>Visual design critic</b>Marks where the layout loses the reader</span></li>
+   <li><svg class="ac-px" data-g="flag" data-s="2"></svg><span><b>Positioning reviewer</b>Tests whether the story fits the audience</span></li>
+  </ul>
+  <p class="vr-meet">I pull in whichever specialists the deliverable needs. They tear into it together and settle on one list of fixes before I sign off.</p></div>
+ <div class="vr-card ac-c-skill"><p class="vr-hd"><img class="vr-lg" src="img/case-claude.png" alt="Claude logo" width="28" height="28"><b>Claude</b><em>deep build</em></p>
+  <p class="vr-best">Works through a build from start to finish.</p>
+  <ul><li>Writes and changes code in the cloud with my laptop closed</li><li>Researches across my own files and traces each fact to its source</li><li>Builds pages and graphics in my brand</li><li>Runs the same quality checks every time and reports what failed</li><li>Lists what it could not verify at the end of every job</li></ul></div>
 </div>
-<p class="vr-why">Each job has one owner, so nothing is done twice and each model works where it is strongest. I speak an ask once and get back a result I can review, without carrying context from one tool to the next.</p>
 <h4 class="vx-h">The proof</h4>
 <div class="vx-two">
- <div class="vx-card"><p class="vx-mini">One ask from start to finish, on the evening of Dec 16</p>
-  <ol class="vr-line">
-   <li class="ac-c-me"><s>9:03 PM</s><b>Me</b><span>I ask for a set of market research graphics to be redone in my own design system.</span></li>
-   <li class="ac-c-agent"><s>9:07 PM</s><b>Grok Bot</b><span>Finds my brand files, writes the brief and starts Claude.</span></li>
-   <li class="ac-c-skill"><s>9:15 PM</s><b>Claude</b><span>Returns three graphics in my brand system.</span></li>
-   <li class="ac-c-agent"><s>9:20 PM</s><b>Grok Bot</b><span>Checks every figure and all six quotes against the source research.</span></li>
-   <li class="ac-c-me"><s>After</s><b>Me</b><span>I review the set. Nothing is posted without my yes.</span></li>
+ <div class="vx-card"><p class="vx-mini">Review log for a practice 90 day rollout plan, with names removed</p>
+  <ol class="vr-log">
+   <li class="ac-c-skill"><b>Claude</b><span>The brief treated a study as proof of cause. The authors make no such claim.</span><em>Reworded</em></li>
+   <li class="ac-c-agent"><b>Executive buyer</b><span>Risk committees at a large company will not approve this in 30 days.</span><em>Starts read only</em></li>
+   <li class="ac-c-agent"><b>Executive buyer</b><span>Hours saved will not move a CFO.</span><em>New lead metric</em></li>
+   <li class="ac-c-skill"><b>Claude</b><span>The review leaned on a product feature that no public page confirms.</span><em>Now a question</em></li>
+   <li class="ac-c-skill"><b>Claude</b><span>Two lines in the review went further than my own record.</span><em>Barred from use</em></li>
+   <li class="ac-c-both"><b>Consensus</b><span>Both sides objected to that first study. Claude questioned what it proves and the buyer said to stop quoting it.</span><em>Do not cite</em></li>
+   <li class="ac-c-me"><b>Me</b><span>I get the draft with the objections attached.</span><em>My call</em></li>
   </ol></div>
  <div class="vx-stats vx-col">
-  <div><strong>17 min</strong><p>from my ask to a checked result, in this one example</p></div>
-  <div><strong>15</strong><p>results delivered on Dec 16, including a redesign of this site's landing page that went live that evening</p></div>
-  <div class="vx-keep"><strong><svg class="ac-px" data-g="me" data-s="3"></svg>I keep</strong><p>The ask and every decision. Nothing is sent, posted or merged without my yes.</p></div>
+  <div><strong>3 source flags</strong><p>raised by Claude in this log</p></div>
+  <div><strong>6 weak points</strong><p>found by the executive buyer agent in the same plan</p></div>
+  <div class="vx-keep"><strong><svg class="ac-px" data-g="me" data-s="3"></svg>I keep</strong><p>The ask and the final call.</p></div>
  </div>
 </div>
-<h4 class="vx-h">How it runs</h4>
-<div class="vx-steps">
-<div class="vx-st ac-c-me" title="I say what I want on a call or in a group chat."><s>01</s><svg class="ac-px" data-g="mic" data-s="3"></svg><b>Ask</b><em>me</em></div>
-<div class="vx-st ac-c-agent" title="Grok Bot turns the ask into a written brief with the sources, the rules and the checks."><s>02</s><svg class="ac-px" data-g="pencil" data-s="3"></svg><b>Brief</b><em>grok bot</em></div>
-<div class="vx-st ac-c-agent" title="Grok Bot saves the brief to a shared folder and starts Claude. Nobody copies and pastes between the two."><s>03</s><svg class="ac-px" data-g="send" data-s="3"></svg><b>Start</b><em>grok bot</em></div>
-<div class="vx-st ac-c-skill" title="Claude reads my rules, Grok Bot's log and the brief before it does anything."><s>04</s><svg class="ac-px" data-g="book" data-s="3"></svg><b>Read</b><em>claude</em></div>
-<div class="vx-st ac-c-skill" title="Claude does the research, the writing or the build the brief asks for."><s>05</s><svg class="ac-px" data-g="code" data-s="3"></svg><b>Build</b><em>claude</em></div>
-<div class="vx-st ac-c-skill" title="Claude checks its own result against the brief and the sources."><s>06</s><svg class="ac-px" data-g="shield" data-s="3"></svg><b>Check</b><em>claude</em></div>
-<div class="vx-st ac-c-skill" title="Claude writes the result with a source for every fact and logs its open questions."><s>07</s><svg class="ac-px" data-g="flag" data-s="3"></svg><b>Report</b><em>claude</em></div>
-<div class="vx-st ac-c-agent" title="Grok Bot checks the result against the brief and the facts and brings it to me."><s>08</s><svg class="ac-px" data-g="eye" data-s="3"></svg><b>Verify</b><em>grok bot</em></div>
-<div class="vx-st ac-c-me" title="I approve it, change it or drop it."><s>09</s><svg class="ac-px" data-g="check" data-s="3"></svg><b>Decide</b><em>me</em></div>
-</div>
-<p class="vx-rule">Grok Bot briefs and checks. Claude builds. The decision stays with me.</p>
+<h4 class="vx-h">How it stays simple</h4>
+<p class="vr-why">The two platforms meet in one GitHub folder of plain text files. Briefs go in an Inbox and results come back in an Outbox. I try new AI tools as they ship and keep only what improves the work, so I can talk to an enterprise buyer about model handoffs and approvals from experience.</p>
+<button type="button" class="ac-open vr-close" onclick="var d=this.closest('details');d.open=false;d.scrollIntoView();d.querySelector('summary').focus({preventScroll:true})">Close</button>
 </div>
 </details>
 <details class="ac-case vx-case"><summary>
