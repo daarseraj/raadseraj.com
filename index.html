@@ -668,11 +668,10 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .hero.nt .btn-line{background:var(--navy2);color:var(--ink);border-color:var(--ink)}
 .hero.nt .topbar .btn{box-shadow:3px 3px 0 var(--night)}
 .hero.nt h1,.hero.nt .tagline,.hero.nt .ctas,.hero.nt .seek43{opacity:.16}
-.iw{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:10px}
-.iw.wd{pointer-events:none;align-items:flex-start;justify-content:flex-start;padding:0}
-.iw-box{pointer-events:auto;width:min(600px,100%);max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px);overflow-y:auto;background:var(--navy);border:4px solid var(--acc);box-shadow:6px 6px 0 var(--night),0 0 34px var(--acc2);color:var(--ink)}
-.iw-box.sm{width:min(420px,100%)}
-.iw.wd .iw-box{max-height:calc(100vh - 116px)}
+.iw{position:absolute;left:0;top:0;width:100%;height:0;z-index:999;pointer-events:none}
+.iw-box{position:absolute;pointer-events:auto;box-sizing:border-box;width:min(600px,calc(100% - 20px));overflow-y:auto;background:var(--navy);border:4px solid var(--acc);box-shadow:6px 6px 0 var(--night),0 0 34px var(--acc2);color:var(--ink)}
+.iw-box.sm{width:min(420px,calc(100% - 20px))}
+.hero.nt{cursor:pointer}
 .iw-h{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px}
 .iw-ht{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .iw-ht b{font-family:var(--px);font-weight:400;font-size:26px;color:var(--acc);letter-spacing:.04em;line-height:1}
@@ -706,7 +705,7 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
  .iw-tabs{gap:4px;padding:0 10px}.iw-tabs button{flex:1;font-size:16px;padding:6px 4px 7px}.iw-tabs button:nth-child(2){flex:1.5}
  .iw-m{padding:10px}.iw-ph{font-size:12px}.iw-nav{margin-top:10px}
  .iw-t{padding:2px 12px 14px}.iw-tt h3{font-size:24px}.iw-p{font-size:14.5px}.iw-s,.iw-mem{font-size:11.5px}.iw-mem{margin:12px;padding:12px}
- .iw-box.sm{width:min(322px,100%)}}
+ .iw-box.sm{width:min(322px,calc(100% - 20px))}}
 @media (max-width:959px){.drop>.isl-in{font-size:10px;letter-spacing:0;margin-top:2px}}
 @media (max-width:639px){.isl-in .in-d{display:none}.isl-in .in-p{display:inline}}
 @media (prefers-reduced-motion:reduce){
@@ -1144,13 +1143,19 @@ function render(){var I=DATA[cur],h='<div class="iw-h"><span class="iw-ht"><b>'+
  h+='<div class="iw-m"><div class="iw-f">'+(P.imgs?'<img src="img/'+P.imgs[sl]+'.jpg" alt="'+P.alts[sl]+'"><i class="t1"></i><i class="t2"></i>':'<div class="iw-ph">PLACEHOLDER<br>'+P.ph+'</div>')+'</div>';
  if(P.imgs)h+='<div class="iw-nav"><button type="button" class="iw-b" data-s="-1" aria-label="Previous photo">&lt;</button><span class="iw-dots">'+P.imgs.map(function(_,i){return'<i'+(i===sl?' class="on"':'')+'></i>'}).join('')+'</span><button type="button" class="iw-b" data-s="1" aria-label="Next photo">&gt;</button></div>';
  box.innerHTML=h+'</div><div class="iw-t"><div class="iw-tt"><h3>'+P.n+'</h3><span>'+P.w+'</span></div><p class="iw-p">'+P.p+'</p><p class="iw-s">'+P.s+'</p></div>'}
-function place(){if(!win)return;var w=wide();win.classList.toggle('wd',w);win.style.alignItems='';box.style.margin='';
- if(w){var h1=hero.querySelector('h1').getBoundingClientRect();box.style.margin='96px 0 0 '+Math.max(10,Math.round(h1.left-20))+'px';return}
+/* The window is placed on the page beside the islands, not on the screen, so it also lands in the right place when the page is shown inside a frame much taller than a screen */
+function place(){if(!win)return;var de=D.documentElement,vh=window.innerHeight,sy=window.pageYOffset||0,hr=hero.getBoundingClientRect(),ir=D.querySelector('.isles').getBoundingClientRect(),w=wide(),real=vh<=1400&&vh<de.scrollHeight-2,ref=Math.min(vh,900);
+ box.style.maxHeight=Math.max(200,ref-(w?116:20))+'px';
+ var bw=box.offsetWidth,bh=box.offsetHeight,left=w?Math.max(10,Math.round(hero.querySelector('h1').getBoundingClientRect().left-20)):Math.round((de.clientWidth-bw)/2),top;
+ if(real)top=w?sy+96:sy+Math.max(10,(vh-bh)/2);
+ else top=Math.max(hr.top+sy+10,ir.top+sy+ir.height/2-bh/2);
  /* a small memory window sits just above the island row, so the lit island stays in view */
- if(DATA[cur].mem){var top=D.querySelector('.isles').getBoundingClientRect().top-box.getBoundingClientRect().height-14;if(top>=56){win.style.alignItems='flex-start';box.style.marginTop=(top-10)+'px'}}}
+ if(!w&&DATA[cur].mem){var t=ir.top+sy-bh-14;if(t>=(real?sy:hr.top+sy)+56)top=t}
+ box.style.left=left+'px';box.style.top=Math.round(top)+'px';
+ de.style.overflow=real&&!w?'hidden':''}
 function slide(d){var P=DATA[cur].tabs&&DATA[cur].tabs[tab];if(!P||!P.imgs)return;sl=(sl+d+P.imgs.length)%P.imgs.length;render()}
-function onWin(e){var t=e.target,b,f;if(t===win||t.closest('.iw-x')){shut();return}
- b=t.closest('[data-t]');if(b){tab=+b.getAttribute('data-t');sl=0;render();f=box.querySelector('.iw-tabs .on');if(f)f.focus({preventScroll:true});return}
+function onWin(e){var t=e.target,b,f;if(t.closest('.iw-x')){shut();return}
+ b=t.closest('[data-t]');if(b){tab=+b.getAttribute('data-t');sl=0;render();place();f=box.querySelector('.iw-tabs .on');if(f)f.focus({preventScroll:true});return}
  b=t.closest('[data-s]');if(b){var d=+b.getAttribute('data-s');slide(d);f=box.querySelector('[data-s="'+d+'"]');if(f)f.focus({preventScroll:true})}}
 function open(n){if(cur===n){shut();return}if(cur)shut(true);
  cur=n;tab=0;sl=0;drops[n]._n.set(true);drops[n].setAttribute('aria-expanded','true');
@@ -1160,7 +1165,7 @@ function open(n){if(cur===n){shut();return}if(cur)shut(true);
  win.addEventListener('click',onWin);
  win.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;tf=!!e.target.closest('.iw-f')},{passive:true});
  win.addEventListener('touchend',function(e){if(!tf)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)slide(dx<0?1:-1)},{passive:true});
- render();place();if(!wide())D.documentElement.style.overflow='hidden';
+ render();place();
  var x=box.querySelector('.iw-x');if(x)x.focus({preventScroll:true})}
 function shut(sw){var n=cur;if(!n)return;drops[n]._n.set(false);drops[n].setAttribute('aria-expanded','false');cur=null;win.remove();win=box=null;hero.classList.remove('nt');D.documentElement.style.overflow='';
  if(!sw)try{drops[n].focus({preventScroll:true})}catch(e){}}
