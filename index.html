@@ -1036,7 +1036,7 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
  <p class="ask-mail"><a href="mailto:raadseraj@gmail.com" id="em">raadseraj@gmail.com</a><button class="copy" type="button" data-copy="em">Copy</button></p>
  <div class="ctas"><a class="btn btn-dark" href="mailto:raadseraj@gmail.com">Email me</a><a class="btn btn-line" href="https://www.linkedin.com/in/raadseraj" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-line" href="https://x.com/raad_seraj" target="_blank" rel="noopener">X</a><a class="btn btn-line" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
 </div></section>
-<audio id="bgm" loop preload="none" src="music.mp3" data-loop="47.9703" data-loop-start="0.5"></audio></div>
+<audio id="bgm" loop preload="none" src="music/calm.mp3"></audio></div>
 <script>
 (function(){
 var D=document;D.documentElement.classList.add('js');
@@ -1188,9 +1188,9 @@ function slide(d){var P=DATA[cur].tabs&&DATA[cur].tabs[tab];if(!P||!P.imgs)retur
 function onWin(e){var t=e.target,b,f;if(t.closest('.iw-x')){shut();return}
  b=t.closest('[data-t]');if(b){tab=+b.getAttribute('data-t');sl=0;render();place();f=box.querySelector('.iw-tabs .on');if(f)f.focus({preventScroll:true});return}
  b=t.closest('[data-s]');if(b){var d=+b.getAttribute('data-s');slide(d);f=box.querySelector('[data-s="'+d+'"]');if(f)f.focus({preventScroll:true})}}
-var jump=0;
-function open(n){if(cur===n){shut();return}if(cur)shut(true);
- cur=n;jump=1;tab=0;sl=0;GD.open(n);drops[n]._n.set(true);drops[n].setAttribute('aria-expanded','true');
+var jump=0,swap=0;
+function open(n){if(cur===n){shut();return}if(cur){swap=1;shut(true);swap=0}
+ cur=n;jump=1;tab=0;sl=0;GD.open(n);bgScene(n);drops[n]._n.set(true);drops[n].setAttribute('aria-expanded','true');
  hero.classList.add('nt');hero.style.setProperty('--acc',ACC[n][0]);hero.style.setProperty('--acc2',ACC[n][1]);stars();
  win=D.createElement('div');win.className='iw';win.style.setProperty('--acc',ACC[n][0]);win.style.setProperty('--acc2',ACC[n][1]);
  box=D.createElement('div');box.className='iw-box'+(DATA[n].mem?' sm':'');box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label',DATA[n].name);win.appendChild(box);D.body.appendChild(win);
@@ -1199,7 +1199,7 @@ function open(n){if(cur===n){shut();return}if(cur)shut(true);
  win.addEventListener('touchend',function(e){if(!tf)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)slide(dx<0?1:-1)},{passive:true});
  render();place();
  var x=box.querySelector('.iw-x');if(x)x.focus({preventScroll:true})}
-function shut(sw){var n=cur;if(!n)return;drops[n]._n.set(false);drops[n].setAttribute('aria-expanded','false');cur=null;GD.close();win.remove();win=box=null;hero.classList.remove('nt');hero.style.minHeight='';
+function shut(sw){var n=cur;if(!n)return;drops[n]._n.set(false);drops[n].setAttribute('aria-expanded','false');cur=null;GD.close();if(!swap)bgScene('calm');win.remove();win=box=null;hero.classList.remove('nt');hero.style.minHeight='';
  if(!sw)try{drops[n].focus({preventScroll:true})}catch(e){}}
 /* The guide: starts in Toronto, then Jeddah, Dhaka, Calgary and home again. Hover or keyboard focus calls him over. With reduced motion he stands still and points */
 var GD=(function(){var ROUTE=['toronto','jeddah','dhaka','calgary'],
@@ -1240,7 +1240,7 @@ window.addEventListener('resize',function(){key='';draw()});window.addEventListe
 return{open:function(n){opened=true;held=false;go(n);draw()},close:function(){opened=false;t0=Date.now();draw()},head:function(){return row()?24*size()+4:0}}})();
 Object.keys(drops).forEach(function(n){var d=drops[n];d.addEventListener('click',function(){open(n)});d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(n)}})});
 D.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur)shut()});
-D.addEventListener('click',function(e){if(cur&&box&&D.contains(e.target)&&!win.contains(e.target)&&!e.target.closest('.drop[data-nite]'))shut(true)});
+D.addEventListener('click',function(e){if(cur&&box&&D.contains(e.target)&&!win.contains(e.target)&&!e.target.closest('.drop[data-nite],#snd'))shut(true)});
 window.addEventListener('resize',function(){if(cur){place();stars()}});
 window.addEventListener('scroll',function(){if(cur&&wide()&&scrollY>320)shut(true)},{passive:true})})();
 /* Featured in boombox. The links live in the page as plain lists, this draws the player and picks the tape and track */
@@ -1293,16 +1293,28 @@ window.addEventListener('resize',draw);nx=target();show();draw();if(D.fonts&&D.f
 /* sound: off until the visitor turns it on; small sounds are made in the browser, music is a file if one is set */
 var AC=null,snd=false,sb=D.getElementById('snd'),mus=D.getElementById('bgm'),lastH=null;
 /* music: decoded once and looped in the browser's audio engine, which joins the end to the start with no gap (a plain audio tag can stutter there). Silence the file carries at either end is skipped. Falls back to the audio tag if decoding fails */
-var BG=null,BGsrc=null,BGgain=null,BGload=null,VOL=.22,IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var VOL=.28,BGgain=null,BGv={},scene='calm',BGm={calm:38.4,toronto:19.2,jeddah:19.2,dhaka:19.2,calgary:19.2},IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 /* iPhone: Web Audio follows the silent switch unless the page says it plays music (Safari 17+). Older iPhones and plain-file previews use the audio tag instead */
-function bgTag(){if(!mus)return;mus.volume=VOL;try{var p=mus.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function bgTag(){if(!mus)return;var u='music/'+scene+'.mp3';if(mus.getAttribute('src')!==u)mus.setAttribute('src',u);mus.volume=VOL;try{var p=mus.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
 function bgEdges(b){var d=b.getChannelData(0),n=d.length,lim=Math.min(n,Math.round(b.sampleRate*.2)),a=0,z=n-1;while(a<lim&&Math.abs(d[a])<.001)a++;if(a>=lim)a=0;while(z>n-lim&&Math.abs(d[z])<.001)z--;return [a/b.sampleRate,(z+1)/b.sampleRate]}
-function bgStart(){if(BGsrc||!BG||!snd)return;var s=AC.createBufferSource(),e=bgEdges(BG),L=parseFloat(mus.getAttribute('data-loop')),O=parseFloat(mus.getAttribute('data-loop-start'))||0,a=e[0]+O;s.buffer=BG;s.loop=true;s.loopStart=a;s.loopEnd=(L>0&&a+L<=BG.duration)?a+L:e[1];s.connect(BGgain);s.start(0,e[0]);BGsrc=s;var t=AC.currentTime;BGgain.gain.cancelScheduledValues(t);BGgain.gain.setValueAtTime(BGgain.gain.value,t);BGgain.gain.linearRampToValueAtTime(VOL,t+1.5)}
-function bgOn(){if(!mus)return;if(!AC||!window.fetch||!window.Promise||location.protocol==='file:'||(IOS&&!navigator.audioSession)){bgTag();return}
+/* Five loops. The calm one plays while someone browses. Each island has its own, which fades in on the calm loop's next beat when the island opens and fades out when it closes. The calm loop keeps its place underneath */
+function bgWeb(){return AC&&window.fetch&&window.Promise&&location.protocol!=='file:'&&(!IOS||navigator.audioSession)}
+function bgLoad(n){var v=BGv[n]=BGv[n]||{};if(!v.load)v.load=fetch('music/'+n+'.mp3').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()}).then(function(b){return new Promise(function(ok,no){AC.decodeAudioData(b,ok,no)})}).then(function(b){v.buf=b;return v}).catch(function(e){v.load=null;throw e});return v.load}
+function bgFade(p,to,at,d){var t=AC.currentTime,x=p.value;p.cancelScheduledValues(t);p.setValueAtTime(x,t);if(at>t)p.setValueAtTime(x,at);p.linearRampToValueAtTime(to,Math.max(at,t)+d)}
+function bgPlay(n,at){var v=BGv[n],s=AC.createBufferSource(),a=bgEdges(v.buf)[0],L=BGm[n];s.buffer=v.buf;s.loop=true;s.loopStart=a;s.loopEnd=a+L<=v.buf.duration?a+L:v.buf.duration;v.gain=AC.createGain();v.gain.gain.value=0;s.connect(v.gain);v.gain.connect(BGgain);s.start(at,a);v.src=s;v.t=at}
+function bgStop(n,d){var v=BGv[n];if(!v||!v.src)return;bgFade(v.gain.gain,0,0,d);try{v.src.stop(AC.currentTime+d+.05)}catch(e){}v.src=null}
+function bgMix(){if(!snd||!BGgain)return;var now=AC.currentTime,at=now,c=BGv.calm;
+ Object.keys(BGm).forEach(function(n){if(n!=='calm'&&n!==scene)bgStop(n,.8)});
+ if(c&&c.buf&&!c.src)bgPlay('calm',now);
+ if(scene!=='calm'){var v=BGv[scene];if(!v||!v.buf){bgLoad(scene).then(bgMix).catch(function(){});if(c&&c.src)bgFade(c.gain.gain,1,0,.8);return}
+  if(!v.src){if(c&&c.src)at=c.t+Math.ceil((now+.03-c.t)/.6)*.6;bgPlay(scene,at);bgFade(v.gain.gain,1,at,.5)}}
+ if(c&&c.src)bgFade(c.gain.gain,scene==='calm'?1:0,at,scene==='calm'?1.2:.7)}
+function bgScene(n){if(scene===n)return;scene=n;if(!snd||!mus)return;if(bgWeb())bgMix();else bgTag()}
+function bgOn(){if(!mus)return;if(!bgWeb()){bgTag();return}
  if(!BGgain){BGgain=AC.createGain();BGgain.gain.value=0;BGgain.connect(AC.destination)}
- if(BG){bgStart();return}
- if(!BGload)BGload=fetch(mus.getAttribute('src')).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()}).then(function(b){return new Promise(function(ok,no){AC.decodeAudioData(b,ok,no)})}).then(function(b){BG=b;bgStart()}).catch(function(){BGload=null;if(snd)bgTag()})}
-function bgOff(){if(BGsrc){var s=BGsrc,t=AC.currentTime;BGsrc=null;BGgain.gain.cancelScheduledValues(t);BGgain.gain.setValueAtTime(BGgain.gain.value,t);BGgain.gain.linearRampToValueAtTime(0,t+.4);try{s.stop(t+.45)}catch(e){}}if(mus){try{mus.pause()}catch(e){}}}
+ bgFade(BGgain.gain,VOL,0,1.2);bgMix();
+ bgLoad('calm').then(function(){bgMix();Object.keys(BGm).reduce(function(p,n){return p.then(function(){return bgLoad(n)}).catch(function(){})},Promise.resolve())}).catch(function(){if(snd)bgTag()})}
+function bgOff(){if(BGgain){bgFade(BGgain.gain,0,0,.4);Object.keys(BGm).forEach(function(n){bgStop(n,.4)})}if(mus){try{mus.pause()}catch(e){}}}
 D.addEventListener('visibilitychange',function(){if(!AC)return;try{if(D.hidden)AC.suspend();else if(snd)AC.resume()}catch(e){}});
 function tone(f,d,type,g,f2,at){if(!snd||!AC)return;try{var t=AC.currentTime+(at||0),o=AC.createOscillator(),v=AC.createGain();o.type=type||'square';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);v.gain.setValueAtTime(g||.04,t);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v);v.connect(AC.destination);o.start(t);o.stop(t+d+.02)}catch(e){}}
 function setSnd(on){snd=on;if(!sb)return;sb.setAttribute('aria-pressed',on?'true':'false');sb.querySelector('.snd-t').textContent=on?'Sound is on':'Sound is off';
