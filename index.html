@@ -671,7 +671,7 @@ svg.ac-px{display:block;shape-rendering:crispEdges;fill:currentColor}
 .bb-trk[hidden]{display:none}
 .bb-trk li{display:flex;gap:10px;align-items:baseline;border-bottom:2px solid var(--line);counter-increment:t}
 .bb-trk li::before{content:counter(t);font:12px var(--mono);color:var(--muted);width:16px;padding-left:4px}
-.bb-trk a{flex:1;padding:9px 0;font-size:15px;color:var(--ink);text-decoration:none}
+.bb-trk a{flex:1;cursor:pointer;padding:9px 0;font-size:15px;color:var(--ink);text-decoration:none}
 .bb-trk em{font:10px var(--mono);font-style:normal;text-transform:uppercase;color:var(--muted);white-space:nowrap;padding-right:4px}
 .bb-trk li.on{background:var(--night)}.bb-trk li.on a,.bb-trk li.on::before{color:var(--gold)}
 .bb-shelf{display:flex;gap:10px}
@@ -1293,24 +1293,28 @@ function kick(){if(rm){nx=target();drop=0;until=0;draw();return}until=Date.now()
 function show(sw){var l=lists[tape],li=l.children[idx],a=li.querySelector('a');
  order.forEach(function(n){lists[n].hidden=n!==tape;[].forEach.call(lists[n].children,function(x,j){x.classList.toggle('on',n===tape&&j===idx);var y=x.querySelector('a');if(n===tape&&j===idx)y.setAttribute('aria-current','true');else y.removeAttribute('aria-current')})});
  dn.textContent=a.textContent;dn.classList.toggle('lg',a.textContent.length>20&&a.textContent.length<=35);dn.classList.toggle('xl',a.textContent.length>35);tn.textContent=l.getAttribute('data-name').toUpperCase();
- go.href=a.href;go.innerHTML='&#9654; '+l.getAttribute('data-go');go.setAttribute('aria-label',l.getAttribute('data-go')+' '+a.textContent+(emb(a)?'':', opens in a new tab'));
+ btn(go,emb(a)?0:a.href);go.innerHTML='&#9654; '+l.getAttribute('data-go');go.setAttribute('aria-label',l.getAttribute('data-go')+' '+a.textContent+(emb(a)?'':', opens in a new tab'));
  [].forEach.call(root.querySelectorAll('.bb-sp'),function(b){var on=b.getAttribute('data-tape')===tape;b.classList.toggle('in',on);b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('i').textContent=on?'in the deck':lists[b.getAttribute('data-tape')].children.length+' tracks'});
  if(sw)drop=30;kick();if(typeof tone==='function')try{sw?tone(196,.09,'square',.04,392):tone(520,.04,'square',.03)}catch(e){}}
 /* The pop up. The player loads only when someone presses play, and is removed on close so it stops. Press articles have no player and keep opening in a new tab */
 var pv=null,CAN=typeof HTMLDialogElement==='function'&&'showModal' in HTMLDialogElement.prototype;
-function emb(a){if(!CAN)return null;var u=a.getAttribute('data-embed'),y=/youtube\.com\/watch\?v=([\w-]+)/.exec(a.href);if(y)return {u:'https://www.youtube-nocookie.com/embed/'+y[1]+'?autoplay=1&rel=0&playsinline=1',on:'YouTube'};return u?{u:u,h:a.getAttribute('data-h'),on:a.getAttribute('data-on')}:null}
+function emb(a){if(!CAN)return null;var u=a.getAttribute('data-embed'),y=/youtube\.com\/watch\?v=([\w-]+)/.exec(a.getAttribute('data-href')||a.href);if(y)return {u:'https://www.youtube-nocookie.com/embed/'+y[1]+'?autoplay=1&rel=0&playsinline=1',on:'YouTube'};return u?{u:u,h:a.getAttribute('data-h'),on:a.getAttribute('data-on')}:null}
+/* Anything that plays here is a button, with no address on it, so no browser or viewer can also open it in a tab. Without scripts they are still plain links */
+function btn(x,url){if(url){x.href=url;x.target='_blank';x.rel='noopener';x.removeAttribute('role');x.removeAttribute('tabindex')}else{['href','target','rel'].forEach(function(n){x.removeAttribute(n)});x.setAttribute('role','button');x.tabIndex=0}}
+[].forEach.call(root.querySelectorAll('.bb-trk a'),function(a){if(emb(a)){a.setAttribute('data-href',a.href);btn(a,0)}});
+root.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.getAttribute('role')==='button'){e.preventDefault();e.target.click()}});
 function play(a){var m=emb(a);if(!m)return false;
  if(!pv){pv=D.createElement('dialog');pv.className='pv';pv.setAttribute('aria-labelledby','pv-t');pv.innerHTML='<div class="pv-h"><b id="pv-t"></b><button type="button" class="pv-x" aria-label="Close">X</button></div><div class="pv-b"></div><div class="pv-f"><a target="_blank" rel="noopener"></a></div>';D.body.appendChild(pv);
   pv.addEventListener('click',function(e){if(e.target===pv||e.target.closest('.pv-x'))pv.close()});
   pv.addEventListener('keydown',function(e){e.stopPropagation()});
   pv.addEventListener('close',function(){pv.querySelector('.pv-b').textContent='';D.documentElement.classList.remove('pv-on');bgHold(false)})}
  var f=D.createElement('iframe'),k=pv.querySelector('.pv-f a');f.title=a.textContent;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';if(m.h)f.style.height=m.h+'px';f.src=m.u;
- pv.classList.toggle('au',!!m.h);pv.querySelector('b').textContent=a.textContent;k.href=a.href;k.textContent='Open on '+m.on;pv.querySelector('.pv-b').appendChild(f);bgHold(true);D.documentElement.classList.add('pv-on');pv.showModal();return true}
+ pv.classList.toggle('au',!!m.h);pv.querySelector('b').textContent=a.textContent;k.href=a.getAttribute('data-href')||a.href;k.textContent='Open on '+m.on;pv.querySelector('.pv-b').appendChild(f);bgHold(true);D.documentElement.classList.add('pv-on');pv.showModal();return true}
 root.addEventListener('click',function(e){var t=e.target,b=t.closest('[data-d]'),n,mod=e.metaKey||e.ctrlKey||e.shiftKey;
- if(t.closest('.bb-go')){if(!mod&&play(lists[tape].children[idx].querySelector('a')))e.preventDefault();return}
+ if(t.closest('.bb-go')){if(play(lists[tape].children[idx].querySelector('a')))e.preventDefault();return}
  if(b){n=lists[tape].children.length;idx=(idx+ +b.getAttribute('data-d')+n)%n;show();return}
  b=t.closest('.bb-sp');if(b){if(b.getAttribute('data-tape')!==tape){tape=b.getAttribute('data-tape');idx=0;show(true)}return}
- b=t.closest('.bb-trk a');if(b&&!mod){var j=[].indexOf.call(lists[tape].children,b.parentNode),was=idx;if(j!==idx){idx=j;show()}if(play(b)||j!==was)e.preventDefault()}});
+ b=t.closest('.bb-trk a');if(b&&(!mod||emb(b))){var j=[].indexOf.call(lists[tape].children,b.parentNode),was=idx;if(j!==idx){idx=j;show()}if(play(b)||j!==was)e.preventDefault()}});
 window.addEventListener('resize',draw);nx=target();show();draw();if(D.fonts&&D.fonts.ready)D.fonts.ready.then(draw)})();
 
 /* sound: on by default, but browsers hold it back until the first click, tap or key press. The button turns it off and the choice is remembered; small sounds are made in the browser, music is a file if one is set */
