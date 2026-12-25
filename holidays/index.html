@@ -25,17 +25,18 @@
   const say=t=>{const w=document.getElementById('wait');if(w)w.textContent=t};
   if(location.protocol==='http:'&&location.hostname!=='localhost')return location.replace(location.href.replace('http:','https:'));
   addEventListener('hashchange',()=>location.reload());
-  const NAMES={"page": "a185e71535c6d60f.bin", "cover.jpg": "04ecbd846f51212c.bin", "O.mp4": "bc833858edf9bd73.bin", "film-phone.mp4": "3ac614b1ccb33d65.bin", "still.jpg": "0918ee6475fc6f52.bin", "film.mp4": "2bc19c3833e1a379.bin", "Q.mp4": "92c3ad611d547e20.bin", "L.mp4": "24f19fe8f74c1891.bin", "W.mp4": "8820235c16340e00.bin"},WRAP={"s": "3bCBg+wn3X4nv6fUD0JT3Q==", "i": "2FO8ygFHTI8RQh0r", "n": 1500000, "k": "4ifFQlBw0j3Yip51/I//re3k98bw++yDlaQFbJXgN7A="};
+  const NAMES={"page": "a185e71535c6d60f.bin", "cover.jpg": "04ecbd846f51212c.bin", "O.mp4": "bc833858edf9bd73.bin", "film-phone.mp4": "3ac614b1ccb33d65.bin", "still.jpg": "0918ee6475fc6f52.bin", "film.mp4": "2bc19c3833e1a379.bin", "Q.mp4": "92c3ad611d547e20.bin", "L.mp4": "24f19fe8f74c1891.bin", "W.mp4": "8820235c16340e00.bin"},WRAP={"s": "JQn0HGVHR9rC6kAmGnbzIg==", "n": 1500000, "k": [["QA0ykdwlStAjeAj6", "4G0ymk10qFcmbaHuowE22GUlv5TDwAuhAQafnt7jCyQ="], ["nbHjRtTKmA3E6lCL", "4Bkuy6GQvoavRt8X42qY79neCUw4ULzVJ4sKjPINeqE="]]};
   let key;
   try{
     const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
     const said=decodeURIComponent(location.hash.slice(1)),words=said.toLowerCase().match(/[a-z]+/g)||[];
     let raw;
-    if(words.length===3&&/[^a-z0-9]/i.test(said)){                 // three words open a small box that holds the real key. slow on purpose, so nobody can guess their way in
+    if(words.length&&!/^[a-z0-9]{22}$/i.test(said)){                 // the word in the link opens a small box that holds the real key. slow on purpose, so nobody can guess their way in
       const slow=setTimeout(()=>say('One moment'),1500);
       const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(words.join('-')),'PBKDF2',false,['deriveKey']);
       const k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-512',salt:un(WRAP.s),iterations:WRAP.n},base,{name:'AES-GCM',length:256},false,['decrypt']);
-      raw=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:un(WRAP.i)},k,un(WRAP.k)));clearTimeout(slow);
+      for(const [i,b] of WRAP.k)raw=raw||await crypto.subtle.decrypt({name:'AES-GCM',iv:un(i)},k,un(b)).then(x=>new Uint8Array(x),()=>null);
+      clearTimeout(slow);if(!raw)throw 0;
     }else raw=un(said);
     if(raw.length!==16)throw 0;
     key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
