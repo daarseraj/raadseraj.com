@@ -25,7 +25,7 @@
   const say=t=>{const w=document.getElementById('wait');if(w)w.textContent=t};
   if(location.protocol==='http:'&&location.hostname!=='localhost')return location.replace(location.href.replace('http:','https:'));
   addEventListener('hashchange',()=>location.reload());
-  const NAMES={"page": "35c270950c330ce6.bin", "cover.jpg": "1324c33042dcfc59.bin", "O.mp4": "d738245e205cdde3.bin", "film.mp4": "199328d70e288cb9.bin", "Q.mp4": "f9635d9849d19d03.bin", "L.mp4": "7308376db98cacbb.bin", "W.mp4": "da40fa2ef5e391f5.bin"};
+  const NAMES={"page": "0acd1626d4ab50c1.bin", "cover.jpg": "727abdd99e08869b.bin", "O.mp4": "63e235c10ffd7378.bin", "film.mp4": "a206046f07e30182.bin", "Q.mp4": "df849776ad0c3eb5.bin", "L.mp4": "bc82838cc96257aa.bin", "W.mp4": "250e918c286228d7.bin"};
   let key;
   try{
     const raw=Uint8Array.from(atob(location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
