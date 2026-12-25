@@ -25,7 +25,7 @@
   const say=t=>{const w=document.getElementById('wait');if(w)w.textContent=t};
   if(location.protocol==='http:'&&location.hostname!=='localhost')return location.replace(location.href.replace('http:','https:'));
   addEventListener('hashchange',()=>location.reload());
-  const NAMES={"page": "0d8ae525d10e50b0.bin", "cover.jpg": "5f964f738b4bdb63.bin", "O.mp4": "6637ac6a7a43d27c.bin", "film-phone.mp4": "b1ad4fc9550d8b4c.bin", "still.jpg": "a728acb97481444e.bin", "film.mp4": "d66404f567c567ac.bin", "Q.mp4": "b05e6dc826f87cf4.bin", "L.mp4": "bd744087d4e7c2f2.bin", "W.mp4": "65a7cff0b63a4639.bin"},WRAP={"s": "fT6/z69VvjlsHUvAYiIG8g==", "i": "vT3dLV+DFTNtUfSn", "n": 1500000, "k": "+20DqjKtqWZl9TCAMZQNIwAJDbdqLJ5K+UmeAosU0Qo="};
+  const NAMES={"page": "a185e71535c6d60f.bin", "cover.jpg": "04ecbd846f51212c.bin", "O.mp4": "bc833858edf9bd73.bin", "film-phone.mp4": "3ac614b1ccb33d65.bin", "still.jpg": "0918ee6475fc6f52.bin", "film.mp4": "2bc19c3833e1a379.bin", "Q.mp4": "92c3ad611d547e20.bin", "L.mp4": "24f19fe8f74c1891.bin", "W.mp4": "8820235c16340e00.bin"},WRAP={"s": "3bCBg+wn3X4nv6fUD0JT3Q==", "i": "2FO8ygFHTI8RQh0r", "n": 1500000, "k": "4ifFQlBw0j3Yip51/I//re3k98bw++yDlaQFbJXgN7A="};
   let key;
   try{
     const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
