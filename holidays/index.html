@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Holiday Greeting from Danica and Raad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=overlays-content">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2a120a">
+<link rel="icon" href="data:,">
+<meta property="og:title" content="A Holiday Greeting from Danica and Raad">
+<meta property="og:site_name" content="raadseraj.com">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://raadseraj.com/holidays/preview.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="A sealed envelope standing in the sand">
+<style>html,body{margin:0;height:100%;background:#2a120a;color:#ffe8c8;font:17px/1.5 system-ui,sans-serif}#wait{height:100%;display:grid;place-items:center;text-align:center;padding:0 2em;box-sizing:border-box}</style>
+</head>
+<body>
+<div id="wait" role="status"></div>
+<script>
+// Everything on this page is encrypted. The key is the part of the link after the #, which browsers never send to the website.
+(async()=>{
+  const say=t=>{const w=document.getElementById('wait');if(w)w.textContent=t};
+  if(location.protocol==='http:'&&location.hostname!=='localhost')return location.replace(location.href.replace('http:','https:'));
+  addEventListener('hashchange',()=>location.reload());
+  const NAMES={"page": "0d8ae525d10e50b0.bin", "cover.jpg": "5f964f738b4bdb63.bin", "O.mp4": "6637ac6a7a43d27c.bin", "film-phone.mp4": "b1ad4fc9550d8b4c.bin", "still.jpg": "a728acb97481444e.bin", "film.mp4": "d66404f567c567ac.bin", "Q.mp4": "b05e6dc826f87cf4.bin", "L.mp4": "bd744087d4e7c2f2.bin", "W.mp4": "65a7cff0b63a4639.bin"},WRAP={"s": "fT6/z69VvjlsHUvAYiIG8g==", "i": "vT3dLV+DFTNtUfSn", "n": 1500000, "k": "+20DqjKtqWZl9TCAMZQNIwAJDbdqLJ5K+UmeAosU0Qo="};
+  let key;
+  try{
+    const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+    const said=decodeURIComponent(location.hash.slice(1)),words=said.toLowerCase().match(/[a-z]+/g)||[];
+    let raw;
+    if(words.length===3&&/[^a-z0-9]/i.test(said)){                 // three words open a small box that holds the real key. slow on purpose, so nobody can guess their way in
+      const slow=setTimeout(()=>say('One moment'),1500);
+      const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(words.join('-')),'PBKDF2',false,['deriveKey']);
+      const k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-512',salt:un(WRAP.s),iterations:WRAP.n},base,{name:'AES-GCM',length:256},false,['decrypt']);
+      raw=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:un(WRAP.i)},k,un(WRAP.k)));clearTimeout(slow);
+    }else raw=un(said);
+    if(raw.length!==16)throw 0;
+    key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  }catch{return say('This envelope only opens with its full link.')}
+  const load=async n=>{for(let i=0;;i++)try{const r=await fetch(NAMES[n]);if(!r.ok)throw 0;return new Uint8Array(await r.arrayBuffer())}catch(e){if(i>1)throw e;await new Promise(d=>setTimeout(d,700))}};
+  const open=(n,b)=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:new TextEncoder().encode(n)},key,b.subarray(12));
+  window.unlock=async(n,type)=>new Blob([await open(n,await load(n))],{type});
+  const slow=setTimeout(()=>say('One moment'),1500);
+  let box,html;
+  try{box=await load('page')}catch{clearTimeout(slow);return say('The envelope did not load. Check your connection and refresh.')}
+  try{html=new TextDecoder().decode(await open('page',box))}catch{clearTimeout(slow);return say('This envelope only opens with its full link.')}
+  clearTimeout(slow);
+  const d=new DOMParser().parseFromString(html,'text/html');
+  document.head.querySelectorAll('style').forEach(e=>e.remove());
+  d.head.querySelectorAll('style').forEach(e=>document.head.append(document.adoptNode(e)));
+  const run=[...d.querySelectorAll('script')].map(e=>{const s=document.createElement('script');s.textContent=e.textContent;e.remove();return s});
+  document.body.replaceWith(document.adoptNode(d.body));
+  run.forEach(s=>document.body.append(s));
+})();
+</script>
+<noscript>This envelope needs JavaScript to open.</noscript>
+</body>
+</html>

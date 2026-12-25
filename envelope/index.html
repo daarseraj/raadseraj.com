@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>A Holiday Greeting from Danica and Raad</title>
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=overlays-content">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#2a120a">
@@ -11,43 +11,12 @@
 <meta property="og:title" content="A Holiday Greeting from Danica and Raad">
 <meta property="og:site_name" content="raadseraj.com">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://raadseraj.com/envelope/preview.jpg">
+<meta property="og:image" content="https://raadseraj.com/holidays/preview.jpg">
 <meta property="og:image:width" content="1000">
 <meta property="og:image:height" content="1000">
 <meta property="og:image:alt" content="A sealed envelope standing in the sand">
-<style>html,body{margin:0;height:100%;background:#2a120a;color:#ffe8c8;font:17px/1.5 system-ui,sans-serif}#wait{height:100%;display:grid;place-items:center;text-align:center;padding:0 2em;box-sizing:border-box}</style>
+<style>html{background:#2a120a}</style>
+<script>location.replace("/holidays/"+location.hash)</script>
 </head>
-<body>
-<div id="wait" role="status"></div>
-<script>
-// Everything on this page is encrypted. The key is the part of the link after the #, which browsers never send to the website.
-(async()=>{
-  const say=t=>{const w=document.getElementById('wait');if(w)w.textContent=t};
-  if(location.protocol==='http:'&&location.hostname!=='localhost')return location.replace(location.href.replace('http:','https:'));
-  addEventListener('hashchange',()=>location.reload());
-  const NAMES={"page": "a5249ce0653d8027.bin", "cover.jpg": "f592ecf3fa4d163c.bin", "O.mp4": "7951ad0345bcd17a.bin", "film-phone.mp4": "caef357c05e83d4e.bin", "still.jpg": "6a0b6bc4c815328c.bin", "film.mp4": "cb7a8794d86ab514.bin", "Q.mp4": "d6b6a3758b0dba25.bin", "L.mp4": "cb4349f593115d85.bin", "W.mp4": "1674167c3733d919.bin"};
-  let key;
-  try{
-    const raw=Uint8Array.from(atob(location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-    if(raw.length!==16)throw 0;
-    key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
-  }catch{return say('This envelope only opens with its full link.')}
-  const load=async n=>{for(let i=0;;i++)try{const r=await fetch(NAMES[n]);if(!r.ok)throw 0;return new Uint8Array(await r.arrayBuffer())}catch(e){if(i>1)throw e;await new Promise(d=>setTimeout(d,700))}};
-  const open=(n,b)=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:new TextEncoder().encode(n)},key,b.subarray(12));
-  window.unlock=async(n,type)=>new Blob([await open(n,await load(n))],{type});
-  const slow=setTimeout(()=>say('One moment'),1500);
-  let box,html;
-  try{box=await load('page')}catch{clearTimeout(slow);return say('The envelope did not load. Check your connection and refresh.')}
-  try{html=new TextDecoder().decode(await open('page',box))}catch{clearTimeout(slow);return say('This envelope only opens with its full link.')}
-  clearTimeout(slow);
-  const d=new DOMParser().parseFromString(html,'text/html');
-  document.head.querySelectorAll('style').forEach(e=>e.remove());
-  d.head.querySelectorAll('style').forEach(e=>document.head.append(document.adoptNode(e)));
-  const run=[...d.querySelectorAll('script')].map(e=>{const s=document.createElement('script');s.textContent=e.textContent;e.remove();return s});
-  document.body.replaceWith(document.adoptNode(d.body));
-  run.forEach(s=>document.body.append(s));
-})();
-</script>
-<noscript>This envelope needs JavaScript to open.</noscript>
-</body>
+<body></body>
 </html>
