@@ -25,7 +25,7 @@
   const say=t=>{const w=document.getElementById('wait');if(w)w.textContent=t};
   if(location.protocol==='http:'&&location.hostname!=='localhost')return location.replace(location.href.replace('http:','https:'));
   addEventListener('hashchange',()=>location.reload());
-  const NAMES={"page": "0acd1626d4ab50c1.bin", "cover.jpg": "727abdd99e08869b.bin", "O.mp4": "63e235c10ffd7378.bin", "film.mp4": "a206046f07e30182.bin", "Q.mp4": "df849776ad0c3eb5.bin", "L.mp4": "bc82838cc96257aa.bin", "W.mp4": "250e918c286228d7.bin"};
+  const NAMES={"page": "ef0efeae6fa6142c.bin", "cover.jpg": "4cf4c097a6283480.bin", "O.mp4": "e64660c0c8968507.bin", "film-phone.mp4": "61e30af3dd40e73c.bin", "still.jpg": "2e6a1f4fef08c50d.bin", "film.mp4": "1ce5f6b0ace9fac2.bin", "Q.mp4": "9c571cabe557fe88.bin", "L.mp4": "4aafd4b5123ff5e9.bin", "W.mp4": "ae91ef2391c5622c.bin"};
   let key;
   try{
     const raw=Uint8Array.from(atob(location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
