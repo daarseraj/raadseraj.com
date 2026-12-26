@@ -1,17 +1,17 @@
 # Raad Seraj
 
-> Raad Seraj turns AI deployments into revenue. Raad works in AI deployment and enterprise customer success, is based in Toronto, Canada, and is open to roles that are remote, hybrid or relocating. Most recently Raad was Founding Enterprise Customer Success Manager at Harvey (legal AI), and before that Senior Strategic Customer Success Manager at Affinity (relationship intelligence software for venture capital and private equity). In Raad's words: equal part scientist, equal part artist.
+> Raad Seraj works in AI deployment and enterprise customer success and is based in Toronto, Canada. Most recently Raad was Founding Enterprise Customer Success Manager at Harvey (legal AI), and before that Senior Strategic Customer Success Manager at Affinity (relationship intelligence software for venture capital and private equity). In Raad's words: "I build trust, and that helps things move." Equal part scientist, equal part artist.
 
-This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the landing page or the resume and was supplied by Raad. Last updated 2026-12-21.
+This file is a plain-text summary of raadseraj.com for AI tools and search engines. Every figure below also appears on the landing page or the resume and was supplied by Raad. Last updated 2026-12-26.
 
 ## Quick facts
 
 - Name: Raad Seraj
 - Based in: Toronto, Ontario, Canada
-- Headline: I turn AI deployments into revenue
+- Headline: I build trust, and that helps things move
 - Focus: AI deployment, enterprise customer success, renewals and expansion, adoption and change management
 - Experience: 14+ years in partnerships, revenue retention and growth and 7+ years in enterprise SaaS
-- Open to: AI deployment and enterprise customer success roles. Remote, hybrid or relocating
+- Looking for: "In 2027 I want to build with a team doing something new with technology that changes how people live or work. If that's you, let's talk."
 - Contact: raadseraj@gmail.com
 - LinkedIn: https://www.linkedin.com/in/raadseraj
 - X: https://x.com/raad_seraj
@@ -19,13 +19,14 @@ This file is a plain-text summary of raadseraj.com for AI tools and search engin
 
 ## What is on the landing page
 
-The landing page has five parts, in this order.
+The landing page has six parts, in this order.
 
-- Opening: the headline "I turn AI deployments into revenue", the line "equal part scientist, equal part artist" and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Three figures sit under them. 120% net revenue retention at Harvey and at Affinity. 0 to 550+ monthly users in five months at Harvey. 97%+ gross revenue retention over four years at Affinity.
+- Opening: the headline "I build trust, and that helps things move", the line "equal part scientist, equal part artist", the line "In 2027 I want to build with a team doing something new with technology that changes how people live or work. If that's you, let's talk." and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Each island opens on a story in Raad's own words.
 - What I've built: five AI project case studies, listed under AI projects below.
 - How I think: one thesis. "AI has made execution cheap, but consensus still moves at human speed."
 - Where I've done it: a timeline of four roles since 2012, listed under Career below.
-- Get in touch: "Building the customer success function at an AI company? Let's talk." Email raadseraj@gmail.com.
+- Featured in: talks, press and podcasts.
+- Get in touch: "In 2027 I want to build with a team doing something new with technology that changes how people live or work. If that's you, let's talk." Email raadseraj@gmail.com.
 
 ## Career
 
