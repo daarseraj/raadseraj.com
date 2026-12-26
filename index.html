@@ -732,7 +732,7 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .hero.nt .topbar .btn{box-shadow:3px 3px 0 var(--night)}
 .hero.nt h1,.hero.nt .tagline,.hero.nt .ctas,.hero.nt .seek43{opacity:.16}
 .iw{position:absolute;left:0;top:0;width:100%;height:0;z-index:999;pointer-events:none}
-.iw-box{position:absolute;pointer-events:auto;box-sizing:border-box;width:min(600px,calc(100% - 20px));overflow-y:auto;background:var(--navy);border:4px solid var(--acc);box-shadow:6px 6px 0 var(--night),0 0 34px var(--acc2);color:var(--ink)}
+.iw-box{position:absolute;pointer-events:auto;box-sizing:border-box;width:min(600px,calc(100% - 20px));display:flex;flex-direction:column;overflow:hidden;background:var(--navy);border:4px solid var(--acc);box-shadow:6px 6px 0 var(--night),0 0 34px var(--acc2);color:var(--ink)}
 .iw-box.sm{width:min(420px,calc(100% - 20px))}
 .hero.nt{cursor:pointer}
 .iw-h{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px}
@@ -745,6 +745,10 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .iw-tabs{display:flex;gap:6px;padding:0 14px;border-bottom:3px solid var(--acc);align-items:stretch}
 .iw-tabs button{font-family:var(--px);font-size:20px;line-height:1.05;letter-spacing:.03em;padding:6px 14px 8px;border:3px solid var(--line);border-bottom:0;background:var(--navy2);color:var(--muted);cursor:pointer;border-radius:0}
 .iw-tabs button.on{background:var(--acc);border-color:var(--acc);color:var(--night)}
+.iw-h,.iw-tabs,.iw-rule{flex:none}
+.iw-sc{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--acc) transparent}
+.iw-sc.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 56px),transparent);mask-image:linear-gradient(#000 calc(100% - 56px),transparent)}
+.iw-sc:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
 .iw-rule{border-bottom:3px solid var(--line)}
 .iw-m{padding:14px}
 .iw-f{position:relative;border:4px solid var(--night);outline:3px solid var(--acc);background:#000;overflow:hidden;aspect-ratio:5/3}
@@ -752,10 +756,9 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .iw-f img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.72) contrast(1.08)}
 .iw-f i{position:absolute;inset:0;mix-blend-mode:soft-light;pointer-events:none}
 .iw-f .t1{background:linear-gradient(var(--navy),var(--night));opacity:.55}.iw-f .t2{background:var(--acc);opacity:.22}
-.iw-ph{height:100%;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,var(--navy2) 0 12px,var(--navy) 12px 24px);color:var(--muted);font-family:var(--mono);font-size:14px;text-align:center;padding:0 20px}
 .iw-nav{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
 .iw-dots{display:flex;gap:7px}.iw-dots i{width:10px;height:10px;border:2px solid var(--acc);display:block}.iw-dots i.on{background:var(--acc)}
-.iw-t{padding:2px 16px 18px}
+.iw-t{padding:2px 16px 18px}.iw-t.solo{padding-top:10px;padding-bottom:8px}
 .iw-tt{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .iw-tt h3{font-family:var(--head);font-size:30px;margin:0;color:var(--acc)}
 .iw-tt span,.iw-s{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
@@ -764,12 +767,11 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .iw-p a{color:var(--acc)}
 .iw-s{line-height:1.7;margin:0}
 .iw-p.iw-my{padding:14px 16px 16px;margin:0}
-.iw-mem{margin:16px;border:2px dashed var(--line);padding:16px;font-family:var(--mono);font-size:12.5px;line-height:1.6;color:var(--muted)}
 @media (max-width:699px){
  .iw-h{padding:8px 10px}.iw-ht b{font-size:22px}.iw-ht span{font-size:10.5px}
  .iw-tabs{gap:4px;padding:0 10px}.iw-tabs button{flex:1;font-size:16px;padding:6px 4px 7px}.iw-tabs button:nth-child(2){flex:1.5}
- .iw-m{padding:10px}.iw-ph{font-size:12px}.iw-nav{margin-top:10px}
- .iw-t{padding:2px 12px 14px}.iw-tt h3{font-size:24px}.iw-p{font-size:14.5px}.iw-s,.iw-mem{font-size:11.5px}.iw-mem{margin:12px;padding:12px}
+ .iw-m{padding:10px}.iw-nav{margin-top:10px}
+ .iw-t{padding:2px 12px 14px}.iw-t.solo{padding-top:10px;padding-bottom:10px}.iw-tt h3{font-size:24px}.iw-p{font-size:14.5px}.iw-s{font-size:11.5px}
  .iw-box.sm{width:min(322px,calc(100% - 20px))}}
 /* The guide. One small pixel Raad on his own cloud points at one island at a time and changes age as he moves. He stands between the islands on a wide screen and above the row on a small one, never on the art */
 .isles{position:relative}
@@ -1177,16 +1179,25 @@ if(fine&&!reduce)D.addEventListener('pointerdown',function(e){var k=D.createElem
   function still(){try{if(on){var t=D.createElement('canvas');t.width=t.height=W;var tx=t.getContext('2d');tx.drawImage(img,0,0,W,W);var b=tx.getImageData(0,0,W,W).data;if(!cls)prep(b);night(b,0);x.putImageData(o2,0,0);img.style.visibility='hidden'}else{x.clearRect(0,0,W,W);img.style.visibility=''}}catch(e){}}
   function set(v){if(v===on)return;if(v&&cur&&cur!==api)cur.set(false);on=v;if(v)cur=api;d.classList.toggle('nite',on);d.setAttribute('aria-pressed',on?'true':'false');if(c._o)c._fx(c._o,last);else still();if(on){tone(392,.09,'square',.05);tone(587,.14,'square',.05,null,.08)}}
   api.set=set;d._n=api})})();
-/* Island windows. A click, tap, Enter or Space on an island turns the whole hero to night, dims the other islands and opens that island's window in its own colour. Close, Escape, a click outside or the same island again returns to day. Toronto holds three projects as tabs. Jeddah and Calgary hold one memory each. Text marked PLACEHOLDER is waiting for Raad's photos and words */
+/* Island windows. A click, tap, Enter or Space on an island turns the whole hero to night, dims the other islands and opens that island's window in its own colour. Close, Escape, a click outside or the same island again returns to day. Toronto holds three projects as tabs. Jeddah and Calgary hold one memory each. A project without photos shows its words only. Look for PHOTO SLOT to add some */
 (function(){var hero=D.querySelector('.hero');if(!hero)return;
 var ACC={dhaka:['#D6FF7A','rgba(214,255,122,.45)'],jeddah:['#FFB84E','rgba(255,184,78,.45)'],toronto:['#FF74C8','rgba(255,116,200,.45)'],calgary:['#74FFB8','rgba(116,255,184,.45)']};
 var DATA={
- dhaka:{name:'Dhaka',tag:'grew up here',when:'Birth to age 2 · Dec 1999 to Sep 2004',tabs:[{n:'Fashion in Flux',w:'2016 to 2018',low:1,ph:'Fashion in Flux photo to come',p:'A month before the first trip, terrorists killed a group of hostages at a café in Dhaka, most of them foreigners. I was about to bring women from around the world to backpack through Bangladesh, a country nobody goes to because of how it\'s perceived. I worked with the Bangladeshi, Dutch and Canadian governments to assess the risk, and we went.<br><br>They were fashion entrepreneurs. After Rana Plaza, I wanted them to meet the women who make our clothes, because seeing something and feeling something is totally different. We took ice bucket showers, rode local buses and ate on the street. Everything foreigners are advised not to do, we did.<br><br>I was a man guiding women through a Muslim country with clear gender roles, so I asked them how they wanted me to show up. I had one job, to make everyone feel safe. But I had barely seen Bangladesh outside Dhaka myself. I was the guide, and I saw the country of my birth for the first time, just like they did.',s:'Participants called it life altering'}]},
+ dhaka:{name:'Dhaka',tag:'grew up here',when:'Birth to age 2 · Dec 1999 to Sep 2004',tabs:[{n:'Fashion in Flux',w:'2016 to 2018',
+   /* PHOTO SLOT for Fashion in Flux (Dhaka). Empty for now. To add photos, put JPGs in img/ and uncomment the next line with their names (no .jpg) and one description each. Add low:1 for a wide, short frame */
+   /* imgs:['fashion-in-flux-1'],alts:['Describe the photo'], */
+   p:'A month before the first trip, terrorists killed a group of hostages at a café in Dhaka, most of them foreigners. I was about to bring women from around the world to backpack through Bangladesh, a country nobody goes to because of how it\'s perceived. I worked with the Bangladeshi, Dutch and Canadian governments to assess the risk, and we went.<br><br>They were fashion entrepreneurs. After Rana Plaza, I wanted them to meet the women who make our clothes, because seeing something and feeling something is totally different. We took ice bucket showers, rode local buses and ate on the street. Everything foreigners are advised not to do, we did.<br><br>I was a man guiding women through a Muslim country with clear gender roles, so I asked them how they wanted me to show up. I had one job, to make everyone feel safe. But I had barely seen Bangladesh outside Dhaka myself. I was the guide, and I saw the country of my birth for the first time, just like they did.',s:'Participants called it life altering'}]},
  jeddah:{name:'Jeddah',tag:'grew up here',when:'Age 2 to Dec 1999',mem:'I went to a very unusual school in Jeddah. It was made for lower middle class kids, but the education was so good that all the rich kids came. It was full of female teachers, which usually only the rich schools had. I had friends from so many different countries and classes.<br><br>Saudi Arabia back then was very different from the one people see now. The censorship was extreme. But Jeddah was a port city with the US military close by, so once in a while I\'d walk into a CD store and find music from around the world. I learned classical Bangla music on the harmonium for 3 years before my dad agreed to buy me a guitar. I listened to Spice Girls and Metallica at the same time. I saw no contradiction whatsoever.'},
  toronto:{name:'Toronto',tag:'home base',when:'Sep 2004 to now',tabs:[
   {n:'MOSAIC',w:'2024 to 2026',imgs:['mosaic-crowd','mosaic-host-stage','mosaic-drummer','mosaic-fire-cube','mosaic-buddha-screen'],alts:['Guests talking in front of the MOSAIC screen before a show','A host on stage above a seated crowd, lit in red','Two drummers performing in front of the MOSAIC screen','A performer balancing a burning cube frame in front of the crowd','MOSAIC artwork on a big screen behind two statues'],p:'Where Burning Man meets TED Talks. Artists and scientists talking technology, neuroscience, culture and spirituality in the same room, with no marketing budget.',s:'16 sold out nights · 1,200 people · 50% repeats · 76% came by word of mouth'},
-  {n:'Minority Trip Report',w:'3 seasons',low:1,ph:'Podcast photo or cover art to come',p:'My podcast about people\'s lived experience with mental health and emerging therapies. Holding someone\'s attention for an hour is an art I had never honed. I knew that by doing it, I would first and foremost be transformed. That\'s exactly what happened, and it became my best source of deals and investors for Mission Club.<br><br>The name is a play on Minority Report, because surveillance of minorities and the surveillance we all live in today intersect. It\'s also about the mental health journeys of minorities. But very soon I realized I cared less about the diversity of colour and more about the diversity of thought and lived experience. What does a single mother think? A scientist artist? A neuroscientist who turned into a VC?<br><br>The space was so overhyped. If I\'m going to say something, I want it to be additive and not create more noise. So I looked for the pivots, the stories that were never told.',s:'About 20 episodes · 10,000 downloads in the first two years'},
-  {n:'Mission Club',w:'2022 to 2026',low:1,ph:'Mission Club photo or keynote still to come',p:'An angel syndicate I started to back mental health founders early. What the hell did I know about venture capital? With no track record, why should anybody give me any money? VCs don\'t take small cheques from people like me, but I convinced one to take mine and my friends\' too.<br><br>Here I was, somebody from Bangladesh who grew up in Saudi Arabia and washed dishes, talking about investing, all the way to a <a href="https://www.youtube.com/watch?v=dDXpudEONJI" target="_blank" rel="noopener">keynote</a> in Las Vegas. None of the 500 investors on my list came from this field, so I took the time to educate each one up front. Those who invested believed in me.<br><br>At one of the small dinners in my apartment I met Sherry Rais, the CEO of Enthea. She was invited last second and almost didn\'t come. About 6 months later I backed Enthea, the investment I\'m most proud of. They built the first third-party insurance coverage for emerging therapies at giant enterprises. We\'re still very good friends. That\'s how most investors find founders, friendships first.',s:'US$800K+ · 7 seed investments · 14 talks, podcasts and articles'}]},
+  {n:'Minority Trip Report',w:'3 seasons',
+   /* PHOTO SLOT for Minority Trip Report. Empty for now. To add photos, put JPGs in img/ and uncomment the next line with their names (no .jpg) and one description each. Add low:1 for a wide, short frame */
+   /* imgs:['minority-trip-report-1'],alts:['Describe the photo'], */
+   p:'My podcast about people\'s lived experience with mental health and emerging therapies. Holding someone\'s attention for an hour is an art I had never honed. I knew that by doing it, I would first and foremost be transformed. That\'s exactly what happened, and it became my best source of deals and investors for Mission Club.<br><br>The name is a play on Minority Report, because surveillance of minorities and the surveillance we all live in today intersect. It\'s also about the mental health journeys of minorities. But very soon I realized I cared less about the diversity of colour and more about the diversity of thought and lived experience. What does a single mother think? A scientist artist? A neuroscientist who turned into a VC?<br><br>The space was so overhyped. If I\'m going to say something, I want it to be additive and not create more noise. So I looked for the pivots, the stories that were never told.',s:'About 20 episodes · 10,000 downloads in the first two years'},
+  {n:'Mission Club',w:'2022 to 2026',
+   /* PHOTO SLOT for Mission Club. Empty for now. To add photos, put JPGs in img/ and uncomment the next line with their names (no .jpg) and one description each. Add low:1 for a wide, short frame */
+   /* imgs:['mission-club-1'],alts:['Describe the photo'], */
+   p:'An angel syndicate I started to back mental health founders early. What the hell did I know about venture capital? With no track record, why should anybody give me any money? VCs don\'t take small cheques from people like me, but I convinced one to take mine and my friends\' too.<br><br>Here I was, somebody from Bangladesh who grew up in Saudi Arabia and washed dishes, talking about investing, all the way to a <a href="https://www.youtube.com/watch?v=dDXpudEONJI" target="_blank" rel="noopener">keynote</a> in Las Vegas. None of the 500 investors on my list came from this field, so I took the time to educate each one up front. Those who invested believed in me.<br><br>At one of the small dinners in my apartment I met Sherry Rais, the CEO of Enthea. She was invited last second and almost didn\'t come. About 6 months later I backed Enthea, the investment I\'m most proud of. They built the first third-party insurance coverage for emerging therapies at giant enterprises. We\'re still very good friends. That\'s how most investors find founders, friendships first.',s:'US$800K+ · 7 seed investments · 14 talks, podcasts and articles'}]},
  calgary:{name:'Calgary',tag:'lived here',when:'Oct 2020 to May 2022',mem:'I moved to Calgary at the height of the pandemic. I knew absolutely nobody there, and most people said I was crazy. I knew it would be tough, but I wanted to find my true voice.<br><br>Einstein wrote about “that solitude which is painful in youth, but delicious in the years of maturity.” That\'s exactly what I felt. I went on long walks every day and I went to the mountains. At certain times in your life, solitude can be your best friend.<br><br>I met my now wife on a very simple, nerdy walk. Then Benevity, the company I worked for, got acquired. The relief from the financial anxiety I grew up with changed the entire course of my life. That\'s when I started an angel syndicate and a podcast. I couldn\'t even bear to listen to myself, and here I was starting a podcast.'}};
 var drops={},ok=true;[].forEach.call(D.querySelectorAll('.drop[data-nite]'),function(d){drops[d.getAttribute('data-nite')]=d;if(!d._n)ok=false});if(!ok)return;
 var cur=null,tab=0,sl=0,win=null,box=null,tx=0,tf=false;
@@ -1194,13 +1205,14 @@ function wide(){return innerWidth>=1000}
 var st=D.createElement('div');st.className='nt-st';st.setAttribute('aria-hidden','true');st.innerHTML='<i></i>';hero.insertBefore(st,hero.firstChild);
 function stars(){var r=hero.getBoundingClientRect(),s=9,sh=[];for(var i=0;i<90;i++){s=(s*1103515245+12345)>>>0;var x=s%Math.round(r.width);s=(s*1103515245+12345)>>>0;var y=s%Math.round(r.height*.8);sh.push(x+'px '+y+'px 0 '+(i%7?0:1)+'px rgba(244,241,230,'+(i%3?.55:.95)+')')}st.firstChild.style.boxShadow=sh.join(',')}
 function render(){var I=DATA[cur],h='<div class="iw-h"><span class="iw-ht"><b>'+I.name+'</b><span>'+I.tag+' · '+I.when+'</span></span><button type="button" class="iw-b iw-x">Close</button></div>';
- if(I.mem&&I.mem!==1){box.innerHTML=h+'<div class="iw-rule"></div><p class="iw-p iw-my">'+I.mem+'</p>';return}
- if(I.mem){box.innerHTML=h+'<div class="iw-rule"></div><div class="iw-mem">PLACEHOLDER<br>One short memory in Raad\'s words goes here. Not written yet.</div>';return}
+ if(I.mem){box.innerHTML=h+'<div class="iw-rule"></div><div class="iw-sc" tabindex="0"><p class="iw-p iw-my">'+I.mem+'</p></div>';return}
  var P=I.tabs[tab];
  if(I.tabs.length>1)h+='<div class="iw-tabs" role="tablist">'+I.tabs.map(function(x,i){return'<button type="button" role="tab" aria-selected="'+(i===tab)+'" data-t="'+i+'"'+(i===tab?' class="on"':'')+'>'+x.n+'</button>'}).join('')+'</div>';else h+='<div class="iw-rule"></div>';
- h+='<div class="iw-m"><div class="iw-f'+(P.low?' low':'')+'">'+(P.imgs?'<img src="img/'+P.imgs[sl]+'.jpg" alt="'+P.alts[sl]+'"><i class="t1"></i><i class="t2"></i>':'<div class="iw-ph">PLACEHOLDER<br>'+P.ph+'</div>')+'</div>';
- if(P.imgs)h+='<div class="iw-nav"><button type="button" class="iw-b" data-s="-1" aria-label="Previous photo">&lt;</button><span class="iw-dots">'+P.imgs.map(function(_,i){return'<i'+(i===sl?' class="on"':'')+'></i>'}).join('')+'</span><button type="button" class="iw-b" data-s="1" aria-label="Next photo">&gt;</button></div>';
- box.innerHTML=h+'</div><div class="iw-t"><div class="iw-tt"><h3>'+P.n+'</h3><span>'+P.w+'</span></div><p class="iw-p">'+P.p+'</p><p class="iw-s">'+P.s+'</p></div>'}
+ h+='<div class="iw-sc" tabindex="0">';
+ if(P.imgs)h+='<div class="iw-m"><div class="iw-f'+(P.low?' low':'')+'"><img src="img/'+P.imgs[sl]+'.jpg" alt="'+P.alts[sl]+'"><i class="t1"></i><i class="t2"></i></div>'+'<div class="iw-nav"><button type="button" class="iw-b" data-s="-1" aria-label="Previous photo">&lt;</button><span class="iw-dots">'+P.imgs.map(function(_,i){return'<i'+(i===sl?' class="on"':'')+'></i>'}).join('')+'</span><button type="button" class="iw-b" data-s="1" aria-label="Next photo">&gt;</button></div></div>';
+ box.innerHTML=h+'<div class="iw-t'+(P.imgs?'':' solo')+'"><div class="iw-tt"><h3>'+P.n+'</h3><span>'+P.w+'</span></div><p class="iw-p">'+P.p+'</p><p class="iw-s">'+P.s+'</p></div></div>'}
+/* the fade at the bottom shows only while there is more to read */
+function fade(){var c=box&&box.querySelector('.iw-sc');if(!c)return;var f=function(){c.classList.toggle('more',c.scrollHeight-c.clientHeight-c.scrollTop>4)};c.onscroll=f;f()}
 /* The window is placed on the page beside the islands, not on the screen, so it also lands in the right place when the page is shown inside a frame much taller than a screen */
 function place(){if(!win)return;var de=D.documentElement,vh=window.innerHeight,sy=window.pageYOffset||0,hr=hero.getBoundingClientRect(),ir=D.querySelector('.isles').getBoundingClientRect(),w=wide(),real=vh<=1400&&vh<de.scrollHeight-2,ref=Math.min(vh,900);
  box.style.maxHeight=w?Math.max(200,ref-116)+'px':'none';
@@ -1211,8 +1223,8 @@ function place(){if(!win)return;var de=D.documentElement,vh=window.innerHeight,s
  if(!w&&DATA[cur].mem){var t=ir.top+sy-bh-14;if(t>=(real?sy:hr.top+sy)+56)top=t}
  /* on a phone the island row stays on top like tabs and the window opens below it */
  if(!w){top=ir.bottom+sy+14;hero.style.minHeight=Math.round(top+bh+26-(hr.top+sy))+'px';if(jump){jump=0;if(real)window.scrollTo(0,Math.max(0,ir.top+sy-12-GD.head()))}}
- box.style.left=left+'px';box.style.top=Math.round(top)+'px'}
-function slide(d){var P=DATA[cur].tabs&&DATA[cur].tabs[tab];if(!P||!P.imgs)return;sl=(sl+d+P.imgs.length)%P.imgs.length;render()}
+ box.style.left=left+'px';box.style.top=Math.round(top)+'px';fade()}
+function slide(d){var P=DATA[cur].tabs&&DATA[cur].tabs[tab];if(!P||!P.imgs)return;sl=(sl+d+P.imgs.length)%P.imgs.length;var y=box.querySelector('.iw-sc').scrollTop;render();box.querySelector('.iw-sc').scrollTop=y;fade()}
 function onWin(e){var t=e.target,b,f;if(t.closest('.iw-x')){shut();return}
  b=t.closest('[data-t]');if(b){tab=+b.getAttribute('data-t');sl=0;render();place();f=box.querySelector('.iw-tabs .on');if(f)f.focus({preventScroll:true});return}
  b=t.closest('[data-s]');if(b){var d=+b.getAttribute('data-s');slide(d);f=box.querySelector('[data-s="'+d+'"]');if(f)f.focus({preventScroll:true})}}
@@ -1221,7 +1233,7 @@ function open(n){if(cur===n){shut();return}if(cur){swap=1;shut(true);swap=0}
  cur=n;jump=1;tab=0;sl=0;GD.open(n);bgScene(n);drops[n]._n.set(true);drops[n].setAttribute('aria-expanded','true');
  hero.classList.add('nt');hero.style.setProperty('--acc',ACC[n][0]);hero.style.setProperty('--acc2',ACC[n][1]);stars();
  win=D.createElement('div');win.className='iw';win.style.setProperty('--acc',ACC[n][0]);win.style.setProperty('--acc2',ACC[n][1]);
- box=D.createElement('div');box.className='iw-box'+(DATA[n].mem?' sm':'');box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label',DATA[n].name);win.appendChild(box);D.body.appendChild(win);
+ box=D.createElement('div');box.className='iw-box'+(DATA[n].mem||(DATA[n].tabs.length===1&&!DATA[n].tabs[0].imgs)?' sm':'');box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label',DATA[n].name);win.appendChild(box);D.body.appendChild(win);
  win.addEventListener('click',onWin);
  win.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;tf=!!e.target.closest('.iw-f')},{passive:true});
  win.addEventListener('touchend',function(e){if(!tf)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)slide(dx<0?1:-1)},{passive:true});
