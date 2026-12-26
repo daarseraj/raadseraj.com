@@ -39,7 +39,7 @@ The resume has the full detail for each role.
 
 ## AI projects
 
-- Customer success manager's stack: two Claude agents and one skill that keep a whole book of accounts in view and take the first pass, with about 2 to 3 hours back on every quarterly business review.
+- Customer success manager's stack: a weekly brief used by all 11 accounts, and it started the conversations that led to an expansion. Two Claude agents and one skill keep a whole book of accounts in view and take the first pass, with about 2 to 3 hours back on every quarterly business review.
 - Second brain: an Obsidian vault that every Claude session opens first, with four scheduled agents and a personal dashboard every morning.
 - Agent relay: Raad runs two AI platforms under one approval gate. Claude is the deep build agent and checks its claims against primary sources. Grok Bot is the independent review, where specialist agents question the draft together in one room and agree on the fixes. Grok Bot also researches live with direct access to X. Some jobs start with Grok Bot and some with Claude. GitHub keeps one audit log, and nothing goes out without Raad's yes.
 - Post engine: a Claude Code system of 11 skills that interviews Raad and drafts posts from Raad's own sentences. At least 74% of each draft is Raad's own words.
