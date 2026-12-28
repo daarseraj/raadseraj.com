@@ -21,7 +21,7 @@ This file is a plain-text summary of raadseraj.com for AI tools and search engin
 
 The landing page has six parts, in this order.
 
-- Opening: the headline "I build trust, and that helps things move", the line "equal part scientist, equal part artist", the line "I keep and grow the customers AI companies already have.", links to Work with me and email, the line "Open to the right full-time role, remote first." and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Each island opens on a story in Raad's own words.
+- Opening: the headline "I build trust, and that helps things move", the line "I keep and grow the customers AI companies already have.", links to Work with me and the resume, the line "Open to the right full-time role, remote first. Email me." and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Each island opens on a story in Raad's own words.
 - What I've built: four AI project case studies, listed under AI projects below.
 - How I think: one thesis. "AI has made execution cheap, but consensus still moves at human speed."
 - Where I've done it: a timeline of four roles since 2012, listed under Career below.

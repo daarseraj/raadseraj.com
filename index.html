@@ -104,9 +104,6 @@ main{padding-bottom:8px}
 .topbar .btn{min-height:44px;font-size:19px;box-shadow:3px 3px 0 rgba(16,34,63,.35)}
 .hero h1{margin:0;font-size:clamp(2.1rem,9.6vw,3.3rem)}
 .tagline{font-size:clamp(1.3rem,2.6vw,1.75rem);line-height:1.2;font-weight:500}
-.sci,.art{font-family:var(--px2);font-weight:400;font-size:1.12em;letter-spacing:.04em;line-height:1;padding:.06em .32em .1em;white-space:nowrap}
-.sci{background:var(--night);color:var(--gold)}
-.art{background:var(--ink);color:var(--navy)}
 .isles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
 .drop{display:block;animation:drop .5s steps(5) both}
 .d1{animation-delay:.25s}
@@ -138,10 +135,8 @@ main{padding-bottom:8px}
 .hero h1 .nb{white-space:nowrap}
 .hx{display:grid;gap:22px;margin-top:10px}
 .hx .tagline,.hx .ctas{margin-top:0}
-.tagline .keep{display:block;margin-top:12px;font-size:max(16px,.86em);line-height:1.35;font-weight:600;white-space:normal;text-wrap:balance}
-@media (min-width:960px){.tagline .keep{font-size:max(17px,.72em)}}
-.tagline .craft{display:block;margin-bottom:14px;font-family:var(--head);font-weight:700;font-size:1.12em;line-height:1.15;white-space:normal;text-wrap:balance}
-@media (max-width:639px){.tagline .craft{margin-bottom:10px;font-size:1.18em;white-space:normal}}
+.tagline .craft{display:block;font-family:var(--head);font-weight:700;font-size:1.12em;line-height:1.15;white-space:normal;text-wrap:balance}
+@media (max-width:639px){.tagline .craft{font-size:1.18em;white-space:normal}}
 .st{list-style:none;margin:0;padding:0;display:grid;gap:14px 20px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .st li{border-left:4px solid var(--navy);padding-left:12px}
 .st a{display:flex;flex-direction:column;align-items:flex-start;gap:5px;color:inherit;text-decoration:none}
@@ -190,7 +185,7 @@ main{padding-bottom:8px}
  .stB span,.stB .s1 span{font-size:15px;font-weight:500;align-self:end}
  .stB .chip,.stB .s1 .chip{margin:0;justify-self:start;align-self:start;background:var(--navy2);color:var(--ink);border-color:var(--line)}
  .hxB .tagline{font-size:min(28px,2.4vw)}
- .hero .hxB .ctas{grid-column:1/3;margin-top:clamp(16px,2.8vh,26px);grid-template-columns:repeat(4,minmax(0,1fr));justify-content:flex-start;align-items:center}
+ .hero .hxB .ctas{grid-column:1/3;margin-top:clamp(18px,3vh,30px);grid-template-columns:repeat(4,minmax(0,1fr));justify-content:flex-start;align-items:center}
  .hero .hxB .ctas .btn{text-align:center;flex:0 0 auto;width:auto}
  .hxB>.seek43{grid-column:1/3}}
 @media (min-width:960px) and (max-width:1199px){
@@ -831,7 +826,6 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .hero.nt .drop>.isl-w{color:var(--muted)}
 .hero.nt .drop.nite .isl-l{background:var(--acc);color:var(--night);border-color:var(--night)}
 .hero.nt .drop.nite .isle-c{filter:drop-shadow(0 0 7px var(--acc)) drop-shadow(0 0 18px var(--acc2))}
-.hero.nt .sci{outline:2px solid var(--line)}
 .hero.nt .rs-q{color:var(--muted)}
 .hero.nt .btn-line{background:var(--navy2);color:var(--ink);border-color:var(--ink)}
 .hero.nt .topbar .btn{box-shadow:3px 3px 0 var(--night)}
@@ -887,11 +881,21 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
 .hero.nt .gd{filter:drop-shadow(0 0 3px var(--acc)) drop-shadow(0 0 9px var(--acc))}
 .hero.nt .gd-c{opacity:.8;filter:drop-shadow(0 0 5px var(--acc))}
 @media (max-width:959px){.hx .isles{margin-top:84px}.drop.gd-on .ic{visibility:hidden}}
-@media (max-width:639px){.hx .isles{margin-top:58px;margin-bottom:22px}.isl-tip{font-size:11.5px;margin-top:8px}}
+@media (max-width:639px){.hx .isles{margin-top:58px;margin-bottom:32px}.isl-tip{font-size:11.5px;margin-top:8px}}
 @media (max-width:959px){
  /* clouds and birds stay below the intro text, never behind it. --tb is where that text ends, set in alignSky */
  .cloud.c4{top:calc(var(--tb,310px) + 8px)}.cloud.c5{top:calc(var(--tb,310px) + 62px)}.cloud.c6{top:calc(var(--tb,310px) + 26px)}
  .flock.fk1{top:calc(var(--tb,310px) + 42px);animation-name:flocks}.flock.fk2{top:calc(var(--tb,310px) + 64px);animation-name:flocks}}
+/* on a wide screen clouds and birds stay to the right of the intro text. --tr is where that column ends, set in alignSky */
+@media (min-width:960px){
+ .cloud.c4,.cloud.c5,.cloud.c6{left:var(--tr,56vw);animation-name:driftr}
+ .cloud.c4{--o:.55;animation-duration:58s}.cloud.c5{--o:.32;animation-duration:84s}.cloud.c6{--o:.5;animation-duration:70s}
+ .hero.nt .cloud{--o:.1}
+ .flock{left:calc(var(--tr,56vw) + 34px)}
+ .flock.fk1{--o:.85;--up:-120px;animation-name:flockr;animation-duration:24s}.flock.fk2{--o:.55;--up:-70px;animation-name:flockr;animation-duration:33s}}
+@media (min-width:960px) and (prefers-reduced-motion:reduce){.cloud.c4,.cloud.c5,.cloud.c6,.flock{display:none}}
+@keyframes driftr{0%{transform:translateX(0);opacity:0}9%{opacity:var(--o)}100%{transform:translateX(calc(100vw - var(--tr,56vw) + 2rem));opacity:var(--o)}}
+@keyframes flockr{0%{transform:translate(0,0);opacity:0}7%{opacity:var(--o)}74%,100%{transform:translate(calc(100vw - var(--tr,56vw) + 40px),var(--up));opacity:var(--o)}}
 @keyframes flocks{0%{transform:translate(0,0)}74%,100%{transform:translate(calc(100vw + 160px),-16px)}}
 @media (max-width:639px){.isl-in .in-d{display:none}.isl-in .in-p{display:inline}}
 @media (prefers-reduced-motion:reduce){.bb-dn.mq span{animation:none;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
@@ -910,11 +914,11 @@ header.hero .ctas .btn-gold{flex:0 0 auto;width:auto;padding:0 22px}
   <div class="hx hxB">
    <div class="hx-l">
     <h1>I build trust, <span class="nb">and that helps</span> <span class="nb">things move.</span></h1>
-    <p class="tagline"><span class="craft">Trust is how I turn AI deployments into revenue.</span>Equal part <span class="sci">scientist</span>, equal part <span class="art">artist</span>.<span class="keep">I keep and grow the customers AI companies already have.</span></p>
+    <p class="tagline"><span class="craft">I keep and grow the customers AI companies already have.</span></p>
    </div>
    <div class="isles"><span class="drop d0" data-nite="dhaka" role="button" tabindex="0" aria-haspopup="dialog" aria-expanded="false"><span class="isl b0"><img class="isle" src="img/island-dhaka.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-dhaka-mask.png" data-s="img/island-dhaka-act.png" data-a="[[103,150,20,11,0,[0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,4,4,4,4,4,4,3,3,2,2,1,1],0]]"></canvas><i class="ic ic0" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Dhaka</b><small class="isl-in">Fashion in Flux</small></span><span class="drop d1" data-nite="jeddah" role="button" tabindex="0" aria-haspopup="dialog" aria-expanded="false"><span class="isl b1"><img class="isle" src="img/island-jeddah.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-jeddah-mask.png" data-s="img/island-jeddah-act.png" data-a="[[36,22,31,72,0,[0,1,2,3,4,5,6,7],1]]"></canvas><i class="ic ic1" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Jeddah</b><small class="isl-in">One memory</small></span><span class="drop d2" id="isl-to" data-nite="toronto" role="button" tabindex="0" aria-haspopup="dialog" aria-expanded="false"><span class="isl b2"><img class="isle" src="img/island-toronto.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-toronto-mask.png" data-s="img/island-toronto-act.png" data-a="[[115,145,22,19,0,[0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,3,3,3,3,3,3,7,7,7,7,7,6,6,5,5,4,4,4,4,4,4],0]]"></canvas><i class="ic ic2" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Toronto</b><small class="isl-in"><span class="in-d">MOSAIC and 2 more</span><span class="in-p">3 projects</span></small></span><span class="drop d3" data-nite="calgary" role="button" tabindex="0" aria-haspopup="dialog" aria-expanded="false"><span class="isl b3"><img class="isle" src="img/island-calgary.png" alt=""><canvas class="isle-c" width="256" height="256" data-m="img/island-calgary-mask.png" data-s="img/island-calgary-act.png" data-a="[[116,153,27,14,0,[0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,3,4,4,5,5,5,5,5,5,5,5,11,11,11,11,11,10,10,9,9,8,8,7,7,6,6,6,6,6,6],0],[197,92,31,31,14,[0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7],0]]"></canvas><i class="ic ic3" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></i></span><b class="isl-l">Calgary</b><small class="isl-in">One memory</small></span><p class="isl-tip"><span class="tp-c">Click an island to open it</span><span class="tp-t">Tap an island to open it</span></p></div>
-   <div class="ctas"><a class="btn btn-gold" href="work-with-me.html">Work with me</a><a class="btn btn-line" href="mailto:raadseraj@gmail.com">Email me</a></div>
-   <p class="seek43">Open to the right full-time role, remote first.</p>
+   <div class="ctas"><a class="btn btn-gold" href="work-with-me.html">Work with me</a><a class="btn btn-line" href="Raad-Seraj-Resume.pdf" target="_blank" rel="noopener">Resume</a></div>
+   <p class="seek43">Open to the right full-time role, remote first. <a href="mailto:raadseraj@gmail.com">Email me</a>.</p>
   </div>
  </div>
 </header><nav class="layers" id="layers" aria-label="Sections"><div class="wrap tabrow"><a class="tab" href="#built" aria-current="false"><b>Build</b><small>AI native work</small></a><a class="tab" href="#think"><b>Thesis</b><small>What I'm betting on</small></a><a class="tab" href="#path"><b><span class="lg">Where I've done it</span><span class="sm">Career</span></b><small>Roles since 2012</small></a><a class="tab" href="#featured"><b><span class="lg">Featured in</span><span class="sm">Featured</span></b><small>Talks, press and podcasts</small></a></div></nav><main>
@@ -1449,7 +1453,7 @@ function fit(){[].slice.call(D.querySelectorAll('.num,.proof b')).forEach(functi
 fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);if(D.fonts&&D.fonts.ready)D.fonts.ready.then(fit);
 /* both columns take the full height the screen allows; the islands get all of it that the intro does not need, up to the column's width */
 function align(){var i=D.querySelector('.hero-grid>.isles'),g=D.querySelector('.hero-grid'),c=D.querySelector('.hero .ctas'),tg=D.querySelector('.hero .tagline'),h1=D.querySelector('.hero h1');if(!i||!g||!c||!tg||!h1)return;h1.style.removeProperty('font-size');i.style.removeProperty('max-width');g.style.removeProperty('flex');g.style.removeProperty('height');g.style.removeProperty('margin-block');if(!window.matchMedia||!matchMedia('(min-width:960px)').matches)return;var hb=h1.querySelector('.hb');if(hb&&D.createRange){h1.style.whiteSpace='nowrap';var rg=D.createRange();rg.setStart(h1,0);rg.setEndBefore(hb);var lw=rg.getBoundingClientRect().width,z=parseFloat(getComputedStyle(h1).fontSize);h1.style.removeProperty('white-space');if(lw>0)h1.style.setProperty('font-size',(Math.floor(z*h1.clientWidth/lw*100-20)/100)+'px','important')}function set(w){i.style.setProperty('max-width',w+'px','important')}set(160);var colW=c.offsetWidth,gh=g.clientHeight,avail=g.getBoundingClientRect().top+gh-tg.getBoundingClientRect().top,t=avail-(c.getBoundingClientRect().left<i.getBoundingClientRect().left?0:c.offsetHeight+28);set(colW);for(var k=0;k<6;k++){var h=i.offsetHeight,w=i.offsetWidth;if(Math.abs(h-t)<1)break;set(Math.max(160,Math.min(colW,w*t/h)))}var spare=t-i.offsetHeight;if(spare>1){g.style.flex='0 0 auto';g.style.height=(gh-spare)+'px';g.style.marginBlock='auto'}}
-function alignSky(){var h=D.querySelector('.hero'),t=D.querySelector('.hero .tagline');if(h&&t)h.style.setProperty('--tb',Math.ceil(t.getBoundingClientRect().bottom-h.getBoundingClientRect().top)+'px')}
+function alignSky(){var h=D.querySelector('.hero'),t=D.querySelector('.hero .tagline');if(h&&t){h.style.setProperty('--tb',Math.ceil(t.getBoundingClientRect().bottom-h.getBoundingClientRect().top)+'px');var g=D.createRange(),e=0;[D.querySelector('.hero h1'),t].forEach(function(n){g.selectNodeContents(n);e=Math.max(e,g.getBoundingClientRect().right)});h.style.setProperty('--tr',Math.ceil(e+12)+'px')}}
 alignSky();window.addEventListener('resize',alignSky);window.addEventListener('load',alignSky);if(D.fonts&&D.fonts.ready)D.fonts.ready.then(alignSky);
 align();window.addEventListener('resize',align);window.addEventListener('load',align);if(D.fonts&&D.fonts.ready)D.fonts.ready.then(align);
 /* islands in the life journey */
