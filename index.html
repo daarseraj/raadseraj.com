@@ -1291,7 +1291,8 @@ ARM={toronto:[11,2,-1,'t'],jeddah:[10,9,1,'A'],dhaka:[10,2,-1,'L'],calgary:[11,1
 box=D.querySelector('.isles'),g=D.createElement('canvas'),k=D.createElement('canvas'),still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,
 at='toronto',pos=null,hop=null,opened=false,held=false,t0=0,q=0,seen=true,key='';
 function row(){return !matchMedia('(min-width:960px)').matches}
-function size(){if(row())return innerWidth<640?2:3;return box.offsetWidth-2*drops.dhaka.offsetWidth*.93>=78?3:2}
+/* 2 screen pixels per art pixel, a third less on a phone, rounded to whole device pixels so he stays crisp */
+function size(){var r=window.devicePixelRatio||1;return row()&&innerWidth<640?Math.max(1,Math.round(r*4/3)/r):2}
 function paint(n,pose,ext){var s=size(),id=n+pose+ext+s;if(id===key)return;key=id;
  var a=ARM[n],rows=SPR[n].split('/'),w=rows[0].length+12,W=[],e='';while(e.length<w)e+='.';W.push(e.split(''));rows.forEach(function(r){W.push(('......'+r+'......').split(''))});W.push(e.split(''));
  var y=a[0]+1,o=a[1]+6,d=row()&&n!=='dhaka'?1:a[2];if(d>0&&a[2]<0)o=11+6;
