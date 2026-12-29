@@ -19,12 +19,11 @@ This file is a plain-text summary of raadseraj.com for AI tools and search engin
 
 ## What is on the landing page
 
-The landing page has six parts, in this order.
+The landing page has five parts, in this order.
 
 - Opening: the headline "I build trust, and that helps things move", the line "I keep and grow the customers AI companies already have.", links to Work with me and the resume, the line "Open to the right full-time role, remote first. Email me." and four pixel islands for Dhaka (grew up here), Jeddah (grew up here), Toronto (home base) and Calgary (lived here). Each island opens on a story in Raad's own words.
-- What I've built: four AI project case studies, listed under AI projects below.
-- How I think: one thesis. "AI has made execution cheap, but consensus still moves at human speed."
 - Where I've done it: a timeline of four roles since 2012, listed under Career below.
+- What I've built: four AI project case studies, listed under AI projects below.
 - Featured in: talks, press and podcasts.
 - Get in touch: "Tell me about the customers you want to keep and grow, or the full-time role you're hiring for. I'm open to both." Email raadseraj@gmail.com.
 
@@ -53,6 +52,6 @@ The resume has the full detail for each role.
 
 ## Pages
 
-- [raadseraj.com](https://raadseraj.com/): landing page with AI project case studies, one thesis and the career timeline
+- [raadseraj.com](https://raadseraj.com/): landing page with the career timeline and AI project case studies
 - [Work with me](https://raadseraj.com/work-with-me.html): for AI companies with paying customers and nobody leading the work after the sale, with what Raad does, three results and what the first week looks like
 - [Resume](https://raadseraj.com/resume.html): full resume as a web page ([PDF](https://raadseraj.com/Raad-Seraj-Resume.pdf))
