@@ -14,14 +14,14 @@
 <meta property="og:url" content="https://raadseraj.com/work-with-me.html">
 <meta property="og:title" content="Work with me · Raad Seraj">
 <meta property="og:description" content="You have customers and nobody owns what happens after the sale. I come in for one week, find what is in the way and write it down on one page.">
-<meta property="og:image" content="https://raadseraj.com/img/2026-12-29-work-with-me-card-v2.png">
+<meta property="og:image" content="https://raadseraj.com/img/2026-12-29-work-with-me-card-v3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Work with me, Raad Seraj. You have customers and nobody owns what happens after the sale. Two pixel scenes on a blue sky, Raad between a client and an engineer, and a founder with four clients around them">
+<meta property="og:image:alt" content="Work with me, Raad Seraj. You have customers and nobody owns what happens after the sale. Two diagrams, Raad between your client and your engineers, and the path from a signed deal to a repeat deal">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Work with me · Raad Seraj">
 <meta name="twitter:description" content="You have customers and nobody owns what happens after the sale. I come in for one week, find what is in the way and write it down on one page.">
-<meta name="twitter:image" content="https://raadseraj.com/img/2026-12-29-work-with-me-card-v2.png">
+<meta name="twitter:image" content="https://raadseraj.com/img/2026-12-29-work-with-me-card-v3.png">
 <style>
 @font-face{font-family:'Jersey 20';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jersey-20-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-700-normal.woff2) format('woff2')}
@@ -46,8 +46,9 @@ a{color:inherit}
 .btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--navy)}
 .btn-gold{background:var(--gold);color:var(--navy)}.btn-dark{background:var(--navy);color:var(--gold)}
 section h2{font:700 clamp(1.7rem,3.4vw,2.3rem)/1.12 var(--head);letter-spacing:-.02em}
-section.s{padding-top:80px}
-.lede{margin-top:12px;max-width:40rem;color:var(--muted)}
+section.s,.moment{padding-top:88px}
+p{text-wrap:pretty}
+.lede{margin-top:12px;max-width:44rem;color:var(--muted)}
 
 /* The memo on the sky */
 .top{background:linear-gradient(var(--sky1),#6CC2F9 60%,var(--sky2) 86%,var(--sky3));color:var(--navy);padding-block:20px 64px}
@@ -61,22 +62,31 @@ section.s{padding-top:80px}
 .memo a{display:inline-block;margin-top:18px;font-weight:600;text-underline-offset:4px;text-decoration-thickness:2px}
 
 /* The moment */
-.moment{padding-top:64px}
 .moment h2{font-size:clamp(2.1rem,5.4vw,3.7rem);line-height:1.06;max-width:17em}
-.moment p{margin-top:20px;max-width:38rem;font-size:20px;color:var(--muted)}
+.moment .wrap>p{margin-top:20px;max-width:44rem;font-size:19px;color:var(--muted)}
 
-/* Two ways in, each with a pixel scene of who is in it */
-.doors{display:grid;gap:56px 48px;margin-top:48px}
-.door{scroll-margin-top:32px}
-.scene{display:block;width:100%;height:auto;margin-bottom:24px;background:linear-gradient(var(--sky1),var(--sky2) 75%,var(--sky3));border:3px solid var(--gold)}
-.door h3{font:700 24px/1.18 var(--head);letter-spacing:-.01em}
-.door .who{margin-top:8px;color:var(--gold);font-weight:500}
-.door .what{margin-top:12px}
-.copy{margin-top:14px;padding:8px 0;background:none;border:0;border-bottom:2px solid var(--line);color:var(--muted);font:500 14px/1.3 var(--mono);cursor:pointer}
+/* Two ways in. Each card opens with a plain diagram of the work */
+.offers{display:grid;gap:24px;margin-top:48px}
+.offer{display:flex;flex-direction:column;background:var(--navy2);border:3px solid var(--line);scroll-margin-top:24px}
+.offer>div:last-child{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:28px}
+.offer h3{font:700 24px/1.2 var(--head);letter-spacing:-.01em}
+.offer .who{margin-top:8px;color:var(--gold);font-weight:500;text-wrap:balance}
+.offer .what{margin:12px 0 20px}
+.copy{margin-top:auto;padding:8px 0;background:none;border:0;border-bottom:2px solid var(--line);color:var(--muted);font:500 14px/1.3 var(--mono);cursor:pointer}
 .copy:hover{color:var(--ink);border-color:var(--gold)}
+.dia{display:flex;align-items:center;height:148px;padding:0 28px;background:var(--night);border-bottom:3px solid var(--line);font:400 21px/1 var(--px);letter-spacing:.02em}
+.dia-a i{flex:1;min-width:12px;height:4px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.dia-a img{width:76px;height:76px;border:3px solid var(--gold);display:block}
+.pl{padding:10px 12px 11px;border:3px solid var(--ink);color:var(--ink);text-align:center;width:min-content}
+.dia-b{align-items:flex-start;padding-top:32px}
+.st{position:relative;flex:1;padding-top:36px;color:var(--ink);line-height:1.05}
+.st::before{content:"";box-sizing:border-box;position:absolute;left:0;top:0;width:20px;height:20px;background:var(--night);border:4px solid var(--gold)}
+.st:first-child::before,.st:last-child::before{background:var(--gold)}
+.st:not(:last-child)::after{content:"";position:absolute;left:20px;right:0;top:8px;height:4px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.st:last-child{flex:0 0 auto}
 
 /* The week, as a line with five stops. Down the page on a phone, across it on a wide screen */
-.week{margin-top:36px}
+.week{margin-top:32px}
 .week li{position:relative;padding:4px 0 36px 84px}
 .week li:last-child{padding-bottom:0}
 .week li:not(:last-child)::before{content:"";position:absolute;left:26px;top:56px;bottom:0;width:4px;background:repeating-linear-gradient(var(--gold) 0 8px,transparent 8px 16px)}
@@ -86,30 +96,30 @@ section.s{padding-top:80px}
 .week h3{margin-top:6px;font:700 20px/1.25 var(--head)}
 .week p{margin-top:8px;color:var(--muted)}
 @media(min-width:1000px){
- .week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:44px}
- .week li,.week li:last-child{padding:76px 24px 0 0}
- .week li:not(:last-child)::before{left:56px;right:0;top:26px;bottom:auto;width:auto;height:4px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
- .week p{font-size:16px}}
+ .week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:40px}
+ .week li,.week li:last-child{padding:76px 0 0}
+ .week li:not(:last-child)::before{left:56px;right:-20px;top:26px;bottom:auto;width:auto;height:4px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+ .week p{font-size:16px}.week h3{font-size:17px}}
 
 /* Proof */
-.tales{display:grid;gap:44px;margin-top:36px}
+.tales{display:grid;gap:40px;margin-top:32px}
 .num{font:400 clamp(3.2rem,6vw,4.2rem)/.95 var(--px);color:var(--gold);white-space:nowrap}
-.tales h3{margin-top:8px;font:600 17px/1.4 var(--body)}
+.tales h3{margin-top:8px;max-width:14.5em;font:600 17px/1.4 var(--body)}
 .tales .t{margin-top:12px;color:var(--muted)}
 
 /* How we would work together, on paper */
-.paper{background:var(--ink);color:var(--navy);margin-top:88px;padding-block:64px 68px}
+.paper{background:var(--ink);color:var(--navy);margin-top:88px;padding-block:72px}
 .paper .lede{color:var(--slate)}
-.steps{margin-top:28px;border-top:3px solid var(--navy)}
+.steps{margin-top:32px;border-top:3px solid var(--navy)}
 .steps li{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:6px 28px;align-items:baseline;padding:24px 0;border-bottom:3px solid var(--navy);scroll-margin-top:24px}
 .steps h3{font:700 22px/1.2 var(--head)}
 .steps p+p{margin-top:10px}
 
 /* Not a fit */
-.nofit{margin-top:28px;display:grid;gap:26px 48px}
+.nofit{margin-top:32px;display:grid;gap:26px 48px}
 .nofit dt{font:700 19px/1.3 var(--head)}.nofit dd{margin-top:6px;color:var(--muted)}
 
-.ask{background:var(--gold);color:var(--navy);margin-top:88px;padding-block:56px 64px}
+.ask{background:var(--gold);color:var(--navy);margin-top:88px;padding-block:72px}
 .ask h2{font-size:clamp(2.2rem,5.4vw,3.2rem);line-height:1.02}
 .ask p{margin-top:14px;max-width:36rem;font-size:21px;line-height:1.5;font-weight:500}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:26px}
@@ -119,18 +129,19 @@ section.s{padding-top:80px}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px}
 .foot a{padding:6px 0;text-underline-offset:4px}
 @media(min-width:900px){
- .doors{grid-template-columns:1fr 1fr}
- .tales{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
- .nofit{grid-template-columns:repeat(3,minmax(0,1fr))}}
+ .offers{grid-template-columns:1fr 1fr}
+ .tales{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+ .nofit{grid-template-columns:1fr 1.2fr 1fr}.nofit dt{font-size:18px}}
 @media(max-width:760px){
  body{font-size:16px}
  .steps li{grid-template-columns:minmax(0,1fr)}
  .memo{margin-top:28px;padding:22px 20px 24px}.memo p{font-size:17px}
- .moment p{font-size:18px}
- section.s{padding-top:64px}}
+ .moment .wrap>p{font-size:17px}
+ section.s,.moment{padding-top:64px}.paper,.ask{margin-top:64px;padding-block:56px}
+ .offer>div:last-child{padding:24px 20px}.dia{height:132px;padding:0 20px;font-size:18px}.dia-b{padding-top:28px}.dia-a img{width:64px;height:64px}.pl{padding:8px 8px 9px}}
 @media(max-width:440px){
  .mark{font-size:24px;gap:9px}.mark img{width:40px;height:40px}
- .door h3{font-size:21px}}
+ .offer h3{font-size:21px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
@@ -147,16 +158,16 @@ section.s{padding-top:80px}
 <section class="moment" id="two-ways-in"><div class="wrap">
  <h2>You have customers and nobody owns what happens after the sale.</h2>
  <p>Maybe the job is split between three people who each think one of the others has it. Maybe it's yours, somewhere after dinner. There are two ways in, depending on which of those sounds like your week.</p>
- <div class="doors">
-  <article class="door" id="client-partnerships">
-   <svg class="scene" viewBox="0 0 84 42" shape-rendering="crispEdges" role="img" aria-label="A client on the left, Raad in the middle and an engineer at a screen on the right"><path fill="#0B1730" d="M15 4h13v1h-13zM58 4h13v1h-13zM14 5h1v1h-1zM28 5h1v1h-1zM57 5h1v1h-1zM71 5h1v1h-1zM14 6h1v1h-1zM28 6h1v1h-1zM57 6h1v1h-1zM71 6h1v1h-1zM14 7h1v1h-1zM28 7h1v1h-1zM57 7h1v1h-1zM71 7h1v1h-1zM14 8h1v1h-1zM17 8h2v1h-2zM20 8h2v1h-2zM23 8h2v1h-2zM28 8h1v1h-1zM57 8h1v1h-1zM71 8h1v1h-1zM14 9h1v1h-1zM28 9h1v1h-1zM57 9h1v1h-1zM71 9h1v1h-1zM14 10h1v1h-1zM28 10h1v1h-1zM57 10h1v1h-1zM71 10h1v1h-1zM14 11h1v1h-1zM28 11h1v1h-1zM57 11h1v1h-1zM71 11h1v1h-1zM1 12h20v1h-20zM23 12h5v1h-5zM58 12h5v1h-5zM65 12h6v1h-6zM1 13h1v1h-1zM15 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM62 13h1v1h-1zM64 13h1v1h-1zM1 14h1v1h-1zM15 14h1v1h-1zM21 14h1v1h-1zM63 14h1v1h-1zM1 15h1v1h-1zM15 15h1v1h-1zM1 16h1v1h-1zM15 16h1v1h-1zM1 17h1v1h-1zM15 17h1v1h-1zM1 18h1v1h-1zM15 18h1v1h-1zM17 18h6v1h-6zM39 18h6v1h-6zM61 18h6v1h-6zM1 19h1v1h-1zM15 19h2v1h-2zM23 19h1v1h-1zM38 19h1v1h-1zM45 19h1v1h-1zM60 19h1v1h-1zM67 19h1v1h-1zM1 20h1v1h-1zM15 20h1v1h-1zM24 20h1v1h-1zM37 20h1v1h-1zM46 20h1v1h-1zM59 20h1v1h-1zM68 20h1v1h-1zM72 20h11v1h-11zM1 21h1v1h-1zM14 21h1v1h-1zM25 21h1v1h-1zM36 21h2v1h-2zM46 21h2v1h-2zM59 21h1v1h-1zM68 21h1v1h-1zM72 21h1v1h-1zM82 21h1v1h-1zM1 22h1v1h-1zM14 22h1v1h-1zM25 22h1v1h-1zM35 22h1v1h-1zM48 22h1v1h-1zM59 22h1v1h-1zM68 22h1v1h-1zM72 22h1v1h-1zM82 22h1v1h-1zM1 23h1v1h-1zM14 23h1v1h-1zM25 23h1v1h-1zM36 23h2v1h-2zM46 23h2v1h-2zM59 23h1v1h-1zM68 23h1v1h-1zM72 23h1v1h-1zM82 23h1v1h-1zM1 24h1v1h-1zM14 24h1v1h-1zM25 24h1v1h-1zM37 24h1v1h-1zM46 24h1v1h-1zM59 24h1v1h-1zM68 24h1v1h-1zM72 24h1v1h-1zM82 24h1v1h-1zM1 25h1v1h-1zM14 25h1v1h-1zM25 25h1v1h-1zM37 25h1v1h-1zM46 25h1v1h-1zM59 25h1v1h-1zM68 25h1v1h-1zM72 25h1v1h-1zM82 25h1v1h-1zM1 26h1v1h-1zM14 26h1v1h-1zM25 26h1v1h-1zM37 26h1v1h-1zM46 26h1v1h-1zM59 26h1v1h-1zM68 26h1v1h-1zM72 26h1v1h-1zM82 26h1v1h-1zM1 27h1v1h-1zM14 27h1v1h-1zM25 27h1v1h-1zM37 27h1v1h-1zM46 27h1v1h-1zM60 27h1v1h-1zM67 27h1v1h-1zM72 27h11v1h-11zM1 28h1v1h-1zM14 28h1v1h-1zM17 28h1v1h-1zM22 28h1v1h-1zM25 28h1v1h-1zM38 28h1v1h-1zM45 28h1v1h-1zM60 28h2v1h-2zM66 28h2v1h-2zM76 28h3v1h-3zM1 29h1v1h-1zM15 29h1v1h-1zM24 29h1v1h-1zM37 29h1v1h-1zM46 29h1v1h-1zM59 29h1v1h-1zM68 29h1v1h-1zM72 29h11v1h-11zM1 30h1v1h-1zM14 30h1v1h-1zM25 30h1v1h-1zM36 30h1v1h-1zM47 30h1v1h-1zM58 30h1v1h-1zM69 30h1v1h-1zM72 30h11v1h-11zM1 31h1v1h-1zM14 31h1v1h-1zM25 31h1v1h-1zM36 31h1v1h-1zM47 31h1v1h-1zM58 31h1v1h-1zM69 31h1v1h-1zM73 31h1v1h-1zM81 31h1v1h-1zM1 32h1v1h-1zM14 32h1v1h-1zM25 32h1v1h-1zM36 32h1v1h-1zM38 32h1v1h-1zM45 32h1v1h-1zM47 32h1v1h-1zM58 32h1v1h-1zM69 32h1v1h-1zM73 32h1v1h-1zM81 32h1v1h-1zM1 33h1v1h-1zM14 33h1v1h-1zM16 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM36 33h1v1h-1zM38 33h1v1h-1zM45 33h1v1h-1zM47 33h1v1h-1zM58 33h1v1h-1zM60 33h1v1h-1zM67 33h1v1h-1zM69 33h1v1h-1zM73 33h1v1h-1zM81 33h1v1h-1zM1 34h1v1h-1zM15 34h2v1h-2zM23 34h2v1h-2zM37 34h2v1h-2zM45 34h2v1h-2zM59 34h2v1h-2zM67 34h2v1h-2zM73 34h1v1h-1zM81 34h1v1h-1zM1 35h1v1h-1zM15 35h2v1h-2zM19 35h2v1h-2zM23 35h1v1h-1zM38 35h1v1h-1zM41 35h2v1h-2zM45 35h1v1h-1zM60 35h1v1h-1zM63 35h2v1h-2zM67 35h1v1h-1zM73 35h1v1h-1zM81 35h1v1h-1zM1 36h1v1h-1zM15 36h2v1h-2zM19 36h2v1h-2zM23 36h1v1h-1zM38 36h1v1h-1zM41 36h2v1h-2zM45 36h1v1h-1zM60 36h1v1h-1zM63 36h2v1h-2zM67 36h1v1h-1zM73 36h1v1h-1zM81 36h1v1h-1zM1 37h1v1h-1zM15 37h2v1h-2zM19 37h2v1h-2zM23 37h1v1h-1zM38 37h1v1h-1zM41 37h2v1h-2zM45 37h1v1h-1zM60 37h1v1h-1zM63 37h2v1h-2zM67 37h1v1h-1zM73 37h1v1h-1zM81 37h1v1h-1zM0 38h84v1h-84z"/><path fill="#FFFFFF" d="M15 5h13v1h-13zM58 5h13v1h-13zM15 6h13v1h-13zM58 6h7v1h-7zM68 6h3v1h-3zM15 7h13v1h-13zM58 7h6v1h-6zM66 7h5v1h-5zM15 8h2v1h-2zM19 8h1v1h-1zM22 8h1v1h-1zM25 8h3v1h-3zM31 8h2v1h-2zM35 8h2v1h-2zM39 8h2v1h-2zM43 8h2v1h-2zM47 8h2v1h-2zM51 8h2v1h-2zM55 8h1v1h-1zM58 8h3v1h-3zM65 8h6v1h-6zM15 9h13v1h-13zM58 9h4v1h-4zM64 9h7v1h-7zM15 10h13v1h-13zM58 10h13v1h-13zM15 11h13v1h-13zM58 11h13v1h-13zM21 12h2v1h-2zM63 12h2v1h-2zM21 13h1v1h-1zM63 13h1v1h-1zM41 26h2v1h-2zM19 27h2v1h-2zM63 27h2v1h-2z"/><path fill="#3FCB86" d="M65 6h3v1h-3zM64 7h2v1h-2zM61 8h4v1h-4zM62 9h2v1h-2zM74 22h4v1h-4z"/><path fill="#6F83A8" d="M2 13h12v1h-12zM2 14h12v1h-12zM2 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM2 16h12v1h-12zM2 17h12v1h-12zM2 18h1v1h-1zM5 18h1v1h-1zM8 18h1v1h-1zM11 18h1v1h-1zM2 19h12v1h-12zM2 20h12v1h-12zM2 21h1v1h-1zM5 21h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM2 22h12v1h-12zM2 23h12v1h-12zM2 24h1v1h-1zM5 24h1v1h-1zM8 24h1v1h-1zM11 24h1v1h-1zM2 25h12v1h-12zM2 26h12v1h-12zM2 27h1v1h-1zM5 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM2 28h12v1h-12zM2 29h12v1h-12zM2 30h1v1h-1zM5 30h1v1h-1zM8 30h1v1h-1zM11 30h1v1h-1zM2 31h12v1h-12zM2 32h12v1h-12zM2 33h1v1h-1zM5 33h1v1h-1zM8 33h1v1h-1zM11 33h1v1h-1zM2 34h12v1h-12zM2 35h5v1h-5zM9 35h5v1h-5zM2 36h5v1h-5zM9 36h5v1h-5zM2 37h5v1h-5zM9 37h5v1h-5z"/><path fill="#4A5F85" d="M14 13h1v1h-1zM14 14h1v1h-1zM14 15h1v1h-1zM14 16h1v1h-1zM14 17h1v1h-1zM14 18h1v1h-1zM14 19h1v1h-1zM14 20h1v1h-1zM14 29h1v1h-1zM14 34h1v1h-1zM14 35h1v1h-1zM14 36h1v1h-1zM14 37h1v1h-1z"/><path fill="#16305A" d="M3 15h2v1h-2zM6 18h2v1h-2zM9 21h2v1h-2zM73 21h9v1h-9zM73 22h1v1h-1zM78 22h4v1h-4zM73 23h9v1h-9zM12 24h2v1h-2zM73 24h1v1h-1zM80 24h2v1h-2zM73 25h9v1h-9zM73 26h9v1h-9zM3 27h2v1h-2zM6 30h2v1h-2zM9 33h2v1h-2zM7 35h2v1h-2zM7 36h2v1h-2zM7 37h2v1h-2zM0 39h84v1h-84zM0 40h84v1h-84zM0 41h84v1h-84z"/><path fill="#FFD23F" d="M6 15h2v1h-2zM9 15h2v1h-2zM12 15h2v1h-2zM3 18h2v1h-2zM9 18h2v1h-2zM12 18h2v1h-2zM3 21h2v1h-2zM6 21h2v1h-2zM12 21h2v1h-2zM3 24h2v1h-2zM6 24h2v1h-2zM9 24h2v1h-2zM6 27h2v1h-2zM9 27h2v1h-2zM12 27h2v1h-2zM3 30h2v1h-2zM9 30h2v1h-2zM12 30h2v1h-2zM3 33h2v1h-2zM6 33h2v1h-2zM12 33h2v1h-2z"/><path fill="#7A3B1E" d="M17 19h6v1h-6zM16 20h8v1h-8zM15 21h10v1h-10zM15 22h2v1h-2zM23 22h2v1h-2zM15 23h1v1h-1zM24 23h1v1h-1zM15 24h1v1h-1zM24 24h1v1h-1zM15 25h1v1h-1zM24 25h1v1h-1zM15 26h1v1h-1zM24 26h1v1h-1zM15 27h2v1h-2zM23 27h2v1h-2zM15 28h2v1h-2zM23 28h2v1h-2z"/><path fill="#141925" d="M39 19h6v1h-6zM38 20h8v1h-8zM38 21h1v1h-1zM45 21h1v1h-1zM36 22h12v1h-12z"/><path fill="#1A1216" d="M61 19h6v1h-6zM60 20h8v1h-8zM60 21h8v1h-8zM60 22h1v1h-1zM67 22h1v1h-1z"/><path fill="#38435C" d="M39 21h6v1h-6z"/><path fill="#E8B48A" d="M17 22h6v1h-6zM16 23h8v1h-8zM16 24h1v1h-1zM18 24h4v1h-4zM23 24h1v1h-1zM16 25h8v1h-8zM16 26h8v1h-8zM17 27h2v1h-2zM21 27h2v1h-2zM18 28h4v1h-4zM15 33h1v1h-1zM24 33h1v1h-1z"/><path fill="#8C5A38" d="M61 22h6v1h-6zM60 23h8v1h-8zM60 24h1v1h-1zM62 24h4v1h-4zM67 24h1v1h-1zM60 25h8v1h-8zM60 26h8v1h-8zM61 27h2v1h-2zM65 27h2v1h-2zM62 28h4v1h-4zM59 33h1v1h-1zM68 33h1v1h-1z"/><path fill="#CB8C5C" d="M38 23h8v1h-8zM38 24h1v1h-1zM40 24h4v1h-4zM45 24h1v1h-1zM38 25h8v1h-8zM40 26h1v1h-1zM43 26h1v1h-1zM37 32h1v1h-1zM46 32h1v1h-1zM37 33h1v1h-1zM46 33h1v1h-1z"/><path fill="#0B1020" d="M17 24h1v1h-1zM22 24h1v1h-1zM39 24h1v1h-1zM44 24h1v1h-1zM61 24h1v1h-1zM66 24h1v1h-1z"/><path fill="#8FD3FF" d="M74 24h6v1h-6z"/><path fill="#2A1914" d="M38 26h2v1h-2zM44 26h2v1h-2zM38 27h8v1h-8zM39 28h6v1h-6z"/><path fill="#FF9A76" d="M16 29h8v1h-8zM15 30h10v1h-10zM15 31h10v1h-10zM15 32h10v1h-10zM17 33h6v1h-6z"/><path fill="#232B40" d="M38 29h2v1h-2zM44 29h2v1h-2zM37 30h10v1h-10zM37 31h10v1h-10zM39 32h6v1h-6zM39 33h6v1h-6z"/><path fill="#F4E6C2" d="M40 29h4v1h-4z"/><path fill="#4FC4B0" d="M60 29h8v1h-8zM59 30h10v1h-10zM59 31h10v1h-10zM59 32h10v1h-10zM61 33h6v1h-6z"/><path fill="#3F64A5" d="M17 34h6v1h-6zM39 34h6v1h-6zM61 34h6v1h-6zM17 35h2v1h-2zM21 35h2v1h-2zM39 35h2v1h-2zM43 35h2v1h-2zM61 35h2v1h-2zM65 35h2v1h-2zM17 36h2v1h-2zM21 36h2v1h-2zM39 36h2v1h-2zM43 36h2v1h-2zM61 36h2v1h-2zM65 36h2v1h-2z"/><path fill="#F4F1E6" d="M17 37h2v1h-2zM21 37h2v1h-2zM39 37h2v1h-2zM43 37h2v1h-2zM61 37h2v1h-2zM65 37h2v1h-2z"/></svg>
+ <div class="offers">
+  <article class="offer" id="client-partnerships">
+   <div class="dia dia-a" role="img" aria-label="Raad between your client and your engineers"><span class="pl">Your client</span><i></i><img src="img/2026-11-29-raad-headshot.jpg" alt="" width="76" height="76"><i></i><span class="pl">Your engineers</span></div>
    <div><h3>Client partnerships and deployment</h3>
    <p class="who">For AI companies that have customers and no post sale lead.</p>
    <p class="what">I run your first deployments with the client's admins and executives. We agree on how to measure adoption, I find and train the people inside who will champion it, and your engineers hear what customers are stuck on.</p>
    <button class="copy" type="button" data-to="client-partnerships">Copy a link to this</button></div>
   </article>
-  <article class="door" id="before-your-first-hire">
-   <svg class="scene" viewBox="0 0 84 42" shape-rendering="crispEdges" role="img" aria-label="One founder with four clients around them, every line running to the founder"><path fill="#0B1730" d="M4 2h15v1h-15zM65 2h15v1h-15zM4 3h1v1h-1zM18 3h1v1h-1zM65 3h1v1h-1zM79 3h1v1h-1zM4 4h1v1h-1zM18 4h1v1h-1zM65 4h1v1h-1zM79 4h1v1h-1zM4 5h1v1h-1zM18 5h1v1h-1zM65 5h1v1h-1zM79 5h1v1h-1zM4 6h1v1h-1zM18 6h1v1h-1zM65 6h1v1h-1zM79 6h1v1h-1zM4 7h1v1h-1zM18 7h1v1h-1zM65 7h1v1h-1zM79 7h1v1h-1zM4 8h1v1h-1zM18 8h1v1h-1zM65 8h1v1h-1zM79 8h1v1h-1zM4 9h1v1h-1zM18 9h1v1h-1zM65 9h1v1h-1zM79 9h1v1h-1zM4 10h1v1h-1zM18 10h1v1h-1zM65 10h1v1h-1zM79 10h1v1h-1zM4 11h1v1h-1zM18 11h1v1h-1zM65 11h1v1h-1zM79 11h1v1h-1zM4 12h1v1h-1zM18 12h1v1h-1zM21 12h2v1h-2zM61 12h2v1h-2zM65 12h1v1h-1zM79 12h1v1h-1zM4 13h1v1h-1zM18 13h1v1h-1zM65 13h1v1h-1zM79 13h1v1h-1zM4 14h1v1h-1zM18 14h1v1h-1zM25 14h2v1h-2zM57 14h2v1h-2zM65 14h1v1h-1zM79 14h1v1h-1zM29 16h2v1h-2zM53 16h2v1h-2zM39 17h6v1h-6zM33 18h1v1h-1zM38 18h1v1h-1zM45 18h1v1h-1zM50 18h1v1h-1zM37 19h1v1h-1zM46 19h1v1h-1zM37 20h1v1h-1zM46 20h1v1h-1zM37 21h1v1h-1zM46 21h1v1h-1zM8 22h15v1h-15zM37 22h1v1h-1zM46 22h1v1h-1zM61 22h15v1h-15zM8 23h1v1h-1zM22 23h1v1h-1zM37 23h1v1h-1zM46 23h1v1h-1zM61 23h1v1h-1zM75 23h1v1h-1zM8 24h1v1h-1zM22 24h1v1h-1zM37 24h1v1h-1zM46 24h1v1h-1zM61 24h1v1h-1zM75 24h1v1h-1zM8 25h1v1h-1zM22 25h1v1h-1zM37 25h1v1h-1zM46 25h1v1h-1zM61 25h1v1h-1zM75 25h1v1h-1zM8 26h1v1h-1zM22 26h1v1h-1zM38 26h1v1h-1zM45 26h1v1h-1zM61 26h1v1h-1zM75 26h1v1h-1zM8 27h1v1h-1zM22 27h1v1h-1zM38 27h2v1h-2zM44 27h2v1h-2zM61 27h1v1h-1zM75 27h1v1h-1zM8 28h1v1h-1zM22 28h1v1h-1zM37 28h1v1h-1zM46 28h1v1h-1zM61 28h1v1h-1zM75 28h1v1h-1zM8 29h1v1h-1zM22 29h1v1h-1zM36 29h1v1h-1zM47 29h1v1h-1zM61 29h1v1h-1zM75 29h1v1h-1zM8 30h1v1h-1zM22 30h1v1h-1zM25 30h2v1h-2zM29 30h2v1h-2zM33 30h2v1h-2zM36 30h1v1h-1zM47 30h1v1h-1zM49 30h2v1h-2zM53 30h2v1h-2zM57 30h2v1h-2zM61 30h1v1h-1zM75 30h1v1h-1zM8 31h1v1h-1zM22 31h1v1h-1zM36 31h1v1h-1zM47 31h1v1h-1zM61 31h1v1h-1zM75 31h1v1h-1zM8 32h1v1h-1zM22 32h1v1h-1zM36 32h1v1h-1zM38 32h1v1h-1zM45 32h1v1h-1zM47 32h1v1h-1zM61 32h1v1h-1zM75 32h1v1h-1zM8 33h1v1h-1zM22 33h1v1h-1zM37 33h2v1h-2zM45 33h2v1h-2zM61 33h1v1h-1zM75 33h1v1h-1zM8 34h1v1h-1zM22 34h1v1h-1zM38 34h1v1h-1zM41 34h2v1h-2zM45 34h1v1h-1zM61 34h1v1h-1zM75 34h1v1h-1zM38 35h1v1h-1zM41 35h2v1h-2zM45 35h1v1h-1zM38 36h1v1h-1zM41 36h2v1h-2zM45 36h1v1h-1zM39 37h2v1h-2zM43 37h2v1h-2z"/><path fill="#FF9A76" d="M5 3h12v1h-12zM5 4h12v1h-12zM5 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM14 5h1v1h-1zM5 6h12v1h-12zM5 7h12v1h-12zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM14 8h1v1h-1zM5 9h12v1h-12zM5 10h12v1h-12zM5 11h1v1h-1zM8 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM5 12h5v1h-5zM12 12h5v1h-5zM5 13h5v1h-5zM12 13h5v1h-5zM5 14h5v1h-5zM12 14h5v1h-5z"/><path fill="#C4603C" d="M17 3h1v1h-1zM17 4h1v1h-1zM17 5h1v1h-1zM17 6h1v1h-1zM17 7h1v1h-1zM17 8h1v1h-1zM17 9h1v1h-1zM17 10h1v1h-1zM17 11h1v1h-1zM17 12h1v1h-1zM17 13h1v1h-1zM17 14h1v1h-1z"/><path fill="#4FC4B0" d="M66 3h12v1h-12zM66 4h12v1h-12zM66 5h1v1h-1zM69 5h1v1h-1zM72 5h1v1h-1zM75 5h1v1h-1zM66 6h12v1h-12zM66 7h12v1h-12zM66 8h1v1h-1zM69 8h1v1h-1zM72 8h1v1h-1zM75 8h1v1h-1zM66 9h12v1h-12zM66 10h12v1h-12zM66 11h1v1h-1zM69 11h1v1h-1zM72 11h1v1h-1zM75 11h1v1h-1zM66 12h5v1h-5zM73 12h5v1h-5zM66 13h5v1h-5zM73 13h5v1h-5zM66 14h5v1h-5zM73 14h5v1h-5z"/><path fill="#2A8577" d="M78 3h1v1h-1zM78 4h1v1h-1zM78 5h1v1h-1zM78 6h1v1h-1zM78 7h1v1h-1zM78 8h1v1h-1zM78 9h1v1h-1zM78 10h1v1h-1zM78 11h1v1h-1zM78 12h1v1h-1zM78 13h1v1h-1zM78 14h1v1h-1z"/><path fill="#FFD23F" d="M6 5h2v1h-2zM12 5h2v1h-2zM15 5h2v1h-2zM67 5h2v1h-2zM70 5h2v1h-2zM76 5h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2zM15 8h2v1h-2zM67 8h2v1h-2zM70 8h2v1h-2zM73 8h2v1h-2zM6 11h2v1h-2zM9 11h2v1h-2zM12 11h2v1h-2zM70 11h2v1h-2zM73 11h2v1h-2zM76 11h2v1h-2zM62 23h12v1h-12zM62 24h12v1h-12zM10 25h2v1h-2zM16 25h2v1h-2zM19 25h2v1h-2zM62 25h7v1h-7zM71 25h3v1h-3zM62 26h12v1h-12zM62 27h12v1h-12zM10 28h2v1h-2zM13 28h2v1h-2zM19 28h2v1h-2zM62 28h10v1h-10zM62 29h12v1h-12zM62 30h12v1h-12zM10 31h2v1h-2zM13 31h2v1h-2zM16 31h2v1h-2zM62 31h1v1h-1zM65 31h9v1h-9zM62 32h5v1h-5zM69 32h5v1h-5zM62 33h5v1h-5zM69 33h5v1h-5zM62 34h5v1h-5zM69 34h5v1h-5z"/><path fill="#16305A" d="M9 5h2v1h-2zM73 5h2v1h-2zM12 8h2v1h-2zM76 8h2v1h-2zM15 11h2v1h-2zM67 11h2v1h-2zM10 12h2v1h-2zM71 12h2v1h-2zM10 13h2v1h-2zM71 13h2v1h-2zM10 14h2v1h-2zM71 14h2v1h-2zM13 25h2v1h-2zM69 25h2v1h-2zM16 28h2v1h-2zM72 28h2v1h-2zM19 31h2v1h-2zM63 31h2v1h-2zM14 32h2v1h-2zM67 32h2v1h-2zM14 33h2v1h-2zM67 33h2v1h-2zM14 34h2v1h-2zM67 34h2v1h-2z"/><path fill="#FFFFFF" d="M2 15h19v1h-19zM63 15h19v1h-19zM3 16h17v1h-17zM64 16h17v1h-17zM5 17h13v1h-13zM66 17h13v1h-13zM41 26h2v1h-2zM6 35h19v1h-19zM59 35h19v1h-19zM7 36h17v1h-17zM60 36h17v1h-17zM9 37h13v1h-13zM62 37h13v1h-13zM31 38h22v1h-22zM32 39h20v1h-20zM34 40h16v1h-16z"/><path fill="#2A1914" d="M39 18h6v1h-6zM38 19h8v1h-8zM38 20h8v1h-8zM38 21h1v1h-1zM45 21h1v1h-1z"/><path fill="#E8B48A" d="M39 21h6v1h-6zM38 22h8v1h-8zM38 23h1v1h-1zM40 23h4v1h-4zM45 23h1v1h-1zM38 24h8v1h-8zM38 25h8v1h-8zM39 26h2v1h-2zM43 26h2v1h-2zM40 27h4v1h-4zM37 32h1v1h-1zM46 32h1v1h-1z"/><path fill="#B79CF2" d="M9 23h12v1h-12zM9 24h12v1h-12zM9 25h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM18 25h1v1h-1zM9 26h12v1h-12zM9 27h12v1h-12zM9 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM9 29h12v1h-12zM9 30h12v1h-12zM9 31h1v1h-1zM12 31h1v1h-1zM15 31h1v1h-1zM18 31h1v1h-1zM9 32h5v1h-5zM16 32h5v1h-5zM9 33h5v1h-5zM16 33h5v1h-5zM9 34h5v1h-5zM16 34h5v1h-5z"/><path fill="#7C5FC4" d="M21 23h1v1h-1zM21 24h1v1h-1zM21 25h1v1h-1zM21 26h1v1h-1zM21 27h1v1h-1zM21 28h1v1h-1zM21 29h1v1h-1zM21 30h1v1h-1zM21 31h1v1h-1zM21 32h1v1h-1zM21 33h1v1h-1zM21 34h1v1h-1z"/><path fill="#0B1020" d="M39 23h1v1h-1zM44 23h1v1h-1z"/><path fill="#C99A12" d="M74 23h1v1h-1zM74 24h1v1h-1zM74 25h1v1h-1zM74 26h1v1h-1zM74 27h1v1h-1zM74 28h1v1h-1zM74 29h1v1h-1zM74 30h1v1h-1zM74 31h1v1h-1zM74 32h1v1h-1zM74 33h1v1h-1zM74 34h1v1h-1z"/><path fill="#3F64A5" d="M38 28h8v1h-8zM37 29h10v1h-10zM37 30h10v1h-10zM37 31h10v1h-10zM39 32h6v1h-6z"/><path fill="#232B40" d="M39 33h6v1h-6zM39 34h2v1h-2zM43 34h2v1h-2zM39 35h2v1h-2zM43 35h2v1h-2z"/><path fill="#F4F1E6" d="M39 36h2v1h-2zM43 36h2v1h-2z"/></svg>
+  <article class="offer" id="before-your-first-hire">
+   <div class="dia dia-b" role="img" aria-label="Signed deal, results review, growth plan, repeat deal"><span class="st">Signed<br>deal</span><span class="st">Results<br>review</span><span class="st">Growth<br>plan</span><span class="st">Repeat<br>deal</span></div>
    <div><h3>Customer success before your first hire</h3>
    <p class="who">For B2B founders who still handle every client.</p>
    <p class="what">We map how a signed deal becomes a repeat deal and plan where each client could grow next. Your buyer gets a short results review they can forward to their boss, and you get a clear view of when to hire someone to run all this.</p>
