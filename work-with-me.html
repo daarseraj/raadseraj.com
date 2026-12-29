@@ -48,10 +48,11 @@ a{color:inherit}
 .k1{top:78px;width:6rem;opacity:.45;animation-delay:-84s}.k2{bottom:92px;width:11rem;opacity:.85;animation-duration:150s;animation-delay:-30s}.k3{bottom:136px;width:6rem;opacity:.7;animation-duration:190s;animation-delay:-135s}
 @keyframes drift{to{transform:translateX(calc(100vw + 16rem))}}
 .top .col{position:relative;z-index:1}
-.mark{display:inline-flex;align-items:center;gap:12px;font:400 30px/1 var(--px);letter-spacing:.05em;text-decoration:none;white-space:nowrap}
-.mark img{width:48px;height:48px;border:3px solid var(--navy);display:block}
+.mark{display:inline-flex;align-items:center;min-height:48px;font:400 30px/1 var(--px);letter-spacing:.05em;text-decoration:none;white-space:nowrap}
+.who{display:flex;align-items:center;gap:16px;margin-top:32px;max-width:30rem;font:500 20px/1.4 var(--body)}
+.who img{flex:none;width:80px;height:80px;object-fit:cover;object-position:50% 18%;border:3px solid var(--navy);display:block}
 h1{margin-top:clamp(72px,14vh,136px);font:700 clamp(2.4rem,6.4vw,4.1rem)/1.04 var(--head);letter-spacing:-.025em}
-.top .btn{margin-top:44px}
+.top .btn{margin-top:36px}
 
 section{padding-top:var(--sec);scroll-margin-top:0}
 .top+section{padding-top:24px}
@@ -70,7 +71,7 @@ h2{font:400 26px/1 var(--px);letter-spacing:.04em;color:var(--soft)}
 .week b{font:400 30px/1 var(--px);letter-spacing:.02em}
 
 .book{padding-bottom:calc(var(--sec) + 16px);text-align:left}
-.book .say{margin-top:20px}
+.book .say{margin-top:0}
 .book .btn{margin-top:36px}
 .small{margin-top:28px;font-size:16px;color:var(--soft)}
 .foot{border-top:2px solid var(--rule);padding-block:24px;font-size:15px;color:var(--soft)}
@@ -81,9 +82,10 @@ h2{font:400 26px/1 var(--px);letter-spacing:.04em;color:var(--soft)}
  body{font-size:17px}
  .col{padding-inline:max(22px,env(safe-area-inset-left,0px)) max(22px,env(safe-area-inset-right,0px))}
  .top{padding-bottom:168px}
- .mark{font-size:24px;gap:9px}.mark img{width:40px;height:40px}
+ .mark{font-size:24px;min-height:40px}
+ .who{gap:14px;margin-top:24px;font-size:17px}.who img{width:64px;height:64px}
  h1{margin-top:64px}
- .top .btn{margin-top:36px}
+ .top .btn{margin-top:32px}
  .week li{grid-template-columns:minmax(0,1fr);padding:20px 0}
  .week b{font-size:28px}
  .k1{display:none}.k2{width:8rem;bottom:76px}.k3{bottom:112px}}
@@ -94,9 +96,10 @@ h2{font:400 26px/1 var(--px);letter-spacing:.04em;color:var(--soft)}
 <header class="top">
  <div class="cloud k1" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></div><div class="cloud k2" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></div><div class="cloud k3" aria-hidden="true"><svg viewBox="0 0 64 24" shape-rendering="crispEdges"><rect x="24" y="2" width="14" height="6"/><rect x="14" y="6" width="32" height="8"/><rect x="6" y="12" width="52" height="8"/><rect x="0" y="18" width="64" height="6"/></svg></div>
  <div class="col">
-  <a class="mark" href="./"><img src="img/2026-11-29-raad-headshot.jpg" alt="" width="48" height="48"><span>RAAD SERAJ</span></a>
+  <a class="mark" href="./">RAAD SERAJ</a>
   <h1>You have customers and nobody owns what happens after the sale.</h1>
-  <a class="btn" href="CAL_LINK_PLACEHOLDER">Book the first look</a>
+  <p class="who"><img src="img/2026-11-29-raad-headshot.jpg" alt="Raad Seraj" width="80" height="80"><span>Founding enterprise CSM at Harvey in Canada. Four years at Affinity.</span></p>
+  <a class="btn" href="https://cal.com/raad-seraj-a3xlqk/30min" target="_blank" rel="noopener">Book the first look</a>
  </div>
 </header>
 <main>
@@ -126,10 +129,9 @@ h2{font:400 26px/1 var(--px);letter-spacing:.04em;color:var(--soft)}
  </ol>
 </div></section>
 
-<section class="book" id="book"><div class="col">
- <h2>Book the first look</h2>
+<section class="book" id="book" aria-label="Book the first look"><div class="col">
  <p class="say">One week, about two hours of your time, and you finish with a one page diagnosis.</p>
- <a class="btn" href="CAL_LINK_PLACEHOLDER">Book the first look</a>
+ <a class="btn" href="https://cal.com/raad-seraj-a3xlqk/30min" target="_blank" rel="noopener">Book the first look</a>
  <p class="small">Not an AI company but have the same problem? Book anyway.</p>
 </div></section>
 </main>
