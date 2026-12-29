@@ -54,5 +54,5 @@ The resume has the full detail for each role.
 ## Pages
 
 - [raadseraj.com](https://raadseraj.com/): landing page with AI project case studies, one thesis and the career timeline
-- [Work with me](https://raadseraj.com/work-with-me.html): fractional customer success and client partnerships for founders, with the first week, proof and how we'd work together
+- [Work with me](https://raadseraj.com/work-with-me.html): for AI companies with paying customers and nobody leading the work after the sale, with what Raad does, three results and what the first week looks like
 - [Resume](https://raadseraj.com/resume.html): full resume as a web page ([PDF](https://raadseraj.com/Raad-Seraj-Resume.pdf))
